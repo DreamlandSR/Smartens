@@ -1,0 +1,48 @@
+{
+  "acuan": "Keputusan Menteri PANRB Nomor 674 Tahun 2026",
+  "skd": {
+    "acuan": "Lampiran I huruf F angka 2–5; Lampiran II",
+    "durasiMenit": 100,
+    "durasiMenitDisabilitasNetra": 130,
+    "komposisi": { "TWK": 30, "TIU": 35, "TKP": 45 },
+    "bobot": {
+      "TWK": { "benar": 5, "salah": 0, "kosong": 0 },
+      "TIU": { "benar": 5, "salah": 0, "kosong": 0 },
+      "TKP": { "min": 1, "max": 5, "kosong": 0 }
+    },
+    "nilaiMaksimum": { "TWK": 150, "TIU": 175, "TKP": 225, "total": 550 },
+    "skemaAmbangBatas": [
+      {
+        "kode": "umum",
+        "nama": "Kebutuhan umum",
+        "acuan": "Lampiran II huruf B",
+        "minimum": { "TWK": 65, "TIU": 80, "TKP": 166 }
+      },
+      {
+        "kode": "cumlaude-diaspora",
+        "nama": "Kebutuhan khusus cum laude dan diaspora",
+        "acuan": "Lampiran II huruf C angka 1",
+        "minimum": { "total": 311, "TIU": 85 }
+      },
+      {
+        "kode": "disabilitas-papua",
+        "nama": "Kebutuhan khusus penyandang disabilitas dan putra/putri Papua",
+        "acuan": "Lampiran II huruf C angka 2",
+        "minimum": { "total": 286, "TIU": 60 }
+      }
+    ],
+    "catatan": "Ambang batas olahragawan berprestasi bersifat relatif (nilai terendah pelamar) sehingga tidak disimulasikan."
+  },
+  "skb": {
+    "acuan": "Lampiran I huruf G angka 3–5",
+    "durasiMenit": 90,
+    "durasiMenitDisabilitasNetra": 120,
+    "jumlahSoalDominanHitung": 80,
+    "jumlahSoalLainnya": 100,
+    "bobot": { "benar": 5, "salah": 0, "kosong": 0 }
+  },
+  "simulasi": {
+    "campuranKesulitan": { "mudah": 0.3, "sedang": 0.5, "sulit": 0.2 },
+    "toleransiAutosaveDetik": 30
+  }
+}

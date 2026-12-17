@@ -1,0 +1,174 @@
+{
+  "acuan": {
+    "peraturan": "Keputusan Menteri PANRB Nomor 674 Tahun 2026",
+    "tentang": "Mekanisme Seleksi Pengadaan Pegawai Negeri Sipil dan Nilai Ambang Batas Seleksi Kompetensi Dasar Tahun Anggaran 2026",
+    "ditetapkan": "2026-11-20",
+    "sumber": "jdih.menpan.go.id",
+    "berkas": "docs/sumber/2026kepmenpanrb674.pdf"
+  },
+  "subtes": [
+    { "kode": "TWK", "nama": "Tes Wawasan Kebangsaan", "urutan": 1 },
+    { "kode": "TIU", "nama": "Tes Intelegensia Umum", "urutan": 2 },
+    { "kode": "TKP", "nama": "Tes Karakteristik Pribadi", "urutan": 3 },
+    { "kode": "SKB", "nama": "Seleksi Kompetensi Bidang", "urutan": 4 }
+  ],
+  "topik": [
+    {
+      "subtes": "TWK",
+      "slug": "nasionalisme",
+      "nama": "Nasionalisme",
+      "acuan": "Lampiran I huruf F angka 1 huruf a angka 1)",
+      "tujuan": "Mengukur kemampuan memahami, menghayati, dan mengaktualisasikan nilai-nilai nasionalisme yang diwujudkan melalui sikap cinta tanah air, kesadaran berbangsa dan bernegara, penghargaan terhadap keberagaman, serta komitmen menjaga persatuan dan kesatuan bangsa dalam rangka mewujudkan cita-cita dan tujuan nasional dengan tetap mempertahankan identitas nasional."
+    },
+    {
+      "subtes": "TWK",
+      "slug": "integritas",
+      "nama": "Integritas",
+      "acuan": "Lampiran I huruf F angka 1 huruf a angka 2)",
+      "tujuan": "Mengukur kemampuan memahami dan menerapkan nilai-nilai integritas yang tercermin dalam keselarasan antara pikiran, perkataan, sikap, dan tindakan berdasarkan prinsip kejujuran, tanggung jawab, konsistensi, keteguhan moral, serta komitmen terhadap kepentingan bangsa dan negara."
+    },
+    {
+      "subtes": "TWK",
+      "slug": "bela-negara",
+      "nama": "Bela negara",
+      "acuan": "Lampiran I huruf F angka 1 huruf a angka 3)",
+      "tujuan": "Mengukur kemampuan memahami dan mengaktualisasikan nilai-nilai dasar bela negara melalui kecintaan kepada tanah air, kesadaran berbangsa dan bernegara, kesetiaan kepada Pancasila sebagai ideologi negara, kerelaan berkorban untuk bangsa dan negara, serta kemampuan awal bela negara sesuai dengan peran, tanggung jawab, dan ketentuan peraturan perundang-undangan guna menjaga kedaulatan negara, keutuhan wilayah, dan keselamatan bangsa."
+    },
+    {
+      "subtes": "TWK",
+      "slug": "empat-konsensus-kebangsaan",
+      "nama": "Empat konsensus kebangsaan",
+      "acuan": "Lampiran I huruf F angka 1 huruf a angka 4)",
+      "tujuan": "Mengukur kemampuan memahami, menganalisis, dan menerapkan nilai-nilai yang terkandung dalam empat konsensus kebangsaan, yaitu Pancasila sebagai dasar negara dan ideologi negara, Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 sebagai hukum dasar tertulis, Negara Kesatuan Republik Indonesia sebagai bentuk negara, serta Bhinneka Tunggal Ika sebagai semboyan negara yang menegaskan persatuan dalam keberagaman, sebagai landasan dalam kehidupan bermasyarakat, berbangsa, dan bernegara."
+    },
+    {
+      "subtes": "TWK",
+      "slug": "bahasa-indonesia",
+      "nama": "Bahasa Indonesia",
+      "acuan": "Lampiran I huruf F angka 1 huruf a angka 5)",
+      "tujuan": "Menilai pengetahuan tentang bahasa (kebahasaan) dan kemampuan menggunakan bahasa (berbahasa) Indonesia sebagai bahasa nasional dan bahasa negara, dengan baik dan/atau benar untuk memahami, menggunakan, mengevaluasi, dan merefleksi informasi dalam berbagai bidang kehidupan bermasyarakat, berbangsa, dan bernegara."
+    },
+    {
+      "subtes": "TIU",
+      "kelompok": "verbal",
+      "slug": "silogisme",
+      "nama": "Silogisme",
+      "acuan": "Lampiran I huruf F angka 1 huruf b angka 1) huruf a)",
+      "tujuan": "Mengukur kemampuan bernalar secara deduktif dengan menghubungkan premis-premis yang diberikan, untuk menarik satu kesimpulan logis yang pasti benar tanpa menambahkan asumsi di luar batas informasi."
+    },
+    {
+      "subtes": "TIU",
+      "kelompok": "verbal",
+      "slug": "penalaran-induktif",
+      "nama": "Penalaran induktif",
+      "acuan": "Lampiran I huruf F angka 1 huruf b angka 1) huruf b)",
+      "tujuan": "Mengukur kemampuan mengidentifikasi pola hubungan, tren, atau prinsip umum dari serangkaian informasi yang terpisah untuk merumuskan generalisasi, penjelasan, atau perkiraan yang paling berpeluang benar."
+    },
+    {
+      "subtes": "TIU",
+      "kelompok": "verbal",
+      "slug": "analitis",
+      "nama": "Analitis",
+      "acuan": "Lampiran I huruf F angka 1 huruf b angka 1) huruf c)",
+      "tujuan": "Mengukur kemampuan mengurai informasi kompleks, memetakan struktur hubungan antar variabel, serta menyusun atau mengevaluasi kombinasi keputusan yang valid berdasarkan seperangkat syarat dan batasan."
+    },
+    {
+      "subtes": "TIU",
+      "kelompok": "numerik",
+      "slug": "berhitung",
+      "nama": "Berhitung",
+      "acuan": "Lampiran I huruf F angka 1 huruf b angka 2) huruf a)",
+      "tujuan": "Mengukur kemampuan hitung sederhana."
+    },
+    {
+      "subtes": "TIU",
+      "kelompok": "numerik",
+      "slug": "deret-angka",
+      "nama": "Deret angka",
+      "acuan": "Lampiran I huruf F angka 1 huruf b angka 2) huruf b)",
+      "tujuan": "Mengukur kemampuan individu dalam melihat pola hubungan angka."
+    },
+    {
+      "subtes": "TIU",
+      "kelompok": "numerik",
+      "slug": "perbandingan-kuantitatif",
+      "nama": "Perbandingan kuantitatif",
+      "acuan": "Lampiran I huruf F angka 1 huruf b angka 2) huruf c)",
+      "tujuan": "Mengukur kemampuan individu untuk menarik kesimpulan berdasarkan dua atau tiga data kuantitatif."
+    },
+    {
+      "subtes": "TIU",
+      "kelompok": "numerik",
+      "slug": "soal-cerita",
+      "nama": "Soal cerita",
+      "acuan": "Lampiran I huruf F angka 1 huruf b angka 2) huruf d)",
+      "tujuan": "Mengukur kemampuan individu untuk melakukan analisis kuantitatif dari informasi yang diberikan."
+    },
+    {
+      "subtes": "TIU",
+      "kelompok": "figural",
+      "slug": "serial",
+      "nama": "Serial",
+      "acuan": "Lampiran I huruf F angka 1 huruf b angka 3) huruf a)",
+      "tujuan": "Mengukur kemampuan individu dalam melihat pola hubungan dalam bentuk gambar."
+    },
+    {
+      "subtes": "TIU",
+      "kelompok": "figural",
+      "slug": "analogi",
+      "nama": "Analogi",
+      "acuan": "Lampiran I huruf F angka 1 huruf b angka 3) huruf b)",
+      "tujuan": "Mengukur kemampuan individu dalam bernalar melalui perbandingan dua gambar yang memiliki hubungan tertentu kemudian menggunakan konsep hubungan tersebut pada situasi lain."
+    },
+    {
+      "subtes": "TIU",
+      "kelompok": "figural",
+      "slug": "penalaran-matriks",
+      "nama": "Penalaran matriks",
+      "acuan": "Lampiran I huruf F angka 1 huruf b angka 3) huruf c)",
+      "tujuan": "Mengukur kemampuan individu dalam memahami pola melalui berbagai macam perspektif dan menentukan perspektif mana yang dapat menyelesaikan permasalahan yang dihadapi."
+    },
+    {
+      "subtes": "TKP",
+      "slug": "pelayanan-publik",
+      "nama": "Pelayanan publik",
+      "acuan": "Lampiran I huruf F angka 1 huruf c angka 1)",
+      "tujuan": "Mampu menampilkan kemampuan dalam memberikan pelayanan terbaik kepada publik sesuai dengan tugasnya melalui sikap yang ramah, respons yang cekatan, pelayanan yang tanpa pamrih, serta upaya untuk memperbaiki kualitas pelayanan secara berkesinambungan."
+    },
+    {
+      "subtes": "TKP",
+      "slug": "jejaring-kerja",
+      "nama": "Jejaring kerja",
+      "acuan": "Lampiran I huruf F angka 1 huruf c angka 2)",
+      "tujuan": "Mampu membangun dan memelihara kolaborasi internal dan eksternal yang mendorong peran aktif berbagai pihak dalam rangka mencapai tujuan organisasi."
+    },
+    {
+      "subtes": "TKP",
+      "slug": "sosial-budaya",
+      "nama": "Sosial budaya",
+      "acuan": "Lampiran I huruf F angka 1 huruf c angka 3)",
+      "tujuan": "Mampu membangun hubungan sosial yang positif dengan orang lain, dengan didasari penghargaan terhadap keragaman latar belakang sosial budaya untuk mewujudkan komunitas sosial yang harmonis dan terintegrasi."
+    },
+    {
+      "subtes": "TKP",
+      "slug": "adaptasi-tik",
+      "nama": "Adaptasi terhadap perkembangan TIK",
+      "acuan": "Lampiran I huruf F angka 1 huruf c angka 4)",
+      "tujuan": "Mampu menyesuaikan diri terhadap perkembangan dan perubahan teknologi informasi dan komunikasi melalui penerimaan serta pemanfaatan TIK secara bijak guna mempermudah penyelesaian tugas dengan tetap mematuhi prinsip-prinsip etis yang relevan."
+    },
+    {
+      "subtes": "TKP",
+      "slug": "profesionalisme",
+      "nama": "Profesionalisme",
+      "acuan": "Lampiran I huruf F angka 1 huruf c angka 5)",
+      "tujuan": "Mampu menampilkan keahlian dalam bidangnya, mengedepankan akuntabilitas dan integritas, serta menunjukkan komitmen dalam bekerja dan berkontribusi dalam organisasi."
+    },
+    {
+      "subtes": "TKP",
+      "slug": "anti-radikalisme",
+      "nama": "Anti radikalisme",
+      "acuan": "Lampiran I huruf F angka 1 huruf c angka 6)",
+      "tujuan": "Dapat berpikir dan bertindak secara bijak, menolak segala bentuk perilaku kekerasan dan/atau pemaksaan kehendak atas keyakinan pribadi (agama, politik, aliran), serta menerima perbedaan ideologi yang tidak bertentangan dengan ideologi bangsa."
+    }
+  ]
+}
