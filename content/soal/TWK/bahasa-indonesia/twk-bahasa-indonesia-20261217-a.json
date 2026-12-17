@@ -1,0 +1,105 @@
+{
+  "batch": "twk-bahasa-indonesia-20261217-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-17"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf a angka 5)",
+  "soal": [
+    {
+      "id": "twk-bahasa-indonesia-20261217-a-01",
+      "subtes": "TWK",
+      "topik": "bahasa-indonesia",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Kalimat berikut yang paling efektif adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Para peserta-peserta seleksi diharapkan hadir tepat waktu."
+        },
+        {
+          "k": "B",
+          "teks": "Bagi peserta yang terlambat tidak diperkenankan masuk ruangan."
+        },
+        {
+          "k": "C",
+          "teks": "Dikarenakan hujan deras, sehingga ujian ditunda."
+        },
+        {
+          "k": "D",
+          "teks": "Peserta yang terlambat tidak diperkenankan masuk ruangan."
+        },
+        {
+          "k": "E",
+          "teks": "Ujian itu daripada peserta dilaksanakan secara daring."
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "A berlebihan (pleonasme): \"para\" sudah menyatakan jamak, jadi tidak perlu kata ulang.",
+          "B tidak bersubjek karena diawali kata depan \"bagi\".",
+          "C memakai dua konjungsi sekaligus (\"dikarenakan … sehingga\").",
+          "E salah memakai \"daripada\", yang hanya untuk perbandingan.",
+          "D lengkap (subjek: peserta yang terlambat; predikat: tidak diperkenankan masuk) dan hemat kata."
+        ],
+        "rumusCepat": null,
+        "trik": "Cek cepat: kata depan di awal kalimat (bagi, untuk, dalam), jamak ganda, konjungsi ganda, dan \"daripada\" tanpa perbandingan."
+      },
+      "versiSederhana": "Kalimat efektif itu singkat, punya subjek yang jelas, dan tidak boros kata.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-17"
+      }
+    },
+    {
+      "id": "twk-bahasa-indonesia-20261217-a-02",
+      "subtes": "TWK",
+      "topik": "bahasa-indonesia",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Penulisan kalimat yang sesuai dengan Ejaan Bahasa Indonesia yang Disempurnakan (EYD) adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Rapat diadakan di ruang utama dan di tunda hingga sore."
+        },
+        {
+          "k": "B",
+          "teks": "Rapat di adakan di ruang utama dan ditunda hingga sore."
+        },
+        {
+          "k": "C",
+          "teks": "Rapat diadakan diruang utama dan ditunda hingga sore."
+        },
+        {
+          "k": "D",
+          "teks": "Rapat di adakan diruang utama dan di tunda hingga sore."
+        },
+        {
+          "k": "E",
+          "teks": "Rapat diadakan di ruang utama dan ditunda hingga sore."
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "\"di-\" sebagai awalan pembentuk kata kerja pasif ditulis serangkai: diadakan, ditunda.",
+          "\"di\" sebagai kata depan penunjuk tempat ditulis terpisah: di ruang utama.",
+          "Hanya E yang menerapkan kedua aturan dengan benar."
+        ],
+        "rumusCepat": null,
+        "trik": "Uji dengan kata \"ter-\" atau bentuk aktif: kalau bisa diubah menjadi \"mengadakan/menunda\", berarti awalan (serangkai); kalau menunjuk tempat, kata depan (dipisah)."
+      },
+      "versiSederhana": "\"di\" untuk tempat dipisah (di ruang), \"di\" untuk kata kerja disambung (diadakan).",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-17"
+      }
+    }
+  ]
+}

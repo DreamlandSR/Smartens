@@ -1,0 +1,103 @@
+{
+  "batch": "twk-nasionalisme-20261217-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-17"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf a angka 1)",
+  "soal": [
+    {
+      "id": "twk-nasionalisme-20261217-a-01",
+      "subtes": "TWK",
+      "topik": "nasionalisme",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Warga sebuah desa di wilayah perbatasan lebih sering membeli kebutuhan pokok dari negara tetangga karena harganya lebih murah dan jaraknya lebih dekat. Langkah pemerintah desa yang paling mencerminkan semangat nasionalisme sekaligus realistis adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Melarang warga berbelanja ke negara tetangga dan menjatuhkan denda bagi yang melanggar"
+        },
+        {
+          "k": "B",
+          "teks": "Mengimbau warga menolak semua produk asing apa pun alasannya"
+        },
+        {
+          "k": "C",
+          "teks": "Membiarkannya karena pemenuhan kebutuhan ekonomi lebih penting daripada identitas bangsa"
+        },
+        {
+          "k": "D",
+          "teks": "Membangun pasar desa dan koperasi yang menyediakan produk dalam negeri dengan harga bersaing"
+        },
+        {
+          "k": "E",
+          "teks": "Mengusulkan agar warga dipindahkan ke daerah yang lebih dekat dengan kota"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Nasionalisme menurut tujuan pengukuran Kepmen 674/2026 diwujudkan melalui cinta tanah air dan komitmen menjaga persatuan untuk mewujudkan tujuan nasional, termasuk kesejahteraan.",
+          "Opsi D memperkuat ekonomi warga dengan produk dalam negeri tanpa merugikan mereka: cinta tanah air yang konstruktif.",
+          "A dan B bersifat memaksa/berlebihan (cenderung chauvinistik), C mengabaikan identitas bangsa, E tidak realistis dan tidak menyelesaikan akar masalah."
+        ],
+        "rumusCepat": null,
+        "trik": "Pada soal nasionalisme berbentuk kasus, pilih tindakan yang menyelesaikan akar masalah secara konstruktif; hindari opsi yang melarang, memaksa, atau berlebihan."
+      },
+      "versiSederhana": "Cinta tanah air bukan dengan melarang, tetapi dengan membuat produk dalam negeri mudah dan murah didapat warga.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-17"
+      }
+    },
+    {
+      "id": "twk-nasionalisme-20261217-a-02",
+      "subtes": "TWK",
+      "topik": "nasionalisme",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Sikap mencintai bangsa sendiri secara berlebihan disertai anggapan bahwa bangsa lain lebih rendah disebut ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Patriotisme"
+        },
+        {
+          "k": "B",
+          "teks": "Kosmopolitanisme"
+        },
+        {
+          "k": "C",
+          "teks": "Chauvinisme"
+        },
+        {
+          "k": "D",
+          "teks": "Liberalisme"
+        },
+        {
+          "k": "E",
+          "teks": "Pluralisme"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Chauvinisme adalah paham cinta tanah air yang berlebihan sehingga merendahkan bangsa lain.",
+          "Patriotisme adalah semangat cinta tanah air yang disertai kerelaan berkorban, tanpa merendahkan bangsa lain.",
+          "Kosmopolitanisme memandang diri sebagai warga dunia; liberalisme menekankan kebebasan individu; pluralisme menghargai keberagaman."
+        ],
+        "rumusCepat": null,
+        "trik": "Kata kunci \"berlebihan\" dan \"merendahkan bangsa lain\" hampir selalu mengarah ke chauvinisme."
+      },
+      "versiSederhana": "Kalau cinta negaranya sampai menghina bangsa lain, itu chauvinisme, bukan nasionalisme yang sehat.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-17"
+      }
+    }
+  ]
+}

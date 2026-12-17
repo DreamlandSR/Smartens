@@ -1,0 +1,102 @@
+{
+  "batch": "twk-bela-negara-20261217-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-17"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf a angka 3)",
+  "soal": [
+    {
+      "id": "twk-bela-negara-20261217-a-01",
+      "subtes": "TWK",
+      "topik": "bela-negara",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Berikut ini yang BUKAN termasuk nilai dasar bela negara menurut Undang-Undang Nomor 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Cinta tanah air"
+        },
+        {
+          "k": "B",
+          "teks": "Kewajiban mengikuti wajib militer"
+        },
+        {
+          "k": "C",
+          "teks": "Setia pada Pancasila sebagai ideologi negara"
+        },
+        {
+          "k": "D",
+          "teks": "Rela berkorban untuk bangsa dan negara"
+        },
+        {
+          "k": "E",
+          "teks": "Kemampuan awal bela negara"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Pasal 7 ayat (3) UU 23/2019 menyebut lima nilai dasar bela negara: cinta tanah air; sadar berbangsa dan bernegara; setia pada Pancasila sebagai ideologi negara; rela berkorban untuk bangsa dan negara; dan kemampuan awal bela negara.",
+          "Wajib militer bukan salah satu nilai dasar tersebut."
+        ],
+        "rumusCepat": "Lima nilai dasar: Cinta – Sadar – Setia – Rela – Mampu.",
+        "trik": "Hafalkan singkatan \"CSSRM\" (Cinta, Sadar, Setia, Rela, Mampu); opsi di luar itu adalah jawabannya."
+      },
+      "versiSederhana": "Ada lima nilai dasar bela negara; wajib militer tidak termasuk di dalamnya.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-17"
+      }
+    },
+    {
+      "id": "twk-bela-negara-20261217-a-02",
+      "subtes": "TWK",
+      "topik": "bela-negara",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Seorang pegawai bagian teknologi informasi menemukan celah keamanan pada sistem layanan publik instansinya yang dapat membocorkan data warga. Tindakan yang paling mencerminkan bela negara di bidang nonfisik adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Mengunggah temuan itu ke media sosial agar segera diperbaiki"
+        },
+        {
+          "k": "B",
+          "teks": "Mendiamkannya karena keamanan sistem bukan tugas utamanya"
+        },
+        {
+          "k": "C",
+          "teks": "Mencoba memanfaatkan celah itu untuk membuktikan bahayanya kepada atasan"
+        },
+        {
+          "k": "D",
+          "teks": "Melaporkannya segera melalui mekanisme resmi dan ikut membantu penanganannya tanpa menyebarkan detailnya"
+        },
+        {
+          "k": "E",
+          "teks": "Menunggu sampai terjadi kebocoran agar usulan anggaran keamanan disetujui"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Bela negara nonfisik mencakup menjaga keselamatan bangsa, termasuk melindungi data dan sistem negara.",
+          "D melindungi data warga melalui jalur resmi dan tidak menambah risiko.",
+          "A membuka celah ke publik sebelum diperbaiki, C melanggar aturan karena mengeksploitasi sistem, B dan E membiarkan bahaya terjadi."
+        ],
+        "rumusCepat": null,
+        "trik": "Untuk kasus keamanan, pilih tindakan yang cepat, melalui jalur resmi, dan tidak menyebarkan informasi sensitif."
+      },
+      "versiSederhana": "Menemukan celah keamanan? Laporkan lewat jalur resmi dan bantu perbaiki, jangan disebar.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-17"
+      }
+    }
+  ]
+}

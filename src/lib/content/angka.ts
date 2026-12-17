@@ -10,8 +10,8 @@ export function bacaAngka(teks: string): number | null {
     .replace(/\s+/g, "")
     .replace(/%$/, "")
     .replace(/−/g, "-");
-  // satuan umum di akhir (mis. "12 cm", "3 jam") diabaikan
-  s = s.replace(/[a-z²³]+\.?$/i, "");
+  // satuan umum di akhir (mis. "12 cm", "3 jam", "48 km/jam", "5 m/s²") diabaikan
+  s = s.replace(/[a-z²³]+(\/[a-z²³]+)?\.?$/i, "");
   if (s === "") return null;
 
   const pecahan = /^(-?\d+)\/(\d+)$/.exec(s);

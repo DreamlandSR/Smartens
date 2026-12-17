@@ -1,0 +1,101 @@
+{
+  "batch": "twk-empat-konsensus-kebangsaan-20261217-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-17"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf a angka 4)",
+  "soal": [
+    {
+      "id": "twk-empat-konsensus-kebangsaan-20261217-a-01",
+      "subtes": "TWK",
+      "topik": "empat-konsensus-kebangsaan",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Ketentuan bahwa bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan tercantum dalam UUD NRI Tahun 1945 ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Pasal 1 ayat (1)"
+        },
+        {
+          "k": "B",
+          "teks": "Pasal 18 ayat (1)"
+        },
+        {
+          "k": "C",
+          "teks": "Pasal 25A"
+        },
+        {
+          "k": "D",
+          "teks": "Pasal 37 ayat (5)"
+        },
+        {
+          "k": "E",
+          "teks": "Pasal 36A"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Pasal 37 mengatur perubahan UUD. Ayat (5) menyatakan: \"Khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan.\"",
+          "Pasal 1 ayat (1) menyatakan Indonesia negara kesatuan berbentuk republik; Pasal 18 ayat (1) tentang pembagian daerah; Pasal 25A tentang wilayah negara kepulauan; Pasal 36A tentang lambang negara."
+        ],
+        "rumusCepat": null,
+        "trik": "Hal yang \"tidak dapat diubah\" pasti berada di pasal tentang perubahan UUD, yaitu Pasal 37."
+      },
+      "versiSederhana": "Aturan bahwa NKRI tidak boleh diubah ada di pasal terakhir tentang perubahan UUD: Pasal 37 ayat (5).",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-17"
+      }
+    },
+    {
+      "id": "twk-empat-konsensus-kebangsaan-20261217-a-02",
+      "subtes": "TWK",
+      "topik": "empat-konsensus-kebangsaan",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Semboyan Bhinneka Tunggal Ika diambil dari kitab ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Sutasoma karya Mpu Tantular"
+        },
+        {
+          "k": "B",
+          "teks": "Negarakertagama karya Mpu Prapanca"
+        },
+        {
+          "k": "C",
+          "teks": "Arjunawiwaha karya Mpu Kanwa"
+        },
+        {
+          "k": "D",
+          "teks": "Pararaton"
+        },
+        {
+          "k": "E",
+          "teks": "Bharatayuddha karya Mpu Sedah dan Mpu Panuluh"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Frasa \"Bhinneka Tunggal Ika\" berasal dari kitab Sutasoma karya Mpu Tantular pada masa Majapahit.",
+          "Pasal 36A UUD NRI Tahun 1945 menetapkan Garuda Pancasila sebagai lambang negara dengan semboyan Bhinneka Tunggal Ika."
+        ],
+        "rumusCepat": null,
+        "trik": "Pasangan yang sering dikecohkan: Sutasoma–Tantular (Bhinneka Tunggal Ika) dan Negarakertagama–Prapanca (sejarah Majapahit)."
+      },
+      "versiSederhana": "Bhinneka Tunggal Ika berasal dari kitab Sutasoma tulisan Mpu Tantular.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-17"
+      }
+    }
+  ]
+}

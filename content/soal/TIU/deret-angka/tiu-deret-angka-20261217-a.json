@@ -1,0 +1,167 @@
+{
+  "batch": "tiu-deret-angka-20261217-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-17"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf b angka 2) huruf b)",
+  "soal": [
+    {
+      "id": "tiu-deret-angka-20261217-a-01",
+      "subtes": "TIU",
+      "topik": "deret-angka",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "3, 7, 15, 31, 63, ...\nBilangan berikutnya adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "125"
+        },
+        {
+          "k": "B",
+          "teks": "126"
+        },
+        {
+          "k": "C",
+          "teks": "128"
+        },
+        {
+          "k": "D",
+          "teks": "127"
+        },
+        {
+          "k": "E",
+          "teks": "129"
+        }
+      ],
+      "kunci": "D",
+      "hitung": {
+        "jenis": "deret",
+        "suku": [3, 7, 15, 31, 63],
+        "aturan": "2*x+1"
+      },
+      "pembahasan": {
+        "langkah": [
+          "Selisih: 4, 8, 16, 32 → selalu dikali 2.",
+          "Polanya: suku berikutnya = 2 × suku sebelumnya + 1.",
+          "2 × 63 + 1 = 127"
+        ],
+        "rumusCepat": "uₙ = 2uₙ₋₁ + 1 (juga uₙ = 2ⁿ⁺¹ − 1)",
+        "trik": "Jika selisih berlipat dua, coba pola \"×2 lalu ± konstanta\"."
+      },
+      "versiSederhana": "Kalikan dua lalu tambah satu: 63 × 2 + 1 = 127.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-17"
+      }
+    },
+    {
+      "id": "tiu-deret-angka-20261217-a-02",
+      "subtes": "TIU",
+      "topik": "deret-angka",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "4, 7, 11, 18, 29, ...\nBilangan berikutnya adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "40"
+        },
+        {
+          "k": "B",
+          "teks": "45"
+        },
+        {
+          "k": "C",
+          "teks": "47"
+        },
+        {
+          "k": "D",
+          "teks": "48"
+        },
+        {
+          "k": "E",
+          "teks": "58"
+        }
+      ],
+      "kunci": "C",
+      "hitung": {
+        "jenis": "deret",
+        "suku": [4, 7, 11, 18, 29],
+        "aturan": "x+y",
+        "mulaiDari": 3
+      },
+      "pembahasan": {
+        "langkah": [
+          "4 + 7 = 11, 7 + 11 = 18, 11 + 18 = 29.",
+          "Setiap suku = jumlah dua suku sebelumnya (pola Fibonacci).",
+          "18 + 29 = 47"
+        ],
+        "rumusCepat": "uₙ = uₙ₋₁ + uₙ₋₂",
+        "trik": "Bila selisihnya (3, 4, 7, 11) ikut membentuk deret yang sama, curigai pola Fibonacci."
+      },
+      "versiSederhana": "Jumlahkan dua angka terakhir: 18 + 29 = 47.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-17"
+      }
+    },
+    {
+      "id": "tiu-deret-angka-20261217-a-03",
+      "subtes": "TIU",
+      "topik": "deret-angka",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "5, 20, 8, 17, 11, 14, 14, ...\nBilangan berikutnya adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "10"
+        },
+        {
+          "k": "B",
+          "teks": "11"
+        },
+        {
+          "k": "C",
+          "teks": "13"
+        },
+        {
+          "k": "D",
+          "teks": "15"
+        },
+        {
+          "k": "E",
+          "teks": "17"
+        }
+      ],
+      "kunci": "B",
+      "hitung": {
+        "jenis": "deret",
+        "suku": [5, 20, 8, 17, 11, 14, 14],
+        "aturan": ["y+3", "y-3"],
+        "mulaiDari": 3
+      },
+      "pembahasan": {
+        "langkah": [
+          "Pisahkan suku ganjil dan genap (deret selang-seling).",
+          "Suku ke-1, 3, 5, 7: 5, 8, 11, 14 → bertambah 3.",
+          "Suku ke-2, 4, 6: 20, 17, 14 → berkurang 3.",
+          "Suku ke-8 termasuk deret genap: 14 − 3 = 11."
+        ],
+        "rumusCepat": "Deret selang-seling: pisahkan posisi ganjil dan genap.",
+        "trik": "Jika naik-turun tidak beraturan, langsung coba lompat satu suku."
+      },
+      "versiSederhana": "Ada dua deret yang bergantian; deret kedua turun 3: 20, 17, 14, lalu 11.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-17"
+      }
+    }
+  ]
+}

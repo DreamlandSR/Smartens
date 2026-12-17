@@ -1,0 +1,125 @@
+{
+  "batch": "tkp-pelayanan-publik-20261217-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-17"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf c angka 1)",
+  "soal": [
+    {
+      "id": "tkp-pelayanan-publik-20261217-a-01",
+      "subtes": "TKP",
+      "topik": "pelayanan-publik",
+      "kesulitan": "mudah",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Seorang warga lanjut usia kesulitan mengisi formulir layanan daring di loket tempat Anda bertugas. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Memintanya mengisi sendiri karena layanan sudah sepenuhnya daring",
+          "bobot": 1
+        },
+        {
+          "k": "B",
+          "teks": "Memberi panduan tertulis dan memintanya mencoba sendiri di ruang tunggu",
+          "bobot": 3
+        },
+        {
+          "k": "C",
+          "teks": "Membantu mengisi formulir bersama warga sambil menjelaskan langkah-langkahnya",
+          "bobot": 5
+        },
+        {
+          "k": "D",
+          "teks": "Menyarankan agar ia meminta bantuan keluarganya lalu datang kembali",
+          "bobot": 2
+        },
+        {
+          "k": "E",
+          "teks": "Mengisikan formulir untuknya dengan cepat tanpa banyak penjelasan",
+          "bobot": 4
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Aspek pelayanan publik menilai sikap ramah, respons cekatan, tanpa pamrih, dan upaya perbaikan layanan.",
+          "Pilihan terbaik menuntaskan kebutuhan warga sekaligus memberdayakannya."
+        ],
+        "rumusCepat": null,
+        "trik": "Dalam TKP pelayanan, urutkan dari: menuntaskan + memberdayakan (5) → menuntaskan saja (4) → membantu sebagian (3) → mengalihkan (2) → menolak (1).",
+        "alasanBobot": {
+          "A": "Bobot 1: menolak membantu; tidak ramah dan tidak melayani.",
+          "B": "Bobot 3: ada bantuan, tetapi belum menyelesaikan kesulitan warga.",
+          "C": "Bobot 5: ramah, cekatan, menuntaskan kebutuhan, sekaligus membuat warga lebih mampu ke depannya.",
+          "D": "Bobot 2: melempar tanggung jawab dan menambah beban warga.",
+          "E": "Bobot 4: menyelesaikan masalah, tetapi warga tidak memahami prosesnya."
+        }
+      },
+      "versiSederhana": "Bantu warga sampai selesai sambil menjelaskan caranya.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "catatan": "pemeriksa: terbaik C (bobot 5), terburuk A (bobot 1)",
+        "tanggal": "2026-12-17"
+      }
+    },
+    {
+      "id": "tkp-pelayanan-publik-20261217-a-02",
+      "subtes": "TKP",
+      "topik": "pelayanan-publik",
+      "kesulitan": "sedang",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Muncul keluhan di media sosial tentang lamanya antrean di unit layanan Anda. Anda bukan petugas humas. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Mengabaikannya karena urusan media sosial adalah tugas humas",
+          "bobot": 2
+        },
+        {
+          "k": "B",
+          "teks": "Mencatat pokok keluhan, melaporkannya kepada atasan, dan mengusulkan perbaikan alur antrean",
+          "bobot": 5
+        },
+        {
+          "k": "C",
+          "teks": "Meneruskan tautan keluhan itu kepada humas agar segera ditanggapi",
+          "bobot": 4
+        },
+        {
+          "k": "D",
+          "teks": "Mempercepat pelayanan di loket Anda sendiri tanpa menyampaikan keluhan tersebut",
+          "bobot": 3
+        },
+        {
+          "k": "E",
+          "teks": "Membalas komentar itu dari akun pribadi untuk membela instansi",
+          "bobot": 1
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Keluhan adalah masukan untuk memperbaiki layanan.",
+          "Tindakan terbaik tetap dalam kewenangan (melapor dan mengusulkan), bukan bertindak sebagai juru bicara."
+        ],
+        "rumusCepat": null,
+        "trik": "Waspadai opsi yang tampak aktif tetapi di luar kewenangan (membalas atas nama instansi dari akun pribadi).",
+        "alasanBobot": {
+          "A": "Bobot 2: tidak peduli terhadap kualitas layanan, tetapi tidak menambah masalah.",
+          "B": "Bobot 5: menindaklanjuti sesuai kewenangan dan berorientasi perbaikan layanan berkelanjutan.",
+          "C": "Bobot 4: responsif dan melalui jalur yang tepat, tetapi belum menyentuh perbaikan akar masalah.",
+          "D": "Bobot 3: ada perbaikan, tetapi terbatas dan tidak sistemik.",
+          "E": "Bobot 1: bertindak di luar kewenangan atas nama instansi dari akun pribadi; berisiko memperkeruh suasana dan merusak citra instansi."
+        }
+      },
+      "versiSederhana": "Catat keluhannya, laporkan, dan usulkan perbaikan; jangan membalas sendiri di media sosial.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "catatan": "pemeriksa: terbaik B (bobot 5), terburuk E (bobot 1)",
+        "tanggal": "2026-12-17"
+      }
+    }
+  ]
+}
