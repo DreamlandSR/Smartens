@@ -36,7 +36,9 @@ pnpm dev                     # http://localhost:3000
 | `pnpm db:migrate` | Menjalankan migrasi (peran `migrator`; staging dulu, produksi setelah persetujuan) |
 | `pnpm db:seed` | Memuat kisi-kisi + pengaturan seleksi dari `content/` (idempoten) |
 
-Hak akses peran DB: `scripts/sql/peran.sql`. Perintah konten (`content:*`) menyusul di T-03/T-04.
+| `pnpm content:validate [--bendera]` | Memeriksa seluruh `content/` (gagal bila ada galat; `--bendera` merinci bendera) |
+
+Hak akses peran DB: `scripts/sql/peran.sql`. `content:import` menyusul di T-04.
 
 ## Struktur
 
