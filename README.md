@@ -32,7 +32,11 @@ pnpm dev                     # http://localhost:3000
 | `pnpm build`                                      | Build produksi                                                                    |
 | `pnpm check`                                      | lint + format:check + typecheck + test + build sekaligus                          |
 
-Perintah konten (`content:*`) dan database (`db:*`) ditambahkan di T-02 sampai T-04.
+| `pnpm db:generate` | Membuat migrasi SQL dari `src/db/schema.ts` |
+| `pnpm db:migrate` | Menjalankan migrasi (peran `migrator`; staging dulu, produksi setelah persetujuan) |
+| `pnpm db:seed` | Memuat kisi-kisi + pengaturan seleksi dari `content/` (idempoten) |
+
+Hak akses peran DB: `scripts/sql/peran.sql`. Perintah konten (`content:*`) menyusul di T-03/T-04.
 
 ## Struktur
 

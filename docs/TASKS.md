@@ -31,14 +31,14 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-02: Skema DB, migrasi, dan seed kisi-kisi
 
-- Status: todo
+- Status: review
 - User story: US-04, US-10
 - Kriteria penerimaan:
-  - [ ] Skema Drizzle semua tabel ARSITEKTUR §5 (kecuali tabel Better Auth, di T-06) + migrasi SQL
-  - [ ] `content/kisi-kisi/kepmen-674-2026.json`: 3 subtes, kelompok TIU, 21 topik resmi + tujuan pengukuran + acuan lampiran
-  - [ ] `content/pengaturan/seleksi-2026.json`: komposisi 30/35/45, durasi 100/130, bobot, 3 skema ambang batas, parameter SKB
-  - [ ] Seed idempoten; tes integrasi PGlite memastikan migrasi + seed berhasil
-  - [ ] Skrip SQL pembuatan peran `app_rw`, `content_import`, `migrator` (ARSITEKTUR §5.4)
+  - [x] Skema Drizzle semua tabel ARSITEKTUR §5 + migrasi SQL (`0000_awal`). Tabel inti Better Auth ikut dibuat di sini karena dirujuk FK; dicocokkan ulang dengan `better-auth generate` di T-06
+  - [x] `content/kisi-kisi/kepmen-674-2026.json`: 3 subtes, kelompok TIU, 21 topik resmi + tujuan pengukuran + acuan lampiran
+  - [x] `content/pengaturan/seleksi-2026.json`: komposisi 30/35/45, durasi 100/130, bobot, 3 skema ambang batas, parameter SKB
+  - [x] Seed idempoten; tes integrasi PGlite memastikan migrasi + seed berhasil
+  - [x] Skrip SQL pembuatan peran `app_rw`, `content_import`, `migrator` (ARSITEKTUR §5.4)
 
 ## T-03: Skema konten + `content:validate`
 
