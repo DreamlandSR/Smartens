@@ -6,6 +6,13 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 
 ### Ditambahkan
 
+- T-04: `pnpm content:import [--dry-run]` — impor idempoten (soal baru `perlu_ditinjau`, soal terverifikasi yang berubah kembali ditinjau, soal ditolak tidak ditimpa, bendera diperbarui), subtopik turunan, jabatan, materi & kartu, catatan `import_run`.
+
+### Diubah
+
+- `db:seed` tidak lagi menimpa pengaturan seleksi yang sudah ada (pakai `--timpa-pengaturan` untuk menimpa).
+- Slug subtopik turunan wajib unik per subtes.
+
 - T-03: skema konten soal/materi/jabatan (Zod), `pnpm content:validate` (aturan struktur, verifikasi hitungan TIU oleh kode, kemiripan trigram, bendera hasil `/periksa-soal`), dijalankan di CI.
 
 - T-02: skema basis data (22 tabel, Drizzle) + migrasi awal, seed idempoten kisi-kisi Kepmen PANRB 674/2026 (21 topik) dan pengaturan seleksi (komposisi, bobot, 3 skema ambang batas), skrip hak akses peran DB.

@@ -54,13 +54,13 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-04: `content:import` + peran impor
 
-- Status: todo
+- Status: review
 - User story: US-05, US-07
 - Kriteria penerimaan:
-  - [ ] Upsert per ID; soal baru berstatus `perlu_ditinjau`; soal terverifikasi yang berubah kembali ditinjau (versi naik); soal ditolak tidak ditimpa
-  - [ ] `--dry-run` menampilkan ringkasan tanpa menulis
-  - [ ] Mencatat `import_run`; berjalan dengan `CONTENT_IMPORT_DATABASE_URL`
-  - [ ] Tes integrasi: impor dua kali tidak menggandakan; perubahan memicu tinjau ulang
+  - [x] Upsert per ID; soal baru berstatus `perlu_ditinjau`; soal terverifikasi yang berubah kembali ditinjau (versi naik); soal ditolak tidak ditimpa
+  - [x] `--dry-run` menampilkan ringkasan tanpa menulis
+  - [x] Mencatat `import_run`; berjalan dengan `CONTENT_IMPORT_DATABASE_URL`
+  - [x] Tes integrasi: impor dua kali tidak menggandakan; perubahan memicu tinjau ulang
 
 ## T-05: Perintah Claude Code untuk konten (+ batch percobaan)
 

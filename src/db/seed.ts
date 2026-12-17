@@ -9,10 +9,19 @@ import type { KisiKisi, PengaturanSeleksi } from "@/lib/content/schema";
 
 export type HasilSeed = { subtes: number; topik: number; pengaturan: number };
 
+export type OpsiSeed = {
+  /**
+   * Pengaturan seleksi bisa diubah admin lewat UI (T-21), jadi bawaannya hanya diisi bila belum ada.
+   * `true` menimpa dengan isi berkas (mis. saat ada Kepmen baru).
+   */
+  timpaPengaturan?: boolean;
+};
+
 export async function seedDasar(
   db: Db,
   kisiKisi: KisiKisi,
   seleksi: PengaturanSeleksi,
+  { timpaPengaturan = false }: OpsiSeed = {},
 ): Promise<HasilSeed> {
   return db.transaction(async (tx) => {
     for (const s of kisiKisi.subtes) {
@@ -62,13 +71,13 @@ export async function seedDasar(
       { key: "simulasi", value: seleksi.simulasi, acuan: null },
     ];
     for (const e of entri) {
-      await tx
-        .insert(pengaturan)
-        .values(e)
-        .onConflictDoUpdate({
-          target: pengaturan.key,
-          set: { value: sql`excluded.value`, acuan: sql`excluded.acuan` },
-        });
+      const insert = tx.insert(pengaturan).values(e);
+      await (timpaPengaturan
+        ? insert.onConflictDoUpdate({
+            target: pengaturan.key,
+            set: { value: sql`excluded.value`, acuan: sql`excluded.acuan` },
+          })
+        : insert.onConflictDoNothing({ target: pengaturan.key }));
     }
 
     return {

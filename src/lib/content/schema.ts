@@ -78,7 +78,8 @@ export const kisiKisiSchema = z
         });
       }
     });
-    const subKunci = new Set<string>();
+    // Slug subtopik unik per subtes dan tidak boleh sama dengan slug topik (indeks DB topik_subtes_slug_uq).
+    const slugSubtes = new Set(data.topik.map((t) => `${t.subtes}/${t.slug}`));
     data.subtopik.forEach((st, i) => {
       if (!kunci.has(`${st.subtes}/${st.topik}`)) {
         ctx.addIssue({
@@ -87,15 +88,15 @@ export const kisiKisiSchema = z
           message: `topik induk ${st.subtes}/${st.topik} tidak ada`,
         });
       }
-      const k = `${st.subtes}/${st.topik}/${st.slug}`;
-      if (subKunci.has(k)) {
+      const k = `${st.subtes}/${st.slug}`;
+      if (slugSubtes.has(k)) {
         ctx.addIssue({
           code: "custom",
           path: ["subtopik", i, "slug"],
-          message: `subtopik ganda: ${k}`,
+          message: `slug ${k} sudah dipakai topik/subtopik lain di subtes yang sama`,
         });
       }
-      subKunci.add(k);
+      slugSubtes.add(k);
     });
   });
 export type KisiKisi = z.infer<typeof kisiKisiSchema>;
