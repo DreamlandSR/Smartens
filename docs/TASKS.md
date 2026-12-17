@@ -1,0 +1,244 @@
+# Rencana Tugas: Smartens
+
+Acuan: `docs/PRD.md` v0.3, `docs/ARSITEKTUR.md` v0.1 (keduanya disetujui 17-12-2026).
+Satu tugas = satu branch = satu PR. Status: todo | doing | review | done.
+
+| Rilis                   | Target      | Tugas       |
+| ----------------------- | ----------- | ----------- |
+| R1 — Inti SKD           | 10 Jan 2027 | T-01 … T-15 |
+| R2 — Belajar & analisis | 24 Jan 2027 | T-16 … T-22 |
+| R3 — SKB                | 28 Feb 2027 | T-23 … T-25 |
+
+Jalur paralel: begitu T-05 selesai (sekitar 21 Des), admin mulai membuat dan meninjau soal setiap hari sambil fitur lain dikerjakan.
+Target R1: ≥ 500 soal terverifikasi.
+
+---
+
+## R1 — Inti SKD
+
+## T-01: Setup repo, tooling, dan CI
+
+- Status: review
+- User story: — (fondasi)
+- Kriteria penerimaan:
+  - [x] Next.js 16 + TypeScript strict + Tailwind 4 + `src/` + alias `@/*`; `pnpm dev` jalan
+  - [x] ESLint (flat) + Prettier; skrip `lint`, `format`, `typecheck`, `test`, `e2e`, `build`
+  - [x] Vitest dengan 1 tes contoh; Playwright terpasang dengan 1 tes smoke
+  - [x] `.env.example` (semua variabel ARSITEKTUR §10, tanpa nilai), `.gitignore` menolak `.env*`
+  - [x] README dasar (prasyarat, perintah, struktur), CHANGELOG
+  - [x] `.github/workflows/ci.yml`: install → lint → typecheck → test → build → audit
+- Catatan teknis: pnpm via corepack. Repo GitHub belum ditentukan, jadi CI belum dijalankan di remote.
+
+## T-02: Skema DB, migrasi, dan seed kisi-kisi
+
+- Status: todo
+- User story: US-04, US-10
+- Kriteria penerimaan:
+  - [ ] Skema Drizzle semua tabel ARSITEKTUR §5 (kecuali tabel Better Auth, di T-06) + migrasi SQL
+  - [ ] `content/kisi-kisi/kepmen-674-2026.json`: 3 subtes, kelompok TIU, 21 topik resmi + tujuan pengukuran + acuan lampiran
+  - [ ] `content/pengaturan/seleksi-2026.json`: komposisi 30/35/45, durasi 100/130, bobot, 3 skema ambang batas, parameter SKB
+  - [ ] Seed idempoten; tes integrasi PGlite memastikan migrasi + seed berhasil
+  - [ ] Skrip SQL pembuatan peran `app_rw`, `content_import`, `migrator` (ARSITEKTUR §5.4)
+
+## T-03: Skema konten + `content:validate`
+
+- Status: todo
+- User story: US-05
+- Kriteria penerimaan:
+  - [ ] Skema Zod untuk batch soal, materi, jabatan (`src/lib/content/schema.ts`)
+  - [ ] Validasi: 5 opsi, kunci valid, bobot TKP {1..5} unik + alasan, topik ada di kisi-kisi, `versiSederhana` wajib
+  - [ ] Hitung ulang `hitung` (deret, aritmetika dasar, perbandingan) dan cocokkan dengan opsi kunci
+  - [ ] Kemiripan trigram/Jaccard: > 0,8 diberi bendera, > 0,95 ditolak
+  - [ ] Pesan galat menyebut file, ID soal, dan aturan yang dilanggar; kode keluar ≠ 0 bila gagal
+  - [ ] Tes unit untuk setiap aturan
+
+## T-04: `content:import` + peran impor
+
+- Status: todo
+- User story: US-05, US-07
+- Kriteria penerimaan:
+  - [ ] Upsert per ID; soal baru berstatus `perlu_ditinjau`; soal terverifikasi yang berubah kembali ditinjau (versi naik); soal ditolak tidak ditimpa
+  - [ ] `--dry-run` menampilkan ringkasan tanpa menulis
+  - [ ] Mencatat `import_run`; berjalan dengan `CONTENT_IMPORT_DATABASE_URL`
+  - [ ] Tes integrasi: impor dua kali tidak menggandakan; perubahan memicu tinjau ulang
+
+## T-05: Perintah Claude Code untuk konten (+ batch percobaan)
+
+- Status: todo
+- User story: US-05
+- Kriteria penerimaan:
+  - [ ] `.claude/commands/buat-soal.md` dan `periksa-soal.md` dengan instruksi baku (acuan Kepmen, format, larangan menyalin, panduan kesulitan, pembahasan + versi sederhana)
+  - [ ] Panduan singkat alur konten di README
+  - [ ] Batch percobaan: 10 soal per subtes (TWK, TIU numerik, TKP) lolos `content:validate`
+  - [ ] Admin menilai kualitas batch percobaan; prompt diperbaiki sebelum produksi massal
+
+## T-06: Autentikasi
+
+- Status: todo
+- User story: US-01, US-02
+- Kriteria penerimaan:
+  - [ ] Better Auth (email + sandi, plugin admin), tabel + migrasi, batasan laju di DB (5 kali per 15 menit)
+  - [ ] `/daftar` dengan kode undangan (transaksi + kunci baris), persetujuan privasi berversi
+  - [ ] `/masuk`, keluar, `/ganti-sandi` wajib bila `must_change_password`
+  - [ ] `requireUser()`/`requireAdmin()`; `proxy.ts` (cek optimistis) + header keamanan + CSP nonce
+  - [ ] `pnpm bootstrap:admin`
+  - [ ] Tes integrasi: undangan kedaluwarsa/habis/balapan, peserta ditolak di aksi admin
+
+## T-07: Tata letak, tema, halaman publik
+
+- Status: todo
+- User story: US-18, US-19
+- Kriteria penerimaan:
+  - [ ] Identitas visual Smartens (warna, tipografi, logo teks sendiri); mode terang/gelap mengikuti sistem + tombol ganti
+  - [ ] Navigasi mobile-first (360 px) dan desktop; footer dengan sumber, disclaimer, privasi
+  - [ ] `/`, `/tentang` (Kepmen 674/2026, disclaimer, penjelasan soal AI), `/privasi` (UU PDP, transfer ke Singapura, hak pengguna, kontak)
+  - [ ] Tes axe: tidak ada pelanggaran serius di kedua tema
+
+## T-08: Admin — undangan & pengguna
+
+- Status: todo
+- User story: US-01, US-02
+- Kriteria penerimaan:
+  - [ ] `/admin/undangan`: buat (kuota, kedaluwarsa, catatan), nonaktifkan, lihat pemakaian
+  - [ ] `/admin/pengguna`: daftar, setel sandi sementara (tampil sekali), nonaktifkan
+  - [ ] Semua aksi tercatat di `audit_log`
+
+## T-09: Admin — tinjauan soal & laporan
+
+- Status: todo
+- User story: US-06, US-07
+- Kriteria penerimaan:
+  - [ ] `/admin/tinjau`: filter subtes/topik/kesulitan/bendera; soal berbendera di atas; pintasan keyboard (S setujui, T tolak, E edit, J/K navigasi)
+  - [ ] Setujui / edit lalu setujui / tolak dengan alasan; tercatat siapa dan kapan
+  - [ ] `/admin/laporan` untuk laporan peserta; `/admin/impor` riwayat impor; peta jumlah soal per topik × kesulitan × status
+  - [ ] Pratinjau soal sama persis dengan tampilan peserta
+
+## T-10: Latihan per topik
+
+- Status: todo
+- User story: US-08
+- Kriteria penerimaan:
+  - [ ] Pilih subtes → topik → kesulitan; soal acak (yang belum dijawab diprioritaskan)
+  - [ ] Setelah menjawab: benar/salah atau bobot, pembahasan (langkah, rumus cepat, trik, alasan bobot TKP), tombol "versi lebih sederhana"
+  - [ ] Lencana "perlu ditinjau" untuk soal yang belum diverifikasi; tombol "laporkan soal"
+  - [ ] Mencatat `jawaban_latihan` dan `aktivitas_harian`
+
+## T-11: Pustaka penilaian & pemilihan soal
+
+- Status: todo
+- User story: US-09, US-10
+- Kriteria penerimaan:
+  - [ ] Fungsi murni skor SKD/SKB dan evaluasi 3 skema ambang batas dari snapshot pengaturan
+  - [ ] Pemilihan soal: kuota per topik, campuran kesulitan, prioritas soal belum dilihat, deteksi stok kurang
+  - [ ] Tes unit termasuk nilai batas (65/80/166, total 311 & TIU 85, total 286 & TIU 60) dan kasus kosong
+
+## T-12: Simulasi — API sesi
+
+- Status: todo
+- User story: US-09
+- Kriteria penerimaan:
+  - [ ] `POST /api/simulasi`, `GET /api/simulasi/[id]` (tanpa kunci), `PUT …/jawaban`, `POST …/selesai` sesuai ARSITEKTUR §7
+  - [ ] Satu sesi berjalan per pengguna; jawaban ditolak setelah batas + 30 dtk; finalisasi idempoten dan otomatis saat diakses
+  - [ ] Tes integrasi: IDOR (sesi orang lain → 404), lewat batas waktu, selesai ganda
+
+## T-13: Simulasi — antarmuka CAT & hasil
+
+- Status: todo
+- User story: US-09, US-10
+- Kriteria penerimaan:
+  - [ ] Layar CAT: soal, opsi, ragu-ragu, sebelumnya/berikutnya, panel nomor (status warna + ikon), timer yang tidak hanya mengandalkan warna
+  - [ ] Autosave dengan antrean `localStorage` + banner "belum tersimpan"; lanjut setelah refresh
+  - [ ] Konfirmasi selesai (menampilkan jumlah kosong/ragu); kirim otomatis saat waktu habis
+  - [ ] `/simulasi/[id]/hasil`: skor per subtes, status 3 skema, pembahasan semua soal
+  - [ ] E2E: simulasi singkat (durasi uji) di 360 px + keyboard-only
+
+## T-14: Akun & hak data pribadi
+
+- Status: todo
+- User story: US-03
+- Kriteria penerimaan:
+  - [ ] `/akun`: nama panggilan, ubah sandi, zona waktu (WIB/WITA/WIT)
+  - [ ] Unduh data JSON (semua tabel milik pengguna)
+  - [ ] Hapus akun (ketik "HAPUS" + sandi) → cascade; tes integrasi memastikan tidak ada sisa baris
+
+## T-15: QA & rilis R1
+
+- Status: todo
+- User story: semua R1
+- Kriteria penerimaan:
+  - [ ] Repo GitHub + Vercel + Neon `staging`/`main` + peran DB; variabel env diset di Vercel
+  - [ ] Skill `review-standar-website` dijalankan; temuan kritis diperbaiki
+  - [ ] UAT admin di staging (ponsel + laptop); ≥ 500 soal terverifikasi
+  - [ ] Checklist Fase 6 (HTTPS, header, privasi, backup, rollback); deploy produksi setelah persetujuan eksplisit
+
+## R2 — Belajar & analisis
+
+## T-16: Materi — `/buat-materi`, impor, halaman belajar
+
+- Status: todo · User story: US-11, US-12
+- Kriteria penerimaan:
+  - [ ] Perintah `/buat-materi`; skema + impor materi dan kartu
+  - [ ] `/belajar/[subtes]/[topik]`: ringkasan, versi sederhana, tautan ke latihan topik
+  - [ ] Markdown dirender tanpa HTML mentah
+
+## T-17: Kartu hafalan (Leitner)
+
+- Status: todo · User story: US-11
+- Kriteria penerimaan:
+  - [ ] Kotak 1–5 dengan jeda 1/2/4/8/16 hari; tombol "sudah hafal"/"ulangi"; jumlah kartu jatuh tempo di dasbor
+  - [ ] Tes unit Leitner
+
+## T-18: Analisis hasil
+
+- Status: todo · User story: US-13
+- Kriteria penerimaan:
+  - [ ] Grafik skor per subtes per simulasi (dengan garis ambang batas umum), aksesibel (tabel alternatif)
+  - [ ] 5 topik terlemah (minimal 5 jawaban, 30 hari terakhir) + tombol latihan
+
+## T-19: Dasbor, streak, lencana
+
+- Status: todo · User story: US-14
+- Kriteria penerimaan:
+  - [ ] Progres per subtes, streak sesuai zona waktu pengguna, minimal 8 lencana (simulasi pertama, lolos ambang batas umum, streak 7/30 hari, 100/500 soal, semua topik dicoba, …)
+  - [ ] Tes unit streak lintas zona waktu
+
+## T-20: TIU figural
+
+- Status: todo · User story: US-15
+- Kriteria penerimaan:
+  - [ ] Generator SVG deterministik untuk serial, analogi, penalaran matriks (+ teks alternatif)
+  - [ ] `figural-generate` + `/bahas-figural` → `content/figural/`; impor seperti soal lain
+  - [ ] Simulasi memakai figural sesuai kuota topik; tampil jelas di 360 px dan mode gelap
+
+## T-21: Admin — kisi-kisi turunan & pengaturan
+
+- Status: todo · User story: US-04, US-10
+- Kriteria penerimaan:
+  - [ ] Setujui/ubah subtopik turunan; ubah pengaturan seleksi beserta rujukan (tercatat di audit)
+  - [ ] Laporan "konten belum lengkap" (tanpa versi sederhana/materi)
+
+## T-22: QA & rilis R2
+
+- Status: todo
+- Kriteria penerimaan: review standar, UAT, deploy setelah persetujuan
+
+## R3 — SKB
+
+## T-23: Jabatan & konten SKB
+
+- Status: todo · User story: US-16
+- Kriteria penerimaan:
+  - [ ] `content/skb/<jabatan>/jabatan.json` untuk Guru, Pranata Komputer AP, Analis SDM Aparatur AP
+  - [ ] Perintah `/buat-soal-skb`; validasi + impor; tinjauan memakai antrean yang sama (filter jabatan)
+
+## T-24: Latihan & simulasi SKB
+
+- Status: todo · User story: US-17
+- Kriteria penerimaan:
+  - [ ] Pilih jabatan sasaran; latihan per jabatan
+  - [ ] Simulasi SKB 80/100 soal, 90 menit (opsi 120), skor benar 5; memakai komponen CAT yang sama
+
+## T-25: QA & rilis R3
+
+- Status: todo
+- Kriteria penerimaan: review standar, UAT, deploy setelah persetujuan
