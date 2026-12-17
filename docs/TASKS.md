@@ -64,13 +64,13 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-05: Perintah Claude Code untuk konten (+ batch percobaan)
 
-- Status: doing
+- Status: review
 - User story: US-05
 - Kriteria penerimaan:
   - [x] `.claude/commands/buat-soal.md` dan `periksa-soal.md` dengan instruksi baku (acuan Kepmen, format, larangan menyalin, panduan kesulitan, pembahasan + versi sederhana)
   - [x] Panduan singkat alur konten di README
   - [x] Batch percobaan: 10 soal per subtes (TWK, TIU numerik, TKP) lolos `content:validate`
-  - [ ] Admin menilai kualitas batch percobaan; prompt diperbaiki sebelum produksi massal
+  - [x] Admin menilai kualitas batch percobaan; prompt diperbaiki sebelum produksi massal
 
 ## T-06: Autentikasi
 
