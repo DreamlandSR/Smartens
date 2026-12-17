@@ -18,15 +18,13 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
+      # pnpm harus terpasang SEBELUM setup-node: setup-node v5 otomatis menyalakan cache pnpm
+      # karena ada `packageManager` di package.json. Versi pnpm dibaca dari kolom itu.
+      - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v5
         with:
           node-version: 22
-      - run: corepack enable pnpm
-      - name: Cache pnpm store
-        uses: actions/cache@v4
-        with:
-          path: ~/.local/share/pnpm/store
-          key: pnpm-${{ runner.os }}-${{ hashFiles('pnpm-lock.yaml') }}
+          cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm lint
       - run: pnpm format:check
@@ -42,10 +40,13 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
+      # pnpm harus terpasang SEBELUM setup-node: setup-node v5 otomatis menyalakan cache pnpm
+      # karena ada `packageManager` di package.json. Versi pnpm dibaca dari kolom itu.
+      - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v5
         with:
           node-version: 22
-      - run: corepack enable pnpm
+          cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm exec playwright install --with-deps chromium
       - run: pnpm build
