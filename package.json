@@ -20,10 +20,12 @@
     "content:validate": "tsx scripts/content-validate.ts",
     "content:import": "tsx scripts/content-import.ts",
     "content:tanpa-kunci": "tsx scripts/soal-tanpa-kunci.ts",
-    "content:tulis-periksa": "tsx scripts/tulis-periksa.ts"
+    "content:tulis-periksa": "tsx scripts/tulis-periksa.ts",
+    "bootstrap:admin": "tsx scripts/bootstrap-admin.ts"
   },
   "dependencies": {
     "@neondatabase/serverless": "1.2.2",
+    "better-auth": "^1.7.30",
     "drizzle-orm": "0.45.4",
     "next": "16.5.3",
     "react": "19.3.1",
@@ -32,6 +34,7 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@electric-sql/pglite": "^0.6.3",
     "@playwright/test": "1.66.0",
     "@tailwindcss/turbopack": "4.3.3",

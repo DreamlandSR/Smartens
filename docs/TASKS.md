@@ -64,25 +64,25 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-05: Perintah Claude Code untuk konten (+ batch percobaan)
 
-- Status: doing
+- Status: review
 - User story: US-05
 - Kriteria penerimaan:
   - [x] `.claude/commands/buat-soal.md` dan `periksa-soal.md` dengan instruksi baku (acuan Kepmen, format, larangan menyalin, panduan kesulitan, pembahasan + versi sederhana)
   - [x] Panduan singkat alur konten di README
   - [x] Batch percobaan: 10 soal per subtes (TWK, TIU numerik, TKP) lolos `content:validate`
-  - [ ] Admin menilai kualitas batch percobaan; prompt diperbaiki sebelum produksi massal
+  - [x] Admin menilai kualitas batch percobaan; prompt diperbaiki sebelum produksi massal
 
 ## T-06: Autentikasi
 
-- Status: todo
+- Status: review
 - User story: US-01, US-02
 - Kriteria penerimaan:
-  - [ ] Better Auth (email + sandi, plugin admin), tabel + migrasi, batasan laju di DB (5 kali per 15 menit)
-  - [ ] `/daftar` dengan kode undangan (transaksi + kunci baris), persetujuan privasi berversi
-  - [ ] `/masuk`, keluar, `/ganti-sandi` wajib bila `must_change_password`
-  - [ ] `requireUser()`/`requireAdmin()`; `proxy.ts` (cek optimistis) + header keamanan + CSP nonce
-  - [ ] `pnpm bootstrap:admin`
-  - [ ] Tes integrasi: undangan kedaluwarsa/habis/balapan, peserta ditolak di aksi admin
+  - [x] Better Auth (email + sandi, plugin admin), tabel + migrasi, batasan laju di DB (5 kali per 15 menit)
+  - [x] `/daftar` dengan kode undangan (transaksi + kunci baris), persetujuan privasi berversi
+  - [x] `/masuk`, keluar, `/ganti-sandi` wajib bila `must_change_password`
+  - [x] `requireUser()`/`requireAdmin()`; `proxy.ts` (cek optimistis) + header keamanan + CSP nonce
+  - [x] `pnpm bootstrap:admin`
+  - [x] Tes integrasi: undangan kedaluwarsa/habis/balapan, peserta ditolak di aksi admin
 
 ## T-07: Tata letak, tema, halaman publik
 
