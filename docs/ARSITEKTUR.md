@@ -134,6 +134,13 @@ Aturan validasi (`pnpm content:validate`, juga dijalankan di CI):
 - Kemiripan: n-gram trigram + Jaccard terhadap semua soal lain. Kemiripan > 0,8 diberi bendera, > 0,95 ditolak.
 - `pembahasan.langkah` minimal 1 butir dan `versiSederhana` wajib ada.
 
+Tambahan format (diputuskan di T-03, lihat `src/lib/content/schema.ts`):
+
+- `hitung.jenis`: `deret` (`aturan` dengan variabel `x` = suku sebelumnya, `y` = dua suku sebelumnya, `n` = urutan suku; daftar aturan dipakai bergiliran; `mulaiDari` bawaan 2), `ekspresi`, atau `perbandingan` (`x`, `y` → opsi kunci "X > Y"/"X < Y"/"X = Y"). Ekspresi dihitung evaluator aman tanpa `eval`.
+- `periksa` (opsional): hasil `/periksa-soal` (`cocok`/`beda`/`ragu`). Soal tanpa `periksa` diberi bendera `belum-diperiksa`.
+- Subtopik turunan didaftarkan di `kisi-kisi/*.json` → `subtopik[]` (status `draf`/`disetujui`). Subtopik tak terdaftar = galat; `draf` = bendera.
+- Kode bendera: `belum-diperiksa`, `periksa-beda`, `periksa-ragu`, `subtopik-draf`, `mirip`.
+
 `pnpm content:import` (lokal, memakai `CONTENT_IMPORT_DATABASE_URL`):
 
 - Upsert per `id`. Soal baru masuk dengan status `perlu_ditinjau`.

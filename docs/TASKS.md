@@ -42,15 +42,15 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-03: Skema konten + `content:validate`
 
-- Status: todo
+- Status: review
 - User story: US-05
 - Kriteria penerimaan:
-  - [ ] Skema Zod untuk batch soal, materi, jabatan (`src/lib/content/schema.ts`)
-  - [ ] Validasi: 5 opsi, kunci valid, bobot TKP {1..5} unik + alasan, topik ada di kisi-kisi, `versiSederhana` wajib
-  - [ ] Hitung ulang `hitung` (deret, aritmetika dasar, perbandingan) dan cocokkan dengan opsi kunci
-  - [ ] Kemiripan trigram/Jaccard: > 0,8 diberi bendera, > 0,95 ditolak
-  - [ ] Pesan galat menyebut file, ID soal, dan aturan yang dilanggar; kode keluar ≠ 0 bila gagal
-  - [ ] Tes unit untuk setiap aturan
+  - [x] Skema Zod untuk batch soal, materi, jabatan (`src/lib/content/schema.ts`)
+  - [x] Validasi: 5 opsi, kunci valid, bobot TKP {1..5} unik + alasan, topik ada di kisi-kisi, `versiSederhana` wajib
+  - [x] Hitung ulang `hitung` (deret, aritmetika dasar, perbandingan) dan cocokkan dengan opsi kunci
+  - [x] Kemiripan trigram/Jaccard: > 0,8 diberi bendera, > 0,95 ditolak
+  - [x] Pesan galat menyebut file, ID soal, dan aturan yang dilanggar; kode keluar ≠ 0 bila gagal
+  - [x] Tes unit untuk setiap aturan
 
 ## T-04: `content:import` + peran impor
 
