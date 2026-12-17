@@ -1,5 +1,5 @@
 /**
- * Menjalankan seed dasar ke DB. Pakai: `pnpm db:seed`
+ * Menjalankan seed dasar ke DB. Pakai: `pnpm db:seed [--timpa-pengaturan]`
  * Memakai CONTENT_IMPORT_DATABASE_URL (peran content_import), atau DATABASE_URL untuk lokal.
  */
 import { config } from "dotenv";
@@ -17,7 +17,10 @@ async function main() {
   const pool = new Pool({ connectionString: url });
   try {
     const { kisiKisi, seleksi } = await muatKontenDasar();
-    const hasil = await seedDasar(drizzle({ client: pool, schema }), kisiKisi, seleksi);
+    const timpaPengaturan = process.argv.includes("--timpa-pengaturan");
+    const hasil = await seedDasar(drizzle({ client: pool, schema }), kisiKisi, seleksi, {
+      timpaPengaturan,
+    });
     console.log(
       `Seed selesai: ${hasil.subtes} subtes, ${hasil.topik} topik, ${hasil.pengaturan} pengaturan.`,
     );
