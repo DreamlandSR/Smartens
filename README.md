@@ -35,6 +35,7 @@ pnpm dev                     # http://localhost:3000
 | `pnpm db:generate` | Membuat migrasi SQL dari `src/db/schema.ts` |
 | `pnpm db:migrate` | Menjalankan migrasi (peran `migrator`; staging dulu, produksi setelah persetujuan) |
 | `pnpm db:seed [--timpa-pengaturan]` | Memuat kisi-kisi + pengaturan seleksi dari `content/` (idempoten; pengaturan yang ada tidak ditimpa kecuali dengan flag) |
+| `pnpm bootstrap:admin [--undangan=N]` | Membuat admin pertama dari `ADMIN_EMAIL` (sandi diminta interaktif); opsional sekaligus kode undangan untuk N orang |
 | `pnpm content:validate [--bendera]` | Memeriksa seluruh `content/` (gagal bila ada galat; `--bendera` merinci bendera) |
 | `pnpm content:import [--dry-run]` | Validasi lalu impor `content/` ke DB (peran `content_import`); soal bermasalah dilewati |
 | `pnpm content:tanpa-kunci <berkas/folder> [--semua]` | Mencetak soal tanpa kunci/bobot/pembahasan (dipakai `/periksa-soal`) |

@@ -251,8 +251,8 @@ Perilaku simulasi:
 
 ## 8. Autentikasi & otorisasi
 
-- **Daftar:** form → aksi `daftar` → transaksi: kunci baris `invite_code` (`FOR UPDATE`), cek berlaku dan kuota → `auth.api.signUpEmail` → `used_count + 1` → simpan versi dan waktu persetujuan. Peran bawaan `peserta`.
-- **Masuk:** Better Auth email + kata sandi. Batasan laju: 5 percobaan per 15 menit untuk `/sign-in/email`. Cookie sesi `httpOnly`, `Secure`, `SameSite=Lax`, prefiks `__Secure-`.
+- **Daftar:** form → aksi `daftar` (batas laju 5×/15 menit per IP) → **pesan slot** undangan dengan satu `UPDATE … SET used_count = used_count + 1 WHERE code = ? AND aktif AND belum kedaluwarsa AND used_count < max_uses RETURNING id` (atomik, aman dari balapan; diuji 5 pendaftar serentak pada kuota 2) → `auth.api.signUpEmail` → bila gagal, slot dikembalikan → simpan versi dan waktu persetujuan. Peran bawaan `peserta`. Endpoint publik `/api/auth/sign-up/*` ditutup (404); pendaftaran hanya lewat aksi ini. _(Revisi T-06: menggantikan rencana `SELECT … FOR UPDATE` yang menahan transaksi selama pembuatan akun.)_
+- **Masuk:** Better Auth email + kata sandi lewat Server Action. Batasan laju di tabel `rate_limit`: 5 percobaan per 15 menit per IP (+10 per email), baik di aksi `masuk` maupun endpoint `/api/auth/sign-in/email`. Kunci batas laju memakai hash IP/email, bukan nilai mentah. Cookie sesi `httpOnly`, `Secure`, `SameSite=Lax`, prefiks `__Secure-`.
 - **Admin pertama:** `pnpm bootstrap:admin` (sekali, lokal) membuat akun admin dari `ADMIN_EMAIL` dengan kata sandi yang diminta interaktif.
 - **Lupa sandi:** admin menekan "setel sandi sementara" (plugin admin Better Auth) → peserta wajib mengganti saat masuk.
 - **Otorisasi:**
@@ -270,6 +270,7 @@ Perilaku simulasi:
 
 ## 9. Keamanan & privasi (ringkas)
 
+- **Render dinamis:** `cacheComponents` tidak dipakai, karena CSP bernonce tidak kompatibel dengan static shell/partial prerendering (dokumentasi Next 16). Layout akar memanggil `connection()` sehingga setiap halaman mendapat nonce. Untuk skala Smartens, biaya render per permintaan tidak berarti.
 - **Header** (di `proxy.ts`/`next.config`): CSP dengan nonce (`default-src 'self'`, tanpa sumber pihak ketiga), HSTS, `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, `Permissions-Policy` minimal, `frame-ancestors 'none'`.
 - Markdown konten dirender **tanpa HTML mentah** (sanitasi), dan SVG figural dibuat oleh kode sendiri, sehingga konten impor tidak bisa menyisipkan skrip.
 - **Tanpa analitik pihak ketiga** di MVP; log server tidak memuat kata sandi, token, atau isi jawaban.

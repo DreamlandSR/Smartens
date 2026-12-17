@@ -6,11 +6,16 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 
 ### Ditambahkan
 
+- T-06: autentikasi Better Auth (email + sandi, plugin admin): `/masuk`, `/daftar` dengan kode undangan dan persetujuan privasi berversi, `/ganti-sandi` (wajib bila sandi sementara), keluar; `requireUser()`/`requireAdmin()`; batas laju di DB; `proxy.ts` dengan cek sesi optimistis dan CSP bernonce; header keamanan; `pnpm bootstrap:admin`; tes e2e axe.
+
 - T-05: perintah Claude Code `/buat-soal` dan `/periksa-soal` (pemeriksa tidak melihat kunci; perbandingan oleh kode), skrip `content:tanpa-kunci` dan `content:tulis-periksa`, batch percobaan 30 soal (TWK, TIU numerik, TKP).
 
 - T-04: `pnpm content:import [--dry-run]` — impor idempoten (soal baru `perlu_ditinjau`, soal terverifikasi yang berubah kembali ditinjau, soal ditolak tidak ditimpa, bendera diperbarui), subtopik turunan, jabatan, materi & kartu, catatan `import_run`.
 
 ### Diubah
+
+- `cacheComponents` dimatikan; semua halaman dirender dinamis agar CSP bernonce berlaku.
+- Klien DB dibuat saat pertama dipakai (build tidak butuh `DATABASE_URL`).
 
 - Pembaca angka opsi mengenali satuan gabungan (mis. "48 km/jam").
 
