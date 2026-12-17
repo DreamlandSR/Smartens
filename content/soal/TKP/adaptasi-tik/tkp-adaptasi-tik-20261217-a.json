@@ -23,7 +23,7 @@
         {
           "k": "B",
           "teks": "Tetap memakai surat kertas sampai benar-benar diwajibkan",
-          "bobot": 2
+          "bobot": 1
         },
         {
           "k": "C",
@@ -38,7 +38,7 @@
         {
           "k": "E",
           "teks": "Meminta rekan mengerjakan bagian persuratan Anda",
-          "bobot": 1
+          "bobot": 2
         }
       ],
       "pembahasan": {
@@ -47,20 +47,20 @@
           "Belajar mandiri dan langsung menerapkan adalah bentuk adaptasi terbaik."
         ],
         "rumusCepat": null,
-        "trik": "Urutan umum: belajar mandiri + praktik (5) → minta diajari (4) → menunggu pelatihan (3) → menolak (2) → melempar tugas (1).",
+        "trik": "Urutan umum: belajar mandiri + praktik (5) → minta diajari (4) → menunggu pelatihan (3) → melempar tugas (2) → menolak teknologi (1).",
         "alasanBobot": {
           "A": "Bobot 5: mandiri, proaktif, dan segera memanfaatkan TIK untuk mempermudah tugas.",
-          "B": "Bobot 2: menolak perubahan.",
+          "B": "Bobot 1: menolak perubahan dan tetap memakai cara lama; bertentangan langsung dengan adaptasi TIK.",
           "C": "Bobot 3: menerima perubahan, tetapi pasif.",
           "D": "Bobot 4: proaktif belajar dari orang lain.",
-          "E": "Bobot 1: menghindari perubahan dan membebani rekan."
+          "E": "Bobot 2: menghindari belajar dan membebani rekan, meski pekerjaan tetap berjalan."
         }
       },
       "versiSederhana": "Pelajari panduannya sendiri dan langsung coba dipakai.",
       "periksa": {
-        "hasil": "ragu",
+        "hasil": "cocok",
         "jawabanAi": "A",
-        "catatan": "pemeriksa: terbaik A (bobot 5), terburuk B (bobot 2); Urutan dua opsi terbawah bisa diperdebatkan: B (menolak beralih) dan E (melimpahkan pekerjaan ke rekan) sama-sama lemah.",
+        "catatan": "pemeriksa: terbaik A (bobot 5), terburuk B (bobot 1)",
         "tanggal": "2026-12-17"
       }
     },

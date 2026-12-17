@@ -75,7 +75,7 @@
         {
           "k": "A",
           "teks": "Mengabaikannya karena urusan media sosial adalah tugas humas",
-          "bobot": 1
+          "bobot": 2
         },
         {
           "k": "B",
@@ -95,7 +95,7 @@
         {
           "k": "E",
           "teks": "Membalas komentar itu dari akun pribadi untuk membela instansi",
-          "bobot": 2
+          "bobot": 1
         }
       ],
       "pembahasan": {
@@ -106,18 +106,18 @@
         "rumusCepat": null,
         "trik": "Waspadai opsi yang tampak aktif tetapi di luar kewenangan (membalas atas nama instansi dari akun pribadi).",
         "alasanBobot": {
-          "A": "Bobot 1: tidak peduli terhadap kualitas layanan.",
+          "A": "Bobot 2: tidak peduli terhadap kualitas layanan, tetapi tidak menambah masalah.",
           "B": "Bobot 5: menindaklanjuti sesuai kewenangan dan berorientasi perbaikan layanan berkelanjutan.",
           "C": "Bobot 4: responsif dan melalui jalur yang tepat, tetapi belum menyentuh perbaikan akar masalah.",
           "D": "Bobot 3: ada perbaikan, tetapi terbatas dan tidak sistemik.",
-          "E": "Bobot 2: bertindak di luar kewenangan dan berisiko memperkeruh suasana."
+          "E": "Bobot 1: bertindak di luar kewenangan atas nama instansi dari akun pribadi; berisiko memperkeruh suasana dan merusak citra instansi."
         }
       },
       "versiSederhana": "Catat keluhannya, laporkan, dan usulkan perbaikan; jangan membalas sendiri di media sosial.",
       "periksa": {
-        "hasil": "ragu",
+        "hasil": "cocok",
         "jawabanAi": "B",
-        "catatan": "pemeriksa: terbaik B (bobot 5), terburuk E (bobot 2)",
+        "catatan": "pemeriksa: terbaik B (bobot 5), terburuk E (bobot 1)",
         "tanggal": "2026-12-17"
       }
     }
