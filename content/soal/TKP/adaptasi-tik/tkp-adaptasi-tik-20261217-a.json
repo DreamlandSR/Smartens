@@ -1,0 +1,125 @@
+{
+  "batch": "tkp-adaptasi-tik-20261217-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-17"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf c angka 4)",
+  "soal": [
+    {
+      "id": "tkp-adaptasi-tik-20261217-a-01",
+      "subtes": "TKP",
+      "topik": "adaptasi-tik",
+      "kesulitan": "mudah",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Kantor Anda beralih ke aplikasi persuratan elektronik, sementara Anda belum mahir menggunakannya. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Mempelajari panduan dan materi pelatihan yang tersedia, lalu langsung mempraktikkannya dalam pekerjaan",
+          "bobot": 5
+        },
+        {
+          "k": "B",
+          "teks": "Tetap memakai surat kertas sampai benar-benar diwajibkan",
+          "bobot": 2
+        },
+        {
+          "k": "C",
+          "teks": "Menunggu pelatihan resmi dari instansi",
+          "bobot": 3
+        },
+        {
+          "k": "D",
+          "teks": "Meminta rekan yang mahir mengajari Anda",
+          "bobot": 4
+        },
+        {
+          "k": "E",
+          "teks": "Meminta rekan mengerjakan bagian persuratan Anda",
+          "bobot": 1
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Adaptasi TIK menilai penerimaan dan pemanfaatan teknologi secara bijak untuk mempermudah tugas.",
+          "Belajar mandiri dan langsung menerapkan adalah bentuk adaptasi terbaik."
+        ],
+        "rumusCepat": null,
+        "trik": "Urutan umum: belajar mandiri + praktik (5) → minta diajari (4) → menunggu pelatihan (3) → menolak (2) → melempar tugas (1).",
+        "alasanBobot": {
+          "A": "Bobot 5: mandiri, proaktif, dan segera memanfaatkan TIK untuk mempermudah tugas.",
+          "B": "Bobot 2: menolak perubahan.",
+          "C": "Bobot 3: menerima perubahan, tetapi pasif.",
+          "D": "Bobot 4: proaktif belajar dari orang lain.",
+          "E": "Bobot 1: menghindari perubahan dan membebani rekan."
+        }
+      },
+      "versiSederhana": "Pelajari panduannya sendiri dan langsung coba dipakai.",
+      "periksa": {
+        "hasil": "ragu",
+        "jawabanAi": "A",
+        "catatan": "pemeriksa: terbaik A (bobot 5), terburuk B (bobot 2); Urutan dua opsi terbawah bisa diperdebatkan: B (menolak beralih) dan E (melimpahkan pekerjaan ke rekan) sama-sama lemah.",
+        "tanggal": "2026-12-17"
+      }
+    },
+    {
+      "id": "tkp-adaptasi-tik-20261217-a-02",
+      "subtes": "TKP",
+      "topik": "adaptasi-tik",
+      "kesulitan": "sedang",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Seorang rekan membagikan berkas berisi data pribadi warga melalui grup percakapan umum kantor agar pekerjaan lebih cepat. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Meneruskan berkas itu ke grup lain yang juga membutuhkannya",
+          "bobot": 1
+        },
+        {
+          "k": "B",
+          "teks": "Mengunduh berkas tersebut karena memang dibutuhkan untuk pekerjaan",
+          "bobot": 2
+        },
+        {
+          "k": "C",
+          "teks": "Mengingatkan bahwa data pribadi harus dibagikan melalui kanal resmi yang aman, meminta pesan itu dihapus, dan melapor kepada atasan bila perlu",
+          "bobot": 5
+        },
+        {
+          "k": "D",
+          "teks": "Mengingatkan rekan secara pribadi agar tidak mengulanginya",
+          "bobot": 4
+        },
+        {
+          "k": "E",
+          "teks": "Menyampaikan kepada atasan agar dibuat aturan berbagi berkas",
+          "bobot": 3
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Pemanfaatan TIK harus tetap mematuhi prinsip etis, termasuk pelindungan data pribadi (UU Nomor 27 Tahun 2022).",
+          "Tindakan terbaik menghentikan penyebaran sekaligus mengarahkan ke kanal yang aman."
+        ],
+        "rumusCepat": null,
+        "trik": "Untuk kasus data pribadi, pilih opsi yang menghentikan penyebaran SEKARANG, bukan hanya mencegah di masa depan.",
+        "alasanBobot": {
+          "A": "Bobot 1: memperluas kebocoran data pribadi.",
+          "B": "Bobot 2: memanfaatkan praktik yang tidak aman.",
+          "C": "Bobot 5: menangani risiko saat itu juga sesuai prinsip pelindungan data pribadi dan etika TIK.",
+          "D": "Bobot 4: menegur dengan baik, tetapi berkas masih tersebar.",
+          "E": "Bobot 3: berorientasi perbaikan, tetapi risiko yang sedang terjadi belum ditangani."
+        }
+      },
+      "versiSederhana": "Minta berkas dihapus dan kirim ulang lewat kanal resmi yang aman.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "catatan": "pemeriksa: terbaik C (bobot 5), terburuk A (bobot 1)",
+        "tanggal": "2026-12-17"
+      }
+    }
+  ]
+}

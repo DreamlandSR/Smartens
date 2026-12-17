@@ -1,0 +1,125 @@
+{
+  "batch": "tkp-jejaring-kerja-20261217-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-17"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf c angka 2)",
+  "soal": [
+    {
+      "id": "tkp-jejaring-kerja-20261217-a-01",
+      "subtes": "TKP",
+      "topik": "jejaring-kerja",
+      "kesulitan": "mudah",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Dalam proyek lintas bidang, rekan dari bidang lain terlambat mengirimkan data yang Anda perlukan. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Menghubungi rekan tersebut, menanyakan kendalanya, dan menyepakati jadwal serta format data bersama",
+          "bobot": 5
+        },
+        {
+          "k": "B",
+          "teks": "Mengirim surat resmi permintaan data dengan tenggat yang jelas",
+          "bobot": 4
+        },
+        {
+          "k": "C",
+          "teks": "Meminta atasan menegur bidang tersebut",
+          "bobot": 3
+        },
+        {
+          "k": "D",
+          "teks": "Mengerjakan bagian lain sambil menunggu data datang dengan sendirinya",
+          "bobot": 2
+        },
+        {
+          "k": "E",
+          "teks": "Memakai data perkiraan sendiri tanpa memberi tahu siapa pun",
+          "bobot": 1
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Jejaring kerja menilai kemampuan membangun dan memelihara kolaborasi internal maupun eksternal.",
+          "Komunikasi langsung dan kesepakatan bersama adalah wujud kolaborasi terbaik."
+        ],
+        "rumusCepat": null,
+        "trik": "Dalam jejaring kerja, opsi yang melibatkan komunikasi dua arah dan kesepakatan bersama biasanya berbobot tertinggi.",
+        "alasanBobot": {
+          "A": "Bobot 5: membangun kolaborasi aktif dan menyelesaikan hambatan bersama.",
+          "B": "Bobot 4: tegas dan tertib, tetapi kurang menggali kendala rekan.",
+          "C": "Bobot 3: mengandalkan hierarki sebelum mencoba berkomunikasi langsung.",
+          "D": "Bobot 2: pasif; hambatan kerja sama dibiarkan.",
+          "E": "Bobot 1: merusak kepercayaan dan kualitas hasil."
+        }
+      },
+      "versiSederhana": "Hubungi rekannya, cari tahu masalahnya, lalu sepakati jadwal bersama.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "catatan": "pemeriksa: terbaik A (bobot 5), terburuk E (bobot 1)",
+        "tanggal": "2026-12-17"
+      }
+    },
+    {
+      "id": "tkp-jejaring-kerja-20261217-a-02",
+      "subtes": "TKP",
+      "topik": "jejaring-kerja",
+      "kesulitan": "sedang",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Anda diundang mewakili unit dalam rapat koordinasi dengan instansi lain, tetapi waktunya bertepatan dengan pekerjaan rutin yang harus selesai hari itu. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Tidak hadir karena pekerjaan rutin lebih penting",
+          "bobot": 1
+        },
+        {
+          "k": "B",
+          "teks": "Meminta notulen rapat dikirimkan kepada Anda saja",
+          "bobot": 2
+        },
+        {
+          "k": "C",
+          "teks": "Mengutus rekan yang memahami materi agar unit tetap terwakili",
+          "bobot": 3
+        },
+        {
+          "k": "D",
+          "teks": "Menghadiri rapat, lalu menyelesaikan pekerjaan rutin setelahnya",
+          "bobot": 4
+        },
+        {
+          "k": "E",
+          "teks": "Mengatur ulang pekerjaan rutin bersama rekan, menghadiri rapat, lalu membagikan hasilnya kepada tim",
+          "bobot": 5
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Rapat koordinasi adalah sarana membangun jejaring eksternal.",
+          "Opsi terbaik memenuhi tugas tersebut tanpa mengorbankan pekerjaan, lalu menyebarkan manfaatnya ke tim."
+        ],
+        "rumusCepat": null,
+        "trik": "Opsi yang menambahkan \"berbagi hasil ke tim\" biasanya lebih tinggi daripada sekadar hadir.",
+        "alasanBobot": {
+          "A": "Bobot 1: mengabaikan kesempatan kolaborasi antarinstansi.",
+          "B": "Bobot 2: pasif dan tidak berkontribusi dalam rapat.",
+          "C": "Bobot 3: unit terwakili, tetapi Anda melepas peran yang ditugaskan.",
+          "D": "Bobot 4: hadir dan bertanggung jawab, tetapi hasil rapat belum dibagikan.",
+          "E": "Bobot 5: menjaga kolaborasi eksternal dan internal sekaligus."
+        }
+      },
+      "versiSederhana": "Atur pekerjaanmu, datang ke rapat, lalu bagikan hasilnya ke tim.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "catatan": "pemeriksa: terbaik E (bobot 5), terburuk A (bobot 1)",
+        "tanggal": "2026-12-17"
+      }
+    }
+  ]
+}

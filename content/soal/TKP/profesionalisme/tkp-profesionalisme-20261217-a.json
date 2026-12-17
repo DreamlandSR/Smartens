@@ -1,0 +1,68 @@
+{
+  "batch": "tkp-profesionalisme-20261217-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-17"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf c angka 5)",
+  "soal": [
+    {
+      "id": "tkp-profesionalisme-20261217-a-01",
+      "subtes": "TKP",
+      "topik": "profesionalisme",
+      "kesulitan": "sedang",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Sehari sebelum tenggat, Anda menemukan kesalahan data pada laporan yang hampir selesai. Memperbaikinya membutuhkan waktu cukup lama. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Mengirim laporan apa adanya karena kesalahannya dianggap kecil",
+          "bobot": 1
+        },
+        {
+          "k": "B",
+          "teks": "Mengirim tepat waktu dengan catatan bahwa ada data yang mungkin keliru",
+          "bobot": 2
+        },
+        {
+          "k": "C",
+          "teks": "Meminta perpanjangan waktu kepada atasan",
+          "bobot": 3
+        },
+        {
+          "k": "D",
+          "teks": "Memperbaiki kesalahan, memberi tahu atasan bila tenggat berisiko terlewati, dan memastikan laporan akurat",
+          "bobot": 5
+        },
+        {
+          "k": "E",
+          "teks": "Lembur untuk memperbaiki agar laporan tetap selesai tepat waktu",
+          "bobot": 4
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Profesionalisme menuntut keahlian, akuntabilitas, integritas, dan komitmen.",
+          "Laporan yang akurat lebih penting daripada sekadar tepat waktu, dan risikonya perlu dikomunikasikan."
+        ],
+        "rumusCepat": null,
+        "trik": "Opsi yang menggabungkan kerja keras dengan komunikasi kepada atasan biasanya mengungguli opsi kerja keras saja.",
+        "alasanBobot": {
+          "A": "Bobot 1: mengabaikan akurasi dan akuntabilitas.",
+          "B": "Bobot 2: jujur, tetapi menyerahkan hasil yang belum layak.",
+          "C": "Bobot 3: bertanggung jawab atas mutu, tetapi belum berusaha memenuhi tenggat.",
+          "D": "Bobot 5: mengutamakan akurasi, akuntabel, dan komunikatif terhadap risiko.",
+          "E": "Bobot 4: berkomitmen terhadap mutu dan tenggat, tetapi tanpa komunikasi risiko."
+        }
+      },
+      "versiSederhana": "Perbaiki dulu kesalahannya dan beri tahu atasan bila mungkin terlambat.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "catatan": "pemeriksa: terbaik D (bobot 5), terburuk A (bobot 1)",
+        "tanggal": "2026-12-17"
+      }
+    }
+  ]
+}

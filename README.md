@@ -35,12 +35,23 @@ pnpm dev                     # http://localhost:3000
 | `pnpm db:generate` | Membuat migrasi SQL dari `src/db/schema.ts` |
 | `pnpm db:migrate` | Menjalankan migrasi (peran `migrator`; staging dulu, produksi setelah persetujuan) |
 | `pnpm db:seed [--timpa-pengaturan]` | Memuat kisi-kisi + pengaturan seleksi dari `content/` (idempoten; pengaturan yang ada tidak ditimpa kecuali dengan flag) |
-
 | `pnpm content:validate [--bendera]` | Memeriksa seluruh `content/` (gagal bila ada galat; `--bendera` merinci bendera) |
-
 | `pnpm content:import [--dry-run]` | Validasi lalu impor `content/` ke DB (peran `content_import`); soal bermasalah dilewati |
+| `pnpm content:tanpa-kunci <berkas/folder> [--semua]` | Mencetak soal tanpa kunci/bobot/pembahasan (dipakai `/periksa-soal`) |
+| `pnpm content:tulis-periksa <jawaban.json>` | Membandingkan jawaban pemeriksa dengan kunci (oleh kode) dan menulis `periksa` |
 
 Hak akses peran DB: `scripts/sql/peran.sql`.
+
+## Alur konten (admin, di komputer sendiri)
+
+Website tidak memanggil AI. Soal dibuat dengan Claude Code memakai langganan admin:
+
+1. `/buat-soal <TWK|TIU|TKP> <slug-topik> <mudah|sedang|sulit|campur> <jumlah>`: menulis batch JSON ke `content/soal/<subtes>/<topik>/` lalu menjalankan validasi. Slug topik ada di `content/kisi-kisi/kepmen-674-2026.json`.
+2. `/periksa-soal <berkas atau folder>`: subagen mengerjakan soal **tanpa melihat kunci**, kode membandingkan jawabannya, lalu hasil `cocok`/`beda`/`ragu` ditulis ke berkas.
+3. Perbaiki soal yang `beda`/`ragu`, lalu `pnpm content:validate --bendera`.
+4. `pnpm content:import --dry-run`, lalu `pnpm content:import`. Soal baru berstatus **perlu ditinjau** sampai admin memverifikasinya di halaman admin.
+
+Aturan isi (orisinal, acuan Kepmen 674/2026, tanpa menyalin soal buku/bimbel/ujian) ada di `.claude/commands/buat-soal.md`.
 
 ## Struktur
 

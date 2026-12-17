@@ -1,0 +1,68 @@
+{
+  "batch": "tkp-anti-radikalisme-20261217-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-17"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf c angka 6)",
+  "soal": [
+    {
+      "id": "tkp-anti-radikalisme-20261217-a-01",
+      "subtes": "TKP",
+      "topik": "anti-radikalisme",
+      "kesulitan": "sedang",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Seorang teman di grup percakapan daring membagikan ajakan untuk \"melawan\" kelompok yang berbeda keyakinan, disertai narasi kebencian. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Diam saja karena itu bagian dari kebebasan berpendapat",
+          "bobot": 1
+        },
+        {
+          "k": "B",
+          "teks": "Keluar dari grup agar tidak ikut terlibat",
+          "bobot": 2
+        },
+        {
+          "k": "C",
+          "teks": "Melaporkan konten itu ke kanal aduan resmi tanpa menanggapi di grup",
+          "bobot": 3
+        },
+        {
+          "k": "D",
+          "teks": "Tidak ikut menyebarkan, mengingatkan dengan santun disertai informasi yang benar, dan melaporkan konten ke kanal aduan resmi",
+          "bobot": 5
+        },
+        {
+          "k": "E",
+          "teks": "Mengingatkan teman itu secara pribadi agar tidak menyebarkan kebencian",
+          "bobot": 4
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Anti radikalisme menilai kemampuan bersikap bijak, menolak kekerasan atau pemaksaan kehendak atas dasar keyakinan, dan menerima perbedaan.",
+          "Sikap terbaik menghentikan penyebaran, meluruskan, dan melapor melalui jalur resmi."
+        ],
+        "rumusCepat": null,
+        "trik": "Opsi terbaik dalam anti radikalisme biasanya gabungan dari: tidak menyebarkan, meluruskan secara santun, dan melapor ke kanal resmi.",
+        "alasanBobot": {
+          "A": "Bobot 1: membiarkan ujaran kebencian menyebar.",
+          "B": "Bobot 2: menghindar tanpa mencegah penyebaran.",
+          "C": "Bobot 3: tepat secara prosedur, tetapi tidak meluruskan anggota grup lain.",
+          "D": "Bobot 5: menolak kekerasan dan kebencian, meluruskan informasi, dan memakai jalur resmi.",
+          "E": "Bobot 4: menegur dengan baik, tetapi konten masih beredar."
+        }
+      },
+      "versiSederhana": "Jangan ikut menyebarkan; ingatkan dengan baik dan laporkan lewat kanal aduan resmi.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "catatan": "pemeriksa: terbaik D (bobot 5), terburuk A (bobot 1)",
+        "tanggal": "2026-12-17"
+      }
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "batch": "tiu-berhitung-20261217-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-17"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf b angka 2) huruf a)",
+  "soal": [
+    {
+      "id": "tiu-berhitung-20261217-a-01",
+      "subtes": "TIU",
+      "topik": "berhitung",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Nilai dari 0,25 × 48 + 3/4 × 16 − 15% × 40 adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "12"
+        },
+        {
+          "k": "B",
+          "teks": "16"
+        },
+        {
+          "k": "C",
+          "teks": "24"
+        },
+        {
+          "k": "D",
+          "teks": "20"
+        },
+        {
+          "k": "E",
+          "teks": "18"
+        }
+      ],
+      "kunci": "E",
+      "hitung": {
+        "jenis": "ekspresi",
+        "ekspresi": "0.25*48 + 3/4*16 - 15%*40"
+      },
+      "pembahasan": {
+        "langkah": ["0,25 × 48 = 48 : 4 = 12", "3/4 × 16 = 12", "15% × 40 = 6", "12 + 12 − 6 = 18"],
+        "rumusCepat": "0,25 = 1/4; 15% × 40 = 10% × 40 + 5% × 40 = 4 + 2",
+        "trik": "Ubah desimal dan persen ke pecahan sederhana agar bisa dihitung di kepala."
+      },
+      "versiSederhana": "Ubah semua ke bentuk mudah: 12 + 12 − 6 = 18.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-17"
+      }
+    },
+    {
+      "id": "tiu-berhitung-20261217-a-02",
+      "subtes": "TIU",
+      "topik": "berhitung",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Hasil dari (1,2)² − (0,8)² adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "0,8"
+        },
+        {
+          "k": "B",
+          "teks": "0,64"
+        },
+        {
+          "k": "C",
+          "teks": "0,4"
+        },
+        {
+          "k": "D",
+          "teks": "1,6"
+        },
+        {
+          "k": "E",
+          "teks": "2"
+        }
+      ],
+      "kunci": "A",
+      "hitung": {
+        "jenis": "ekspresi",
+        "ekspresi": "1.2^2 - 0.8^2"
+      },
+      "pembahasan": {
+        "langkah": [
+          "Gunakan selisih kuadrat: a² − b² = (a + b)(a − b).",
+          "(1,2 + 0,8)(1,2 − 0,8) = 2 × 0,4 = 0,8"
+        ],
+        "rumusCepat": "a² − b² = (a + b)(a − b)",
+        "trik": "Jangan menguadratkan satu per satu; selisih kuadrat jauh lebih cepat."
+      },
+      "versiSederhana": "Jumlahkan (2) lalu kurangkan (0,4), kalikan: 0,8.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-17"
+      }
+    }
+  ]
+}

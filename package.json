@@ -18,7 +18,9 @@
     "db:migrate": "drizzle-kit migrate",
     "db:seed": "tsx scripts/seed.ts",
     "content:validate": "tsx scripts/content-validate.ts",
-    "content:import": "tsx scripts/content-import.ts"
+    "content:import": "tsx scripts/content-import.ts",
+    "content:tanpa-kunci": "tsx scripts/soal-tanpa-kunci.ts",
+    "content:tulis-periksa": "tsx scripts/tulis-periksa.ts"
   },
   "dependencies": {
     "@neondatabase/serverless": "1.2.2",

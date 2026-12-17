@@ -1,0 +1,125 @@
+{
+  "batch": "tkp-sosial-budaya-20261217-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-17"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf c angka 3)",
+  "soal": [
+    {
+      "id": "tkp-sosial-budaya-20261217-a-01",
+      "subtes": "TKP",
+      "topik": "sosial-budaya",
+      "kesulitan": "mudah",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Anda baru ditempatkan di daerah dengan adat yang berbeda dari daerah asal Anda. Warga setempat mengundang Anda ke sebuah upacara adat. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Menolak karena tidak sesuai dengan kebiasaan di daerah asal Anda",
+          "bobot": 1
+        },
+        {
+          "k": "B",
+          "teks": "Menolak dengan sopan karena belum memahami adatnya",
+          "bobot": 2
+        },
+        {
+          "k": "C",
+          "teks": "Hadir sebentar untuk menghormati undangan lalu pamit",
+          "bobot": 3
+        },
+        {
+          "k": "D",
+          "teks": "Hadir dan mengikuti acara sebagai tamu",
+          "bobot": 4
+        },
+        {
+          "k": "E",
+          "teks": "Hadir, mempelajari tata cara yang berlaku, dan menyesuaikan diri dengan hormat",
+          "bobot": 5
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Aspek sosial budaya menilai kemampuan membangun hubungan positif dengan menghargai keragaman.",
+          "Mempelajari dan menyesuaikan diri menunjukkan penghargaan tertinggi."
+        ],
+        "rumusCepat": null,
+        "trik": "Pilih opsi yang menunjukkan keterbukaan DAN usaha memahami budaya setempat.",
+        "alasanBobot": {
+          "A": "Bobot 1: menutup diri terhadap keragaman.",
+          "B": "Bobot 2: sopan, tetapi melewatkan kesempatan membangun hubungan.",
+          "C": "Bobot 3: menghargai, tetapi keterlibatannya minim.",
+          "D": "Bobot 4: menghargai dan terlibat, tetapi belum berupaya memahami.",
+          "E": "Bobot 5: menghargai keragaman sekaligus aktif membangun hubungan sosial yang harmonis."
+        }
+      },
+      "versiSederhana": "Datang, pelajari adatnya, dan ikuti dengan hormat.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "catatan": "pemeriksa: terbaik E (bobot 5), terburuk A (bobot 1)",
+        "tanggal": "2026-12-17"
+      }
+    },
+    {
+      "id": "tkp-sosial-budaya-20261217-a-02",
+      "subtes": "TKP",
+      "topik": "sosial-budaya",
+      "kesulitan": "sedang",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Rekan kerja baru dari suku yang berbeda sering diejek logat bicaranya oleh beberapa rekan lain. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Ikut tertawa agar suasana tetap cair",
+          "bobot": 1
+        },
+        {
+          "k": "B",
+          "teks": "Menegur dengan baik rekan yang mengejek, mengajak semua saling menghargai, dan mendukung rekan baru",
+          "bobot": 5
+        },
+        {
+          "k": "C",
+          "teks": "Mendekati rekan baru dan memberi dukungan agar ia merasa nyaman",
+          "bobot": 4
+        },
+        {
+          "k": "D",
+          "teks": "Melaporkan kejadian itu kepada atasan",
+          "bobot": 3
+        },
+        {
+          "k": "E",
+          "teks": "Tidak ikut mengejek, tetapi juga tidak berbuat apa-apa",
+          "bobot": 2
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Lingkungan kerja yang harmonis memerlukan penghargaan terhadap latar belakang yang berbeda.",
+          "Sikap terbaik menghentikan perilaku merendahkan sekaligus merangkul semua pihak."
+        ],
+        "rumusCepat": null,
+        "trik": "Bedakan \"mendukung korban\" (4) dengan \"menghentikan perilaku + merangkul semua pihak\" (5).",
+        "alasanBobot": {
+          "A": "Bobot 1: turut merendahkan dan merusak keharmonisan.",
+          "B": "Bobot 5: menghentikan perilaku merendahkan dan membangun lingkungan yang inklusif.",
+          "C": "Bobot 4: peduli kepada korban, tetapi perilaku mengejek belum dihentikan.",
+          "D": "Bobot 3: ada tindakan, tetapi tanpa upaya langsung memperbaiki hubungan.",
+          "E": "Bobot 2: netral pasif; tidak membantu terciptanya harmoni."
+        }
+      },
+      "versiSederhana": "Tegur yang mengejek dengan baik dan ajak semua saling menghargai.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "catatan": "pemeriksa: terbaik B (bobot 5), terburuk A (bobot 1)",
+        "tanggal": "2026-12-17"
+      }
+    }
+  ]
+}

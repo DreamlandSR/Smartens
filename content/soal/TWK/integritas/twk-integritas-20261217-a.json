@@ -1,0 +1,103 @@
+{
+  "batch": "twk-integritas-20261217-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-17"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf a angka 2)",
+  "soal": [
+    {
+      "id": "twk-integritas-20261217-a-01",
+      "subtes": "TWK",
+      "topik": "integritas",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Anda adalah staf keuangan. Menjelang akhir tahun anggaran, atasan meminta Anda menandatangani berita acara serah terima barang yang sebenarnya belum diterima, dengan alasan anggaran harus terserap tepat waktu. Sikap yang paling mencerminkan integritas adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Menolak menandatangani, menjelaskan risikonya, dan mengusulkan penyelesaian sesuai ketentuan, misalnya mencatat keterlambatan sesuai kontrak"
+        },
+        {
+          "k": "B",
+          "teks": "Menandatangani karena itu perintah atasan dan tanggung jawab ada padanya"
+        },
+        {
+          "k": "C",
+          "teks": "Menandatangani dengan catatan lisan bahwa barang akan menyusul"
+        },
+        {
+          "k": "D",
+          "teks": "Menunda tanda tangan tanpa memberi penjelasan sampai barang datang"
+        },
+        {
+          "k": "E",
+          "teks": "Langsung menyebarkan permintaan atasan tersebut ke media sosial"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Integritas berarti keselarasan pikiran, perkataan, dan tindakan berdasarkan kejujuran dan tanggung jawab.",
+          "Menandatangani dokumen yang isinya tidak benar (B, C) adalah ketidakjujuran meskipun diperintah.",
+          "D tidak menyelesaikan masalah dan tidak komunikatif; E melanggar etika dan saluran pelaporan yang semestinya.",
+          "A menolak ketidakjujuran sekaligus tetap mencari jalan keluar yang sah."
+        ],
+        "rumusCepat": null,
+        "trik": "Opsi terbaik dalam soal integritas biasanya menolak pelanggaran DAN menawarkan solusi sesuai aturan, bukan sekadar menolak atau melapor ke publik."
+      },
+      "versiSederhana": "Jangan tanda tangan dokumen yang tidak benar, tapi bantu cari cara yang sesuai aturan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-17"
+      }
+    },
+    {
+      "id": "twk-integritas-20261217-a-02",
+      "subtes": "TWK",
+      "topik": "integritas",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Menurut Undang-Undang Nomor 20 Tahun 2001 tentang Perubahan atas UU Nomor 31 Tahun 1999 tentang Pemberantasan Tindak Pidana Korupsi, penerima gratifikasi wajib melaporkannya kepada Komisi Pemberantasan Korupsi paling lambat ... sejak gratifikasi diterima.",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "7 hari kerja"
+        },
+        {
+          "k": "B",
+          "teks": "14 hari kerja"
+        },
+        {
+          "k": "C",
+          "teks": "60 hari kerja"
+        },
+        {
+          "k": "D",
+          "teks": "90 hari kerja"
+        },
+        {
+          "k": "E",
+          "teks": "30 hari kerja"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Pasal 12C ayat (1) UU 20/2001: gratifikasi tidak dianggap suap bila dilaporkan kepada KPK.",
+          "Pasal 12C ayat (2): laporan wajib disampaikan paling lambat 30 (tiga puluh) hari kerja sejak tanggal gratifikasi diterima."
+        ],
+        "rumusCepat": null,
+        "trik": "Ingat pasangan \"12C – 30 hari kerja\"."
+      },
+      "versiSederhana": "Kalau menerima hadiah terkait jabatan, laporkan ke KPK paling lambat 30 hari kerja.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-17"
+      }
+    }
+  ]
+}
