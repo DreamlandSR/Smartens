@@ -1,4 +1,7 @@
+# Skrip build dependensi dimatikan kecuali perlu. esbuild memakai biner dari
+# dependensi opsional (@esbuild/<platform>), jadi postinstall-nya tidak dibutuhkan.
 allowBuilds:
+  esbuild: false
   sharp: false
   unrs-resolver: false
 minimumReleaseAgeExclude:
