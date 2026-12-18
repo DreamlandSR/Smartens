@@ -68,14 +68,11 @@ export function FormDaftar({ kode }: { kode?: string }) {
               required
               aria-invalid={g.setuju ? true : undefined}
               aria-describedby={g.setuju ? "f-setuju-galat" : undefined}
-              className="mt-1 size-5 shrink-0 accent-blue-700"
+              className="mt-1 size-5 shrink-0 accent-[var(--utama)]"
             />
             <label htmlFor="f-setuju" className="text-sm">
               Saya menyetujui{" "}
-              <Link
-                href="/privasi"
-                className="font-medium text-blue-700 underline dark:text-blue-400"
-              >
+              <Link href="/privasi" className="text-utama font-medium underline underline-offset-2">
                 Kebijakan Privasi
               </Link>
               : Smartens hanya menyimpan nama panggilan, email, dan riwayat latihan saya, dan saya
@@ -83,7 +80,7 @@ export function FormDaftar({ kode }: { kode?: string }) {
             </label>
           </div>
           {g.setuju && (
-            <p id="f-setuju-galat" className="text-sm text-red-700 dark:text-red-400">
+            <p id="f-setuju-galat" className="text-bahaya text-sm">
               {g.setuju}
             </p>
           )}
@@ -92,7 +89,7 @@ export function FormDaftar({ kode }: { kode?: string }) {
       </form>
       <p className="text-sm">
         Sudah punya akun?{" "}
-        <Link href="/masuk" className="font-medium text-blue-700 underline dark:text-blue-400">
+        <Link href="/masuk" className="text-utama font-medium underline underline-offset-2">
           Masuk
         </Link>
       </p>

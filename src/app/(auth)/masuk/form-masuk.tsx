@@ -33,7 +33,7 @@ export function FormMasuk({ ke }: { ke?: string }) {
       </form>
       <p className="text-sm">
         Belum punya akun?{" "}
-        <Link href="/daftar" className="font-medium text-blue-700 underline dark:text-blue-400">
+        <Link href="/daftar" className="text-utama font-medium underline underline-offset-2">
           Daftar dengan kode undangan
         </Link>
         . Lupa kata sandi? Hubungi admin untuk sandi sementara.

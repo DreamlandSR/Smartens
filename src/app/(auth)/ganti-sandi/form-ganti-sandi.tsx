@@ -11,7 +11,7 @@ export function FormGantiSandi({ wajib }: { wajib: boolean }) {
   return (
     <KartuAuth judul="Ganti kata sandi">
       {wajib && (
-        <p className="rounded-lg border border-amber-600 bg-amber-50 px-3 py-2 text-sm text-amber-900 dark:border-amber-400 dark:bg-amber-950 dark:text-amber-100">
+        <p className="border-aksen bg-aksen-lembut text-teks rounded-lg border px-3 py-2 text-sm">
           Anda masuk dengan kata sandi sementara dari admin. Buat kata sandi baru untuk melanjutkan.
         </p>
       )}

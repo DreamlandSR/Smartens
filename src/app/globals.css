@@ -1,26 +1,165 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/*
+ * Identitas visual Smartens: hijau toska tua (utama) + kuning tembaga (aksen).
+ * Sengaja berbeda dari tampilan CAT BKN. Semua pasangan warna teks/latar ≥ 4,5:1 (WCAG AA).
+ * Tema: atribut data-tema="terang|gelap|sistem" di <html> (dari cookie, dirender server).
+ */
+@custom-variant dark {
+  &:where([data-tema="gelap"], [data-tema="gelap"] *) {
+    @slot;
+  }
+  @media (prefers-color-scheme: dark) {
+    &:where([data-tema="sistem"], [data-tema="sistem"] *) {
+      @slot;
+    }
   }
 }
 
+:root {
+  --latar: #f5f8f7;
+  --permukaan: #ffffff;
+  --permukaan-2: #e9f0ee;
+  --teks: #0f1f1b;
+  --teks-lembut: #465752;
+  --garis: #c5d3cf;
+  --utama: #0f6b62;
+  --utama-hover: #0b5850;
+  --utama-teks: #ffffff;
+  --utama-lembut: #d8efeb;
+  --aksen: #9a4a06;
+  --aksen-lembut: #fbecd9;
+  --bahaya: #b42318;
+  --bahaya-lembut: #fdecea;
+  --fokus: #0f6b62;
+  color-scheme: light;
+}
+
+[data-tema="gelap"] {
+  --latar: #0a1311;
+  --permukaan: #111d1a;
+  --permukaan-2: #182825;
+  --teks: #e4eeeb;
+  --teks-lembut: #a5b8b3;
+  --garis: #2c403b;
+  --utama: #3ccfbd;
+  --utama-hover: #6ae0d1;
+  --utama-teks: #04201c;
+  --utama-lembut: #12322e;
+  --aksen: #f2b066;
+  --aksen-lembut: #3a2812;
+  --bahaya: #ff8a80;
+  --bahaya-lembut: #3b1714;
+  --fokus: #6ae0d1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  [data-tema="sistem"] {
+    --latar: #0a1311;
+    --permukaan: #111d1a;
+    --permukaan-2: #182825;
+    --teks: #e4eeeb;
+    --teks-lembut: #a5b8b3;
+    --garis: #2c403b;
+    --utama: #3ccfbd;
+    --utama-hover: #6ae0d1;
+    --utama-teks: #04201c;
+    --utama-lembut: #12322e;
+    --aksen: #f2b066;
+    --aksen-lembut: #3a2812;
+    --bahaya: #ff8a80;
+    --bahaya-lembut: #3b1714;
+    --fokus: #6ae0d1;
+    color-scheme: dark;
+  }
+}
+
+@theme inline {
+  --color-latar: var(--latar);
+  --color-permukaan: var(--permukaan);
+  --color-permukaan-2: var(--permukaan-2);
+  --color-teks: var(--teks);
+  --color-teks-lembut: var(--teks-lembut);
+  --color-garis: var(--garis);
+  --color-utama: var(--utama);
+  --color-utama-hover: var(--utama-hover);
+  --color-utama-teks: var(--utama-teks);
+  --color-utama-lembut: var(--utama-lembut);
+  --color-aksen: var(--aksen);
+  --color-aksen-lembut: var(--aksen-lembut);
+  --color-bahaya: var(--bahaya);
+  --color-bahaya-lembut: var(--bahaya-lembut);
+  --color-fokus: var(--fokus);
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-sans), system-ui, sans-serif;
+  background: var(--latar);
+  color: var(--teks);
+}
+
+:focus-visible {
+  outline: 3px solid var(--fokus);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Teks panjang (tentang, privasi) */
+.prosa {
+  line-height: 1.7;
+}
+.prosa h2 {
+  margin-top: 2rem;
+  font-size: 1.25rem;
+  font-weight: 650;
+}
+.prosa h3 {
+  margin-top: 1.25rem;
+  font-weight: 650;
+}
+.prosa p,
+.prosa ul,
+.prosa ol {
+  margin-top: 0.75rem;
+}
+.prosa ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+.prosa ol {
+  list-style: decimal;
+  padding-left: 1.25rem;
+}
+.prosa li + li {
+  margin-top: 0.35rem;
+}
+.prosa a {
+  color: var(--utama);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.prosa table {
+  margin-top: 0.75rem;
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.925rem;
+}
+.prosa th,
+.prosa td {
+  border: 1px solid var(--garis);
+  padding: 0.4rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+}
+.prosa th {
+  background: var(--permukaan-2);
 }

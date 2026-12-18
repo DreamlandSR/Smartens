@@ -11,7 +11,7 @@ export const RUTE_TERLINDUNG = [
   "/simulasi",
   "/hasil",
   "/skb",
-  "/profil",
+  "/akun",
   "/admin",
   "/ganti-sandi",
 ];

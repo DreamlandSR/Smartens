@@ -6,6 +6,8 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 
 ### Ditambahkan
 
+- T-07: identitas visual Smartens (toska + tembaga, Plus Jakarta Sans, logo sendiri), tema terang/gelap/sistem lewat cookie (tanpa skrip inline, tanpa kedipan), header dengan menu seluler tanpa JS, footer berisi disclaimer/sumber/privasi, halaman `/`, `/tentang` (data dari berkas konten), `/privasi` (UU PDP, transfer ke Singapura), `vercel.json` wilayah `sin1`, tes axe di kedua tema.
+
 - T-06: autentikasi Better Auth (email + sandi, plugin admin): `/masuk`, `/daftar` dengan kode undangan dan persetujuan privasi berversi, `/ganti-sandi` (wajib bila sandi sementara), keluar; `requireUser()`/`requireAdmin()`; batas laju di DB; `proxy.ts` dengan cek sesi optimistis dan CSP bernonce; header keamanan; `pnpm bootstrap:admin`; tes e2e axe.
 
 - T-05: perintah Claude Code `/buat-soal` dan `/periksa-soal` (pemeriksa tidak melihat kunci; perbandingan oleh kode), skrip `content:tanpa-kunci` dan `content:tulis-periksa`, batch percobaan 30 soal (TWK, TIU numerik, TKP).
