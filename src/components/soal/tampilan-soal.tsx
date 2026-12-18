@@ -55,7 +55,8 @@ export function TampilanSoal({
       </div>
       <h2
         id={idJudul}
-        className="text-base leading-relaxed font-normal whitespace-pre-line sm:text-lg"
+        tabIndex={-1}
+        className="text-base leading-relaxed font-normal whitespace-pre-line outline-none sm:text-lg"
       >
         {nomor !== undefined && <span className="sr-only">Soal {nomor}. </span>}
         {soal.pertanyaan}

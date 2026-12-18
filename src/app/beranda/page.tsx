@@ -18,6 +18,12 @@ export default async function HalamanBeranda() {
       </div>
       <div className="flex flex-wrap gap-3">
         <Link
+          href="/latihan"
+          className="bg-utama text-utama-teks hover:bg-utama-hover inline-flex min-h-11 items-center rounded-lg px-4 font-semibold"
+        >
+          Mulai latihan
+        </Link>
+        <Link
           href="/ganti-sandi"
           className="border-garis hover:bg-permukaan-2 inline-flex min-h-11 items-center rounded-lg border px-4 font-medium"
         >
