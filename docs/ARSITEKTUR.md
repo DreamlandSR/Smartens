@@ -280,6 +280,8 @@ Perilaku simulasi:
 - Markdown konten dirender **tanpa HTML mentah** (sanitasi), dan SVG figural dibuat oleh kode sendiri, sehingga konten impor tidak bisa menyisipkan skrip.
 - **Tanpa analitik pihak ketiga** di MVP; log server tidak memuat kata sandi, token, atau isi jawaban.
 - **Retensi:** sesi kedaluwarsa dihapus; akun yang dihapus terhapus seluruhnya (cascade); log audit menyimpan ID aktor, bukan email.
+- **Hapus akun (T-14):** verifikasi teks "HAPUS" + sandi (batas laju 5×/15 menit), lalu dalam satu transaksi menghapus `laporan_soal` milik pengguna (teks bebas; FK-nya `set null` sehingga harus dihapus eksplisit) dan baris `user` (sisanya cascade). Admin terakhir tidak bisa menghapus dirinya. `target` di `audit_log` tetap menyimpan ID acak akun yang dihapus (tidak bisa dihubungkan lagi; disebut di kebijakan privasi). Tes integrasi memindai semua kolom teks semua tabel untuk memastikan ID pengguna tidak tersisa.
+- **Persetujuan ulang (T-14):** `requireUser` mengarahkan ke `/persetujuan` bila `consent_version` < `VERSI_PERSETUJUAN` (setelah ganti sandi sementara); API simulasi menjawab 403 `perlu-persetujuan`. `/akun` dan `GET /api/akun/ekspor` tetap bisa diakses agar pengguna yang tidak setuju bisa mengunduh atau menghapus datanya.
 - Teks persetujuan dan kebijakan privasi diberi versi (`consent_version`).
 - Konten dari PDF sumber: logo Garuda dan logo PANRB **tidak** dipakai di aset situs.
 

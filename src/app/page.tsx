@@ -28,10 +28,17 @@ const FITUR = [
   },
 ];
 
-export default async function HalamanDepan() {
+export default async function HalamanDepan({ searchParams }: PageProps<"/">) {
   const pengguna = await ambilPengguna();
+  const dihapus = (await searchParams).akun === "dihapus";
   return (
     <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col gap-12 px-4 py-10 sm:py-16">
+      {dihapus && !pengguna && (
+        <p role="status" className="border-utama bg-utama-lembut rounded-lg border px-4 py-3">
+          Akun dan seluruh data Anda telah dihapus secara permanen. Terima kasih sudah belajar
+          bersama Smartens.
+        </p>
+      )}
       <section aria-labelledby="judul-utama" className="flex flex-col gap-5">
         <p className="bg-aksen-lembut text-aksen w-fit rounded-full px-3 py-1 text-sm font-semibold">
           Seleksi CPNS 2026 · Kepmen PANRB 674/2026

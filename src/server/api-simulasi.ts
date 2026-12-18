@@ -27,6 +27,11 @@ export async function tanganiApi(
   if (!p) return json(401, { galat: "belum-masuk", pesan: "Silakan masuk dulu" });
   if (p.mustChangePassword)
     return json(403, { galat: "wajib-ganti-sandi", pesan: "Ganti kata sandi sementara dulu" });
+  if (p.perluPersetujuan)
+    return json(403, {
+      galat: "perlu-persetujuan",
+      pesan: "Setujui kebijakan privasi terbaru dulu",
+    });
   try {
     return json(status, await kerja(p, getDb()));
   } catch (e) {

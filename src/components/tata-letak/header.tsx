@@ -14,6 +14,7 @@ function daftarTautan(p: Pengguna | null): Tautan[] {
     { href: "/beranda", label: "Beranda" },
     { href: "/latihan", label: "Latihan" },
     { href: "/simulasi", label: "Simulasi" },
+    { href: "/akun", label: "Akun" },
     { href: "/tentang", label: "Tentang" },
   ];
   if (p.role === "admin") t.push({ href: "/admin", label: "Admin" });

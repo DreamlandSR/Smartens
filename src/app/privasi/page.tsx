@@ -55,6 +55,11 @@ export default function HalamanPrivasi() {
                 <td>Sampai Anda menghapusnya atau menghapus akun</td>
               </tr>
               <tr>
+                <td>Laporan soal yang Anda kirim (teks bebas)</td>
+                <td>Memperbaiki soal yang keliru</td>
+                <td>Sampai akun dihapus</td>
+              </tr>
+              <tr>
                 <td>Pilihan jabatan sasaran SKB (opsional) dan zona waktu</td>
                 <td>Menyesuaikan soal SKB dan perhitungan streak harian</td>
                 <td>Sampai diubah atau akun dihapus</td>
@@ -134,6 +139,11 @@ export default function HalamanPrivasi() {
         <p>
           Unduh dan hapus data tersedia di halaman Akun. Penghapusan bersifat permanen dan seketika
           di basis data utama.
+        </p>
+        <p>
+          Catatan tindakan admin terhadap akun (misalnya penonaktifan atau pengaturan ulang sandi)
+          hanya menyimpan ID akun acak tanpa nama atau email. Setelah akun dihapus, ID tersebut
+          tidak lagi bisa dihubungkan dengan Anda.
         </p>
 
         <h2>7. Keamanan dan insiden</h2>

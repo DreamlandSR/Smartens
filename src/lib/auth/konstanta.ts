@@ -1,6 +1,18 @@
 /** Versi teks persetujuan privasi. Naikkan bila kebijakan privasi berubah (UU PDP). */
-export const VERSI_PERSETUJUAN = "2026-12-17";
+export const VERSI_PERSETUJUAN = "2026-12-18";
 export const SANDI_MIN = 10;
+
+/** Versi persetujuan pengguna sudah kedaluwarsa (format versi YYYY-MM-DD, dibandingkan leksikal). */
+export function perluPersetujuanUlang(versi: string | null | undefined): boolean {
+  return !versi || versi < VERSI_PERSETUJUAN;
+}
+
+/** Zona waktu yang bisa dipilih di /akun. */
+export const ZONA_WAKTU = [
+  { nilai: "Asia/Jakarta", label: "WIB (Waktu Indonesia Barat)" },
+  { nilai: "Asia/Makassar", label: "WITA (Waktu Indonesia Tengah)" },
+  { nilai: "Asia/Jayapura", label: "WIT (Waktu Indonesia Timur)" },
+] as const;
 export const SANDI_MAKS = 128;
 
 /** Rute yang butuh sesi (cek optimistis di proxy; cek sebenarnya di requireUser). */
@@ -14,6 +26,7 @@ export const RUTE_TERLINDUNG = [
   "/akun",
   "/admin",
   "/ganti-sandi",
+  "/persetujuan",
 ];
 
 export function ruteTerlindung(path: string): boolean {
