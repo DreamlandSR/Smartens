@@ -163,3 +163,9 @@ body {
 .prosa th {
   background: var(--permukaan-2);
 }
+
+/* Layar CAT punya bilah timer sendiri yang menempel di atas; header situs tidak ikut menempel
+   agar timer tidak tertutup. */
+body:has([data-layar-cat]) header {
+  position: static;
+}

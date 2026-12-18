@@ -6,6 +6,8 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 
 ### Ditambahkan
 
+- T-13: `/simulasi` (cek stok, durasi standar/diperpanjang, riwayat), layar CAT `/simulasi/[id]` (timer dari jam server dengan teks + ikon, panel nomor dijawab/ragu/kosong dengan ikon dan label, ragu-ragu, kosongkan, sebelumnya/berikutnya, autosave dengan antrean `localStorage` dan banner "belum tersimpan", lanjut setelah refresh, dialog konfirmasi selesai, kirim otomatis saat waktu habis), `/simulasi/[id]/hasil` (skor per subtes, tiga skema ambang batas dengan rincian syarat dan rujukan Lampiran II, pembahasan semua soal dengan saringan).
+
 - T-12: API sesi simulasi `POST/GET /api/simulasi`, `GET /api/simulasi/[id]` (tanpa kunci), `PUT …/jawaban`, `POST …/selesai`; satu sesi berjalan per pengguna, cek stok, batas waktu + toleransi dari snapshot, finalisasi idempoten dan otomatis saat diakses, pemeriksaan Origin.
 
 - T-11: pustaka penilaian SKD/SKB dan evaluasi tiga skema ambang batas dari snapshot `pengaturan` (`lib/penilaian`); pemilihan soal simulasi dengan kuota rata per topik, campuran kesulitan, prioritas soal belum dilihat, pengisian dari kesulitan/topik lain, dan laporan kekurangan stok (`lib/simulasi`); `ambilSnapshotSeleksi`.

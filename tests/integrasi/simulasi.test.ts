@@ -3,6 +3,7 @@ import { afterAll, beforeAll, beforeEach, describe, expect, it } from "vitest";
 import { sesiSimulasi, soal, user } from "@/db/schema";
 import type { Db } from "@/db/types";
 import {
+  ambilHasil,
   ambilSesi,
   cekStok,
   GalatSimulasi,
@@ -249,5 +250,22 @@ describe("selesai", () => {
     await mulaiSimulasi(db, b, { jenis: "skd" }, { uji: UJI, sekarang: menit(2) });
     const r = await riwayatSimulasi(db, a, menit(3));
     expect(r.map((x) => x.status)).toEqual(["berjalan", "selesai"]);
+  });
+});
+
+describe("hasil", () => {
+  it("null selama berjalan; setelah selesai memuat kunci, pembahasan, pilihan, skor per soal; IDOR 404", async () => {
+    const { id } = await mulaiSimulasi(db, a, { jenis: "skd" }, { uji: UJI, sekarang: T0 });
+    expect(await ambilHasil(db, a, id, menit(1))).toBeNull();
+    await simpanJawaban(db, a, id, { posisi: 0, pilihan: "A", ragu: true }, menit(1));
+    await galat(ambilHasil(db, b, id, menit(1)), "tidak-ditemukan", 404);
+    // Lewat waktu → difinalkan otomatis saat hasil dibuka
+    const h = (await ambilHasil(db, a, id, menit(30)))!;
+    expect(h.soal).toHaveLength(15);
+    expect(h.soal[0]).toMatchObject({ pilihan: "A", ragu: true });
+    expect(h.soal[0].pembahasan.langkah.length).toBeGreaterThan(0);
+    const total = h.soal.reduce((n, x) => n + x.skor, 0);
+    expect(total).toBe(h.skor.total);
+    expect(h.soal.filter((x) => x.subtes !== "TKP").every((x) => x.kunci)).toBe(true);
   });
 });

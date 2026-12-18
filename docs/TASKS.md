@@ -145,14 +145,14 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-13: Simulasi — antarmuka CAT & hasil
 
-- Status: todo
+- Status: review
 - User story: US-09, US-10
 - Kriteria penerimaan:
-  - [ ] Layar CAT: soal, opsi, ragu-ragu, sebelumnya/berikutnya, panel nomor (status warna + ikon), timer yang tidak hanya mengandalkan warna
-  - [ ] Autosave dengan antrean `localStorage` + banner "belum tersimpan"; lanjut setelah refresh
-  - [ ] Konfirmasi selesai (menampilkan jumlah kosong/ragu); kirim otomatis saat waktu habis
-  - [ ] `/simulasi/[id]/hasil`: skor per subtes, status 3 skema, pembahasan semua soal
-  - [ ] E2E: simulasi singkat (durasi uji) di 360 px + keyboard-only
+  - [x] Layar CAT: soal, opsi, ragu-ragu, sebelumnya/berikutnya, panel nomor (status warna + ikon), timer yang tidak hanya mengandalkan warna
+  - [x] Autosave dengan antrean `localStorage` + banner "belum tersimpan"; lanjut setelah refresh
+  - [x] Konfirmasi selesai (menampilkan jumlah kosong/ragu); kirim otomatis saat waktu habis
+  - [x] `/simulasi/[id]/hasil`: skor per subtes, status 3 skema, pembahasan semua soal
+  - [x] E2E: simulasi singkat (durasi uji) di 360 px + keyboard-only
 
 ## T-14: Akun & hak data pribadi
 
