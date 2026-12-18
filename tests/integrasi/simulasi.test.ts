@@ -13,6 +13,7 @@ import {
   simpanJawaban,
   type SesiKlien,
 } from "@/server/simulasi";
+import { jawabLatihan, soalLatihanBerikutnya } from "@/server/latihan";
 import { buatDbUji } from "../bantuan/db-uji";
 import { imporKontenNyata } from "../bantuan/impor-nyata";
 
@@ -267,5 +268,29 @@ describe("hasil", () => {
     const total = h.soal.reduce((n, x) => n + x.skor, 0);
     expect(total).toBe(h.skor.total);
     expect(h.soal.filter((x) => x.subtes !== "TKP").every((x) => x.kunci)).toBe(true);
+  });
+});
+
+describe("kunci simulasi tidak bocor lewat latihan", () => {
+  it("soal di sesi berjalan tidak muncul & tidak bisa dijawab di latihan; setelah selesai boleh", async () => {
+    // Kuota = seluruh stok TKP topik pertama agar pasti semuanya terpakai di sesi
+    const [s0] = await db.select().from(soal).where(eq(soal.subtesKode, "TKP")).limit(1);
+    const stokTopik = await db.select().from(soal).where(eq(soal.topikId, s0.topikId!));
+    const { id } = await mulaiSimulasi(db, a, { jenis: "skd" }, { uji: { kuota: { TKP: 10 } } });
+    const [sesi] = await db.select().from(sesiSimulasi).where(eq(sesiSimulasi.id, id));
+    expect(stokTopik.every((x) => sesi.soalIds.includes(x.id))).toBe(true);
+
+    expect(await soalLatihanBerikutnya(db, a, { topikId: s0.topikId! })).toBeNull();
+    await expect(jawabLatihan(db, a, { soalId: s0.id, pilihan: "A" })).rejects.toThrow(
+      "tidak tersedia",
+    );
+    // Pengguna lain tidak terpengaruh
+    expect(await soalLatihanBerikutnya(db, b, { topikId: s0.topikId! })).not.toBeNull();
+
+    await selesaikanSimulasi(db, a, id);
+    expect(await soalLatihanBerikutnya(db, a, { topikId: s0.topikId! })).not.toBeNull();
+    await expect(jawabLatihan(db, a, { soalId: s0.id, pilihan: "A" })).resolves.toHaveProperty(
+      "kunci",
+    );
   });
 });

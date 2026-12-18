@@ -22,25 +22,24 @@ pnpm dev                     # http://localhost:3000
 
 ## Perintah
 
-| Perintah                                          | Fungsi                                                                            |
-| ------------------------------------------------- | --------------------------------------------------------------------------------- |
-| `pnpm dev`                                        | Server pengembangan                                                               |
-| `pnpm lint` / `pnpm format` / `pnpm format:check` | ESLint / Prettier                                                                 |
-| `pnpm typecheck`                                  | Pemeriksaan tipe TypeScript                                                       |
-| `pnpm test`                                       | Tes unit & integrasi (Vitest)                                                     |
-| `pnpm e2e`                                        | Tes end-to-end (Playwright); pertama kali jalankan `pnpm exec playwright install` |
-| `pnpm build`                                      | Build produksi                                                                    |
-| `pnpm check`                                      | lint + format:check + typecheck + test + build sekaligus                          |
-
-| `pnpm db:generate` | Membuat migrasi SQL dari `src/db/schema.ts` |
-| `pnpm db:migrate` | Menjalankan migrasi (peran `migrator`; staging dulu, produksi setelah persetujuan) |
-| `pnpm db:seed [--timpa-pengaturan]` | Memuat kisi-kisi + pengaturan seleksi dari `content/` (idempoten; pengaturan yang ada tidak ditimpa kecuali dengan flag) |
-| `pnpm db:lokal` | Menjalankan Postgres lokal (PGlite) untuk mencoba tanpa Neon |
-| `pnpm bootstrap:admin [--undangan=N]` | Membuat admin pertama dari `ADMIN_EMAIL` (sandi diminta interaktif); opsional sekaligus kode undangan untuk N orang |
-| `pnpm content:validate [--bendera]` | Memeriksa seluruh `content/` (gagal bila ada galat; `--bendera` merinci bendera) |
-| `pnpm content:import [--dry-run]` | Validasi lalu impor `content/` ke DB (peran `content_import`); soal bermasalah dilewati |
-| `pnpm content:tanpa-kunci <berkas/folder> [--semua]` | Mencetak soal tanpa kunci/bobot/pembahasan (dipakai `/periksa-soal`) |
-| `pnpm content:tulis-periksa <jawaban.json>` | Membandingkan jawaban pemeriksa dengan kunci (oleh kode) dan menulis `periksa` |
+| Perintah                                             | Fungsi                                                                                                                   |
+| ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| `pnpm dev`                                           | Server pengembangan                                                                                                      |
+| `pnpm lint` / `pnpm format` / `pnpm format:check`    | ESLint / Prettier                                                                                                        |
+| `pnpm typecheck`                                     | Pemeriksaan tipe TypeScript                                                                                              |
+| `pnpm test`                                          | Tes unit & integrasi (Vitest)                                                                                            |
+| `pnpm e2e`                                           | Tes end-to-end (Playwright); pertama kali jalankan `pnpm exec playwright install`                                        |
+| `pnpm build`                                         | Build produksi                                                                                                           |
+| `pnpm check`                                         | lint + format:check + typecheck + test + build sekaligus                                                                 |
+| `pnpm db:generate`                                   | Membuat migrasi SQL dari `src/db/schema.ts`                                                                              |
+| `pnpm db:migrate`                                    | Menjalankan migrasi (peran `migrator`; staging dulu, produksi setelah persetujuan)                                       |
+| `pnpm db:seed [--timpa-pengaturan]`                  | Memuat kisi-kisi + pengaturan seleksi dari `content/` (idempoten; pengaturan yang ada tidak ditimpa kecuali dengan flag) |
+| `pnpm db:lokal`                                      | Menjalankan Postgres lokal (PGlite) untuk mencoba tanpa Neon                                                             |
+| `pnpm bootstrap:admin [--undangan=N]`                | Membuat admin pertama dari `ADMIN_EMAIL` (sandi diminta interaktif); opsional sekaligus kode undangan untuk N orang      |
+| `pnpm content:validate [--bendera]`                  | Memeriksa seluruh `content/` (gagal bila ada galat; `--bendera` merinci bendera)                                         |
+| `pnpm content:import [--dry-run]`                    | Validasi lalu impor `content/` ke DB (peran `content_import`); soal bermasalah dilewati                                  |
+| `pnpm content:tanpa-kunci <berkas/folder> [--semua]` | Mencetak soal tanpa kunci/bobot/pembahasan (dipakai `/periksa-soal`)                                                     |
+| `pnpm content:tulis-periksa <jawaban.json>`          | Membandingkan jawaban pemeriksa dengan kunci (oleh kode) dan menulis `periksa`                                           |
 
 Hak akses peran DB: `scripts/sql/peran.sql`.
 
@@ -77,3 +76,7 @@ tests/     unit/, integrasi/, e2e/
 ## Dokumen
 
 - [PRD](docs/PRD.md) · [Arsitektur](docs/ARSITEKTUR.md) · [Rencana tugas](docs/TASKS.md) · [Aturan proyek](CLAUDE.md)
+
+## Rilis
+
+Langkah menyiapkan Neon, Vercel, staging, UAT, produksi, dan rollback: [`docs/RILIS.md`](docs/RILIS.md). Hasil review pra-rilis: [`docs/REVIEW-R1.md`](docs/REVIEW-R1.md).
