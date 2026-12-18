@@ -13,6 +13,7 @@ import {
   jawabanSimulasi,
   sesiSimulasi,
   soal,
+  subtes as subtesTabel,
   topik,
   type SkorSimulasi,
 } from "@/db/schema";
@@ -21,6 +22,7 @@ import {
   evaluasiAmbangBatas,
   nilaiSkb,
   nilaiSkd,
+  skorJawaban,
   type HurufOpsi,
   type SubtesSkd,
 } from "@/lib/penilaian/skor";
@@ -428,3 +430,61 @@ export async function riwayatSimulasi(db: Db, aktor: Aktor, sekarang = new Date(
     .orderBy(sql`${sesiSimulasi.mulaiPada} desc`)
     .limit(50);
 }
+
+/**
+ * Hasil sesi + pembahasan semua soal. Hanya untuk sesi yang SUDAH selesai (sesi berjalan yang
+ * lewat waktu difinalkan dulu); sesi yang masih berjalan → null agar pemanggil mengarahkan ke CAT.
+ */
+export async function ambilHasil(db: Db, aktor: Aktor, id: string, sekarang = new Date()) {
+  const status = await finalkanBilaLewat(db, aktor, id, sekarang);
+  if (!status) throw tidakDitemukan();
+  if (status === "berjalan") return null;
+  const s = (await ambilMilik(db, aktor, id))!;
+  const [rows, jaw] = await Promise.all([
+    db
+      .select({
+        id: soal.id,
+        subtes: soal.subtesKode,
+        subtesNama: subtesTabel.nama,
+        topikNama: topik.nama,
+        kesulitan: soal.kesulitan,
+        tipe: soal.tipe,
+        pertanyaan: soal.pertanyaan,
+        opsi: soal.opsi,
+        kunci: soal.kunci,
+        pembahasan: soal.pembahasan,
+        versiSederhana: soal.versiSederhana,
+      })
+      .from(soal)
+      .innerJoin(subtesTabel, eq(subtesTabel.kode, soal.subtesKode))
+      .leftJoin(topik, eq(topik.id, soal.topikId))
+      .where(inArray(soal.id, s.soalIds)),
+    db.select().from(jawabanSimulasi).where(eq(jawabanSimulasi.sesiId, s.id)),
+  ]);
+  const peta = new Map(rows.map((r) => [r.id, r]));
+  const jawPeta = new Map(jaw.map((j) => [j.posisi, j]));
+  const snap = s.snapshotPengaturan as SnapshotSeleksi;
+  return {
+    id: s.id,
+    jenis: s.jenis,
+    mulaiPada: s.mulaiPada,
+    selesaiPada: s.selesaiPada!,
+    durasiMenit: s.durasiMenit,
+    skor: s.skor!,
+    acuan: s.jenis === "skd" ? snap.skd.acuan : snap.skb.acuan,
+    soal: s.soalIds.map((sid, posisi) => {
+      const r = peta.get(sid)!;
+      const pilihan = (jawPeta.get(posisi)?.pilihan ?? null) as HurufOpsi | null;
+      const bobot =
+        r.tipe === "tkp_berbobot"
+          ? { tkp: snap.skd.bobot.TKP }
+          : {
+              benarSalah:
+                s.jenis === "skb" ? snap.skb.bobot : snap.skd.bobot[r.subtes as "TWK" | "TIU"],
+            };
+      const skor = skorJawaban(r, pilihan, bobot);
+      return { posisi, ...r, pilihan, ragu: jawPeta.get(posisi)?.ragu ?? false, skor };
+    }),
+  };
+}
+export type HasilSimulasi = NonNullable<Awaited<ReturnType<typeof ambilHasil>>>;

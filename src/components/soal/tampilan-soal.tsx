@@ -33,6 +33,7 @@ export function TampilanSoal({
   terpilih,
   nonaktif = false,
   onPilih,
+  meta = true,
 }: {
   soal: DataTampilanSoal;
   nomor?: number;
@@ -40,6 +41,8 @@ export function TampilanSoal({
   terpilih?: string | null;
   nonaktif?: boolean;
   onPilih?: (k: OpsiSoal["k"]) => void;
+  /** false: sembunyikan subtes/topik/kesulitan (layar CAT punya kepala sendiri). */
+  meta?: boolean;
 }) {
   const idJudul = `soal-${soal.id}-judul`;
   return (
@@ -47,12 +50,14 @@ export function TampilanSoal({
       aria-labelledby={idJudul}
       className="border-garis bg-permukaan flex flex-col gap-4 rounded-2xl border p-4 sm:p-6"
     >
-      <div className="text-teks-lembut flex flex-wrap items-center gap-2 text-sm">
-        <span className="text-teks font-semibold">{soal.subtesNama}</span>
-        {soal.topikNama && <span>· {soal.topikNama}</span>}
-        <span>· {LABEL_KESULITAN[soal.kesulitan]}</span>
-        <LencanaStatus status={soal.status} />
-      </div>
+      {meta && (
+        <div className="text-teks-lembut flex flex-wrap items-center gap-2 text-sm">
+          <span className="text-teks font-semibold">{soal.subtesNama}</span>
+          {soal.topikNama && <span>· {soal.topikNama}</span>}
+          <span>· {LABEL_KESULITAN[soal.kesulitan]}</span>
+          <LencanaStatus status={soal.status} />
+        </div>
+      )}
       <h2
         id={idJudul}
         tabIndex={-1}
