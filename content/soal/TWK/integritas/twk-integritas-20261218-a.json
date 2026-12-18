@@ -1,0 +1,375 @@
+{
+  "batch": "twk-integritas-20261218-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-18"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf a angka 2)",
+  "soal": [
+    {
+      "id": "twk-integritas-20261218-a-01",
+      "subtes": "TWK",
+      "topik": "integritas",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Seseorang dikatakan memiliki integritas apabila ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Selalu menuruti perintah atasan tanpa mempertimbangkan aturan"
+        },
+        {
+          "k": "B",
+          "teks": "Perkataan, sikap, dan tindakannya selaras serta berlandaskan kejujuran"
+        },
+        {
+          "k": "C",
+          "teks": "Mampu menyelesaikan pekerjaan lebih cepat daripada rekan kerjanya"
+        },
+        {
+          "k": "D",
+          "teks": "Disukai oleh banyak orang di lingkungan kerjanya"
+        },
+        {
+          "k": "E",
+          "teks": "Memiliki jabatan yang tinggi dalam organisasi"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Kisi-kisi Kepmen 674/2026 menggambarkan integritas sebagai keselarasan antara pikiran, perkataan, sikap, dan tindakan berdasarkan kejujuran, tanggung jawab, dan konsistensi.",
+          "Kecepatan kerja, popularitas, dan jabatan tidak menentukan integritas; kepatuhan buta pada atasan juga bukan integritas."
+        ],
+        "rumusCepat": null,
+        "trik": "Kata kunci integritas: 'selaras', 'konsisten', 'jujur'."
+      },
+      "versiSederhana": "Orang berintegritas itu yang ucapannya sama dengan perbuatannya dan jujur.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-integritas-20261218-a-02",
+      "subtes": "TWK",
+      "topik": "integritas",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Setelah izin usahanya terbit, seorang pemohon mendatangi petugas layanan perizinan dan menyerahkan bingkisan berisi barang mahal sebagai 'ucapan terima kasih'. Sikap petugas yang paling sesuai dengan prinsip integritas adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Menerima bingkisan karena izin sudah terbit sehingga tidak memengaruhi keputusan"
+        },
+        {
+          "k": "B",
+          "teks": "Menerima bingkisan lalu membagikannya kepada rekan satu unit"
+        },
+        {
+          "k": "C",
+          "teks": "Menerima bingkisan secara diam-diam agar pemohon tidak tersinggung"
+        },
+        {
+          "k": "D",
+          "teks": "Meminta pemohon mengganti bingkisan dengan barang yang lebih murah"
+        },
+        {
+          "k": "E",
+          "teks": "Menolak dengan sopan dan, bila tidak dapat ditolak, melaporkannya sesuai ketentuan gratifikasi"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Pemberian kepada pegawai yang berhubungan dengan jabatannya termasuk gratifikasi, meskipun diberikan setelah layanan selesai.",
+          "Sikap terbaik adalah menolak; jika tidak memungkinkan ditolak, gratifikasi wajib dilaporkan kepada KPK sesuai UU Pemberantasan Tindak Pidana Korupsi.",
+          "Membagikan kepada rekan atau menerima diam-diam tetap merupakan penerimaan gratifikasi."
+        ],
+        "rumusCepat": null,
+        "trik": "Pemberian yang terkait jabatan = gratifikasi. Pola jawabannya: tolak, atau laporkan."
+      },
+      "versiSederhana": "Hadiah karena pekerjaan sebaiknya ditolak; kalau terpaksa diterima, harus dilaporkan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-integritas-20261218-a-03",
+      "subtes": "TWK",
+      "topik": "integritas",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Anda menjadi anggota panitia pengadaan barang. Ternyata salah satu perusahaan peserta tender dimiliki oleh kakak ipar Anda. Tindakan yang paling berintegritas adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Menyatakan adanya konflik kepentingan kepada atasan dan tidak ikut menilai penawaran tersebut"
+        },
+        {
+          "k": "B",
+          "teks": "Tetap menilai karena Anda yakin dapat bersikap objektif"
+        },
+        {
+          "k": "C",
+          "teks": "Memberi nilai lebih rendah kepada perusahaan itu agar tidak dicurigai"
+        },
+        {
+          "k": "D",
+          "teks": "Meminta kakak ipar mundur dari tender tanpa memberi tahu panitia"
+        },
+        {
+          "k": "E",
+          "teks": "Merahasiakan hubungan keluarga karena tidak ditanyakan panitia"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Hubungan keluarga dengan peserta tender adalah konflik kepentingan.",
+          "Integritas menuntut keterbukaan: konflik kepentingan diungkapkan, lalu pegawai tersebut tidak terlibat dalam keputusan.",
+          "Opsi B dan E menyembunyikan konflik; opsi C tidak adil; opsi D menyalahgunakan posisi untuk memengaruhi peserta."
+        ],
+        "rumusCepat": null,
+        "trik": "Untuk kasus konflik kepentingan, cari opsi 'ungkapkan + menarik diri dari keputusan'."
+      },
+      "versiSederhana": "Kalau keluarga ikut tender, laporkan dan jangan ikut menilai.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-integritas-20261218-a-04",
+      "subtes": "TWK",
+      "topik": "integritas",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Perilaku pegawai yang paling mencerminkan nilai akuntabel adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Menggunakan kendaraan dinas untuk berlibur bersama keluarga"
+        },
+        {
+          "k": "B",
+          "teks": "Menunda laporan pertanggungjawaban sampai ditagih atasan"
+        },
+        {
+          "k": "C",
+          "teks": "Menggunakan kendaraan dinas hanya untuk keperluan dinas"
+        },
+        {
+          "k": "D",
+          "teks": "Meminjamkan laptop kantor kepada teman untuk usaha pribadi"
+        },
+        {
+          "k": "E",
+          "teks": "Mengisi daftar hadir rekan yang belum datang"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Akuntabel berarti bertanggung jawab atas kepercayaan yang diberikan, termasuk memakai barang milik negara secara bertanggung jawab dan sesuai peruntukannya.",
+          "Kendaraan dinas yang dipakai hanya untuk tugas kantor adalah contoh paling jelas; opsi lain menyalahgunakan fasilitas atau memalsukan data."
+        ],
+        "rumusCepat": null,
+        "trik": "Akuntabel ≈ dapat dipertanggungjawabkan. Fasilitas negara hanya untuk tugas negara."
+      },
+      "versiSederhana": "Barang kantor dipakai untuk urusan kantor saja.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-integritas-20261218-a-05",
+      "subtes": "TWK",
+      "topik": "integritas",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Seorang kepala seksi rajin mengingatkan stafnya agar datang tepat waktu, tetapi dirinya sendiri sering terlambat tanpa alasan. Aspek integritas yang paling tidak tampak pada kepala seksi tersebut adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Kecakapan teknis"
+        },
+        {
+          "k": "B",
+          "teks": "Kemampuan berkomunikasi"
+        },
+        {
+          "k": "C",
+          "teks": "Kepemimpinan yang tegas"
+        },
+        {
+          "k": "D",
+          "teks": "Konsistensi antara perkataan dan tindakan"
+        },
+        {
+          "k": "E",
+          "teks": "Kepedulian terhadap staf"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Ia menuntut disiplin dari orang lain, tetapi tidak menjalankannya sendiri.",
+          "Hal itu menunjukkan ketidakselarasan antara perkataan dan tindakan, yang merupakan inti integritas (konsistensi)."
+        ],
+        "rumusCepat": null,
+        "trik": "Kasus 'menasihati orang lain tetapi tidak melakukannya sendiri' hampir selalu mengarah ke konsistensi."
+      },
+      "versiSederhana": "Ia menyuruh orang tepat waktu, tetapi dirinya terlambat. Ucapan dan perbuatannya tidak sama.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-integritas-20261218-a-06",
+      "subtes": "TWK",
+      "topik": "integritas",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Anda mengetahui bahwa rekan satu tim mencantumkan biaya hotel dalam laporan perjalanan dinas lebih tinggi daripada tagihan sebenarnya. Ia meminta Anda diam karena menurutnya 'semua orang juga begitu'. Tindakan yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Diam karena itu bukan urusan Anda"
+        },
+        {
+          "k": "B",
+          "teks": "Menolak ikut menutupi, mengingatkan rekan untuk memperbaiki laporannya, dan melaporkan melalui saluran pengaduan resmi bila tidak diperbaiki"
+        },
+        {
+          "k": "C",
+          "teks": "Langsung menyebarkan bukti kecurangan itu di grup percakapan kantor"
+        },
+        {
+          "k": "D",
+          "teks": "Ikut menaikkan biaya dalam laporan Anda agar adil"
+        },
+        {
+          "k": "E",
+          "teks": "Meminta bagian dari selisih biaya tersebut sebagai imbalan tutup mulut"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Menaikkan biaya perjalanan dinas adalah kecurangan yang merugikan keuangan negara.",
+          "Integritas menuntut keteguhan moral: tidak ikut menutupi, memberi kesempatan memperbaiki, lalu memakai saluran resmi (pengaduan/whistleblowing) bila tidak diperbaiki.",
+          "Opsi C tidak melalui saluran yang benar dan bisa mempermalukan; opsi A, D, dan E membiarkan atau ikut serta dalam kecurangan."
+        ],
+        "rumusCepat": null,
+        "trik": "Alasan 'semua orang begitu' tidak pernah membenarkan pelanggaran. Pilih opsi yang bertahap dan melalui jalur resmi."
+      },
+      "versiSederhana": "Jangan ikut menutupi kecurangan. Ingatkan dulu; kalau tidak diperbaiki, laporkan lewat jalur resmi.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-integritas-20261218-a-07",
+      "subtes": "TWK",
+      "topik": "integritas",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Atasan menjanjikan rekomendasi promosi kepada Anda apabila Anda bersedia menaikkan nilai penilaian kinerja seorang pegawai yang sebenarnya berkinerja kurang baik. Sikap Anda yang paling sesuai dengan integritas adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Menyetujui karena promosi penting bagi karier Anda"
+        },
+        {
+          "k": "B",
+          "teks": "Menyetujui sebagian dengan menaikkan nilai sedikit saja"
+        },
+        {
+          "k": "C",
+          "teks": "Menyerahkan penilaian kepada rekan lain agar Anda tidak terlibat"
+        },
+        {
+          "k": "D",
+          "teks": "Menunda penilaian sampai atasan lupa"
+        },
+        {
+          "k": "E",
+          "teks": "Menolak dengan sopan dan tetap menilai sesuai kinerja yang sebenarnya"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Penilaian kinerja harus objektif; mengubahnya demi imbalan adalah pelanggaran.",
+          "Keteguhan moral berarti tetap jujur meskipun ada iming-iming keuntungan pribadi.",
+          "Opsi C dan D menghindar, tetapi tidak menegakkan kejujuran; opsi A dan B adalah kecurangan."
+        ],
+        "rumusCepat": null,
+        "trik": "Bila ada iming-iming imbalan untuk melanggar aturan, jawaban terbaik: tolak dan tetap bekerja sesuai fakta."
+      },
+      "versiSederhana": "Walau dijanjikan naik jabatan, nilai tetap harus jujur.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-integritas-20261218-a-08",
+      "subtes": "TWK",
+      "topik": "integritas",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Integritas sering diuji justru ketika tidak ada orang yang mengawasi. Contoh yang paling tepat untuk pernyataan tersebut adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Bekerja lebih giat saat ada kunjungan pimpinan"
+        },
+        {
+          "k": "B",
+          "teks": "Mematuhi aturan lalu lintas ketika ada petugas di persimpangan"
+        },
+        {
+          "k": "C",
+          "teks": "Menyelesaikan tugas tepat waktu karena takut ditegur"
+        },
+        {
+          "k": "D",
+          "teks": "Datang lebih awal pada hari penilaian kinerja"
+        },
+        {
+          "k": "E",
+          "teks": "Mengembalikan kelebihan transfer honor yang salah, meskipun kesalahan itu belum diketahui siapa pun"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Pernyataan menekankan perilaku jujur yang muncul dari kesadaran diri, bukan karena diawasi atau takut sanksi.",
+          "Hanya opsi E yang dilakukan tanpa pengawasan dan tanpa ancaman teguran; opsi lain dipicu oleh pengawasan atau rasa takut."
+        ],
+        "rumusCepat": null,
+        "trik": "Cari opsi yang dilakukan 'meskipun tidak ada yang tahu'."
+      },
+      "versiSederhana": "Orang berintegritas tetap jujur walaupun tidak ada yang melihat.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-18"
+      }
+    }
+  ]
+}

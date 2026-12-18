@@ -1,0 +1,241 @@
+{
+  "batch": "tiu-penalaran-induktif-20261218-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-18"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf b angka 1) huruf b)",
+  "soal": [
+    {
+      "id": "tiu-penalaran-induktif-20261218-a-01",
+      "subtes": "TIU",
+      "topik": "penalaran-induktif",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Selama lima tahun terakhir, setiap kali sebuah kantor layanan memperpanjang jam buka loket, jumlah keluhan tentang antrean pada bulan berikutnya menurun.\n\nKesimpulan yang paling mungkin benar adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Perpanjangan jam buka loket cenderung menurunkan keluhan tentang antrean"
+        },
+        {
+          "k": "B",
+          "teks": "Keluhan tentang antrean pasti hilang bila loket buka 24 jam"
+        },
+        {
+          "k": "C",
+          "teks": "Keluhan tentang antrean tidak berhubungan dengan jam buka loket"
+        },
+        {
+          "k": "D",
+          "teks": "Kantor layanan itu tidak pernah menerima keluhan lain"
+        },
+        {
+          "k": "E",
+          "teks": "Jumlah pegawai kantor itu bertambah setiap tahun"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Data berulang menunjukkan pola: jam buka diperpanjang, lalu keluhan antrean turun.",
+          "Kesimpulan induktif yang baik menyatakan kecenderungan, bukan kepastian mutlak (opsi B berlebihan).",
+          "Opsi C bertentangan dengan data; opsi D dan E tidak didukung informasi."
+        ],
+        "rumusCepat": null,
+        "trik": "Pada penalaran induktif, pilih opsi yang sesuai pola data dan tidak berlebihan (hindari kata 'pasti', 'selalu', 'semua')."
+      },
+      "versiSederhana": "Setiap kali loket buka lebih lama, keluhan turun. Jadi menambah jam buka kemungkinan besar mengurangi keluhan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-penalaran-induktif-20261218-a-02",
+      "subtes": "TIU",
+      "topik": "penalaran-induktif",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Di tiga kecamatan yang memasang lampu penerangan jalan baru, laporan pencurian pada malam hari turun dalam enam bulan. Di dua kecamatan lain yang tidak memasang lampu baru, jumlah laporan relatif tetap.\n\nKesimpulan yang paling berpeluang benar adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Pencurian hanya terjadi di jalan yang gelap"
+        },
+        {
+          "k": "B",
+          "teks": "Lampu penerangan jalan tidak berpengaruh terhadap pencurian"
+        },
+        {
+          "k": "C",
+          "teks": "Penerangan jalan kemungkinan berperan menurunkan pencurian pada malam hari"
+        },
+        {
+          "k": "D",
+          "teks": "Kecamatan tanpa lampu baru memiliki penduduk yang lebih banyak"
+        },
+        {
+          "k": "E",
+          "teks": "Pencurian di siang hari meningkat setelah lampu dipasang"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Ada pembanding: daerah yang memasang lampu mengalami penurunan, sedangkan daerah yang tidak memasang lampu tetap.",
+          "Pola itu mendukung dugaan bahwa penerangan berperan, tetapi bukan bukti mutlak, sehingga kata 'kemungkinan' tepat.",
+          "Opsi A terlalu mutlak; opsi D dan E tidak didukung data."
+        ],
+        "rumusCepat": null,
+        "trik": "Bila ada kelompok pembanding, kesimpulan terbaik menghubungkan perbedaan perlakuan dengan perbedaan hasil secara hati-hati."
+      },
+      "versiSederhana": "Daerah yang jalannya diberi lampu jadi lebih jarang kecurian, jadi lampu kemungkinan membantu.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-penalaran-induktif-20261218-a-03",
+      "subtes": "TIU",
+      "topik": "penalaran-induktif",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Sebuah toko mencatat bahwa penjualan payung dan jas hujan selalu melonjak pada November sampai Februari setiap tahun, lalu turun tajam pada Juni sampai September.\n\nPenjelasan yang paling mungkin untuk pola tersebut adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Harga payung selalu turun pada akhir tahun"
+        },
+        {
+          "k": "B",
+          "teks": "Toko itu hanya buka pada November sampai Februari"
+        },
+        {
+          "k": "C",
+          "teks": "Pembeli lebih senang berbelanja pada akhir tahun"
+        },
+        {
+          "k": "D",
+          "teks": "Pemasok payung hanya mengirim barang pada Juni sampai September"
+        },
+        {
+          "k": "E",
+          "teks": "Bulan November sampai Februari bertepatan dengan musim hujan"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Barang yang lonjakan penjualannya berulang pada bulan yang sama setiap tahun biasanya dipengaruhi musim.",
+          "Payung dan jas hujan dibutuhkan saat musim hujan, yang di banyak wilayah Indonesia umumnya terjadi sekitar November sampai Februari.",
+          "Opsi lain tidak menjelaskan mengapa barang yang melonjak khusus barang perlengkapan hujan."
+        ],
+        "rumusCepat": null,
+        "trik": "Cari penjelasan yang sekaligus menjelaskan JENIS barang dan WAKTU polanya."
+      },
+      "versiSederhana": "Payung laku saat banyak hujan, yaitu sekitar November sampai Februari.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-penalaran-induktif-20261218-a-04",
+      "subtes": "TIU",
+      "topik": "penalaran-induktif",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Setelah menerapkan kerja dari rumah selama tiga bulan, jumlah berkas yang diselesaikan Kantor A naik 10%. Kepala kantor menyimpulkan bahwa kerja dari rumah meningkatkan produktivitas.\n\nPernyataan berikut yang paling melemahkan kesimpulan tersebut adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Sebagian pegawai lebih menyukai kerja dari rumah"
+        },
+        {
+          "k": "B",
+          "teks": "Pada periode yang sama, Kantor A mulai memakai aplikasi baru yang mempercepat pemrosesan berkas"
+        },
+        {
+          "k": "C",
+          "teks": "Kantor B juga menerapkan kerja dari rumah"
+        },
+        {
+          "k": "D",
+          "teks": "Jumlah berkas yang masuk ke Kantor A tidak berubah"
+        },
+        {
+          "k": "E",
+          "teks": "Pegawai Kantor A menghemat biaya transportasi"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Kesimpulan menganggap kerja dari rumah sebagai satu-satunya penyebab kenaikan.",
+          "Opsi B memberi penyebab lain yang terjadi pada waktu yang sama (aplikasi baru), sehingga kenaikan belum tentu karena kerja dari rumah.",
+          "Opsi D justru sedikit menguatkan (kenaikan bukan karena berkas masuk bertambah); opsi A, C, dan E tidak menyentuh hubungan sebab-akibat."
+        ],
+        "rumusCepat": null,
+        "trik": "Untuk 'melemahkan', cari penyebab alternatif yang terjadi bersamaan."
+      },
+      "versiSederhana": "Kenaikan bisa jadi karena aplikasi baru, bukan karena bekerja dari rumah.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-penalaran-induktif-20261218-a-05",
+      "subtes": "TIU",
+      "topik": "penalaran-induktif",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Lima pegawai baru lulusan Universitas Nusantara yang ditempatkan di bagian keuangan dikenal sangat teliti.\n\nPernyataan yang paling tepat berdasarkan informasi tersebut adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Semua lulusan Universitas Nusantara pasti teliti"
+        },
+        {
+          "k": "B",
+          "teks": "Pegawai yang tidak teliti pasti bukan lulusan Universitas Nusantara"
+        },
+        {
+          "k": "C",
+          "teks": "Hanya lulusan Universitas Nusantara yang boleh bekerja di bagian keuangan"
+        },
+        {
+          "k": "D",
+          "teks": "Lulusan Universitas Nusantara berikutnya yang ditempatkan di bagian keuangan kemungkinan juga teliti, tetapi belum tentu"
+        },
+        {
+          "k": "E",
+          "teks": "Bagian keuangan tidak membutuhkan pegawai dari universitas lain"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Lima contoh hanya mendukung kesimpulan bersifat peluang, bukan kepastian untuk semua lulusan.",
+          "Opsi D memberi perkiraan dengan tingkat keyakinan yang wajar.",
+          "Opsi A dan B adalah generalisasi berlebihan; opsi C dan E tidak didukung informasi."
+        ],
+        "rumusCepat": null,
+        "trik": "Contoh terbatas → kesimpulan 'kemungkinan'. Coret opsi bermakna mutlak."
+      },
+      "versiSederhana": "Lima orang teliti belum cukup untuk bilang semua lulusan kampus itu teliti; yang berikutnya mungkin teliti, tetapi tidak pasti.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-18"
+      }
+    }
+  ]
+}

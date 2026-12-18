@@ -1,0 +1,302 @@
+{
+  "batch": "tiu-soal-cerita-20261218-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-18"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf b angka 2) huruf d)",
+  "soal": [
+    {
+      "id": "tiu-soal-cerita-20261218-a-01",
+      "subtes": "TIU",
+      "topik": "soal-cerita",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Uang sebesar Rp450.000 dibagikan kepada Dina dan Eko dengan perbandingan 4 : 5. Bagian yang diterima Eko adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Rp200.000"
+        },
+        {
+          "k": "B",
+          "teks": "Rp225.000"
+        },
+        {
+          "k": "C",
+          "teks": "Rp300.000"
+        },
+        {
+          "k": "D",
+          "teks": "Rp270.000"
+        },
+        {
+          "k": "E",
+          "teks": "Rp250.000"
+        }
+      ],
+      "kunci": "E",
+      "hitung": {
+        "jenis": "ekspresi",
+        "ekspresi": "450000*5/9"
+      },
+      "pembahasan": {
+        "langkah": [
+          "Jumlah bagian perbandingan: 4 + 5 = 9.",
+          "Bagian Eko = 5/9 × 450.000 = 5 × 50.000 = Rp250.000."
+        ],
+        "rumusCepat": "Bagian = (rasio pihak : jumlah rasio) × total.",
+        "trik": "Hitung dulu nilai satu bagian (450.000 : 9 = 50.000)."
+      },
+      "versiSederhana": "Satu bagian bernilai 50.000; Eko mendapat 5 bagian, yaitu 250.000.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-soal-cerita-20261218-a-02",
+      "subtes": "TIU",
+      "topik": "soal-cerita",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Umur seorang ayah sekarang tiga kali umur anaknya. Sepuluh tahun lagi, umur ayah menjadi dua kali umur anaknya. Umur ayah sekarang adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "24 tahun"
+        },
+        {
+          "k": "B",
+          "teks": "30 tahun"
+        },
+        {
+          "k": "C",
+          "teks": "36 tahun"
+        },
+        {
+          "k": "D",
+          "teks": "40 tahun"
+        },
+        {
+          "k": "E",
+          "teks": "45 tahun"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Misalkan umur anak sekarang = a, maka umur ayah = 3a.",
+          "10 tahun lagi: 3a + 10 = 2(a + 10) → 3a + 10 = 2a + 20 → a = 10.",
+          "Umur ayah sekarang = 3 × 10 = 30 tahun."
+        ],
+        "rumusCepat": "Tulis kedua keadaan sebagai persamaan dengan satu variabel.",
+        "trik": "Uji opsi: 30 tahun → anak 10 tahun; 10 tahun lagi 40 dan 20 → dua kali. Cocok."
+      },
+      "versiSederhana": "Anak 10 tahun, ayah 30 tahun; sepuluh tahun lagi 20 dan 40.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-soal-cerita-20261218-a-03",
+      "subtes": "TIU",
+      "topik": "soal-cerita",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Pak Hadi menabung Rp2.000.000 di koperasi dengan bunga tunggal 6% per tahun. Jumlah tabungannya setelah 9 bulan adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Rp2.060.000"
+        },
+        {
+          "k": "B",
+          "teks": "Rp2.080.000"
+        },
+        {
+          "k": "C",
+          "teks": "Rp2.120.000"
+        },
+        {
+          "k": "D",
+          "teks": "Rp2.108.000"
+        },
+        {
+          "k": "E",
+          "teks": "Rp2.090.000"
+        }
+      ],
+      "kunci": "E",
+      "hitung": {
+        "jenis": "ekspresi",
+        "ekspresi": "2000000 + 2000000*6%*9/12"
+      },
+      "pembahasan": {
+        "langkah": [
+          "Bunga setahun = 6% × 2.000.000 = 120.000.",
+          "Bunga 9 bulan = 9/12 × 120.000 = 90.000.",
+          "Jumlah tabungan = 2.000.000 + 90.000 = Rp2.090.000."
+        ],
+        "rumusCepat": "Bunga tunggal = modal × persen × (bulan/12).",
+        "trik": "Hitung bunga setahun dulu, lalu ambil bagian sesuai jumlah bulan."
+      },
+      "versiSederhana": "Bunga setahun 120 ribu; untuk 9 bulan 90 ribu. Total 2.090.000.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-soal-cerita-20261218-a-04",
+      "subtes": "TIU",
+      "topik": "soal-cerita",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Rata-rata nilai 8 peserta ujian adalah 75. Setelah seorang peserta susulan ikut dinilai, rata-rata nilai menjadi 76. Nilai peserta susulan tersebut adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "76"
+        },
+        {
+          "k": "B",
+          "teks": "80"
+        },
+        {
+          "k": "C",
+          "teks": "82"
+        },
+        {
+          "k": "D",
+          "teks": "84"
+        },
+        {
+          "k": "E",
+          "teks": "86"
+        }
+      ],
+      "kunci": "D",
+      "hitung": {
+        "jenis": "ekspresi",
+        "ekspresi": "9*76 - 8*75"
+      },
+      "pembahasan": {
+        "langkah": [
+          "Jumlah nilai 8 peserta = 8 × 75 = 600.",
+          "Jumlah nilai 9 peserta = 9 × 76 = 684.",
+          "Nilai peserta susulan = 684 − 600 = 84."
+        ],
+        "rumusCepat": "Nilai tambahan = (n + 1) × rata-rata baru − n × rata-rata lama.",
+        "trik": "Cara cepat: rata-rata baru + n × kenaikan = 76 + 8 × 1 = 84."
+      },
+      "versiSederhana": "Total nilai naik dari 600 menjadi 684, jadi peserta baru mendapat 84.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-soal-cerita-20261218-a-05",
+      "subtes": "TIU",
+      "topik": "soal-cerita",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Sebuah kantor memiliki 60 pegawai, 40% di antaranya perempuan. Kantor itu kemudian merekrut beberapa pegawai perempuan baru sehingga persentase pegawai perempuan menjadi 50%. Banyak pegawai perempuan baru yang direkrut adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "6"
+        },
+        {
+          "k": "B",
+          "teks": "10"
+        },
+        {
+          "k": "C",
+          "teks": "12"
+        },
+        {
+          "k": "D",
+          "teks": "15"
+        },
+        {
+          "k": "E",
+          "teks": "20"
+        }
+      ],
+      "kunci": "C",
+      "hitung": {
+        "jenis": "ekspresi",
+        "ekspresi": "60*(1-40%) - 60*40%"
+      },
+      "pembahasan": {
+        "langkah": [
+          "Pegawai perempuan awal = 40% × 60 = 24; laki-laki = 36 (tetap).",
+          "Agar perempuan 50%, jumlah perempuan harus sama dengan laki-laki, yaitu 36.",
+          "Perempuan baru = 36 − 24 = 12."
+        ],
+        "rumusCepat": "Jika hanya satu kelompok yang bertambah, pakai kelompok yang tetap sebagai patokan.",
+        "trik": "Kelompok laki-laki tidak berubah; 50% berarti perempuan = laki-laki."
+      },
+      "versiSederhana": "Laki-laki tetap 36 orang. Supaya separuh-separuh, perempuan juga harus 36, jadi tambah 12.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-soal-cerita-20261218-a-06",
+      "subtes": "TIU",
+      "topik": "soal-cerita",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Jarak kota P dan kota Q adalah 245 km. Mobil A berangkat dari P menuju Q pukul 08.00 dengan kecepatan tetap 50 km/jam. Mobil B berangkat dari Q menuju P pukul 08.30 dengan kecepatan tetap 60 km/jam melalui jalan yang sama. Kedua mobil berpapasan pada pukul ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "10.00"
+        },
+        {
+          "k": "B",
+          "teks": "10.15"
+        },
+        {
+          "k": "C",
+          "teks": "10.30"
+        },
+        {
+          "k": "D",
+          "teks": "10.45"
+        },
+        {
+          "k": "E",
+          "teks": "11.00"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Sampai pukul 08.30, mobil A sudah menempuh 0,5 × 50 = 25 km. Sisa jarak = 245 − 25 = 220 km.",
+          "Setelah pukul 08.30 keduanya saling mendekat dengan kecepatan gabungan 50 + 60 = 110 km/jam.",
+          "Waktu hingga berpapasan = 220 : 110 = 2 jam, yaitu pukul 08.30 + 2 jam = 10.30."
+        ],
+        "rumusCepat": "Waktu berpapasan = sisa jarak : (v₁ + v₂), dihitung sejak keduanya sama-sama bergerak.",
+        "trik": "Samakan dulu waktu mulai kedua kendaraan, baru jumlahkan kecepatannya."
+      },
+      "versiSederhana": "Mobil A sudah jalan 25 km duluan. Sisanya 220 km ditempuh bersama 110 km/jam, jadi 2 jam lagi: pukul 10.30.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-18"
+      }
+    }
+  ]
+}

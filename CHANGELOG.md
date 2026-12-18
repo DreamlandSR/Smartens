@@ -6,6 +6,8 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 
 ### Ditambahkan
 
+- Konten putaran 1: 120 soal baru (TWK 40, TIU 40 non-figural, TKP 40), semua lolos `/periksa-soal`; status awal `perlu_ditinjau`. Topik silogisme, penalaran induktif, dan analitis kini terisi.
+
 - T-15: halaman 404/galat berbahasa Indonesia, `robots.txt` (hanya halaman publik) dan `sitemap.xml`, tes header keamanan; `docs/REVIEW-R1.md` dan panduan rilis `docs/RILIS.md`.
 
 - T-14: `/akun` (nama panggilan, zona waktu WIB/WITA/WIT, ubah sandi, unduh data JSON lewat `GET /api/akun/ekspor`, hapus akun dengan "HAPUS" + sandi), `/persetujuan` (persetujuan ulang saat versi kebijakan naik).
@@ -32,6 +34,8 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 - T-04: `pnpm content:import [--dry-run]` — impor idempoten (soal baru `perlu_ditinjau`, soal terverifikasi yang berubah kembali ditinjau, soal ditolak tidak ditimpa, bendera diperbarui), subtopik turunan, jabatan, materi & kartu, catatan `import_run`.
 
 ### Diubah
+
+- Tes memakai batch percobaan tetap (`tests/bantuan/konten-uji.ts`) agar penambahan konten tidak mengubah angka uji.
 
 - Keamanan: soal di simulasi yang sedang berjalan tidak lagi muncul/dinilai di latihan (kunci tidak bocor sebelum sesi selesai); Origin tidak valid di API simulasi kini 403.
 

@@ -1,0 +1,376 @@
+{
+  "batch": "twk-bahasa-indonesia-20261218-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-18"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf a angka 5)",
+  "soal": [
+    {
+      "id": "twk-bahasa-indonesia-20261218-a-01",
+      "subtes": "TWK",
+      "topik": "bahasa-indonesia",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Kelompok kata berikut yang semuanya baku adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "analisa, risiko, apotek, praktik"
+        },
+        {
+          "k": "B",
+          "teks": "analisis, resiko, apotek, praktik"
+        },
+        {
+          "k": "C",
+          "teks": "analisis, risiko, apotek, praktik"
+        },
+        {
+          "k": "D",
+          "teks": "analisis, risiko, apotik, praktek"
+        },
+        {
+          "k": "E",
+          "teks": "analisa, resiko, apotik, praktek"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Bentuk baku menurut KBBI: analisis (bukan analisa), risiko (bukan resiko), apotek (bukan apotik), praktik (bukan praktek).",
+          "Hanya opsi C yang keempat katanya baku."
+        ],
+        "rumusCepat": null,
+        "trik": "Hafalkan pasangan yang sering keliru: analisis, risiko, apotek, praktik, sistem, kualitas, jadwal."
+      },
+      "versiSederhana": "Yang benar: analisis, risiko, apotek, praktik.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-bahasa-indonesia-20261218-a-02",
+      "subtes": "TWK",
+      "topik": "bahasa-indonesia",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Kalimat yang penulisan kata 'di'-nya tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Berkas itu harus di serahkan sebelum pukul 12.00."
+        },
+        {
+          "k": "B",
+          "teks": "Pertemuan itu diadakan dikantor kecamatan."
+        },
+        {
+          "k": "C",
+          "teks": "Formulir yang di isi pemohon disimpan diarsip."
+        },
+        {
+          "k": "D",
+          "teks": "Surat itu dikirim ke kantor yang berada di Jalan Merdeka."
+        },
+        {
+          "k": "E",
+          "teks": "Dokumen itu disimpan didalam lemari."
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "'Di' sebagai awalan (pembentuk kata kerja pasif) ditulis serangkai: diserahkan, diadakan, diisi, dikirim, disimpan.",
+          "'Di' sebagai kata depan (menunjukkan tempat) ditulis terpisah: di kantor, di arsip, di Jalan Merdeka, di dalam.",
+          "Hanya opsi D yang kedua penggunaannya tepat."
+        ],
+        "rumusCepat": "Awalan di- + kata kerja → serangkai; kata depan di + tempat → terpisah.",
+        "trik": "Uji dengan mengganti 'di' menjadi 'ke'/'dari'. Jika masih masuk akal (ke kantor), 'di' adalah kata depan dan ditulis terpisah."
+      },
+      "versiSederhana": "'di' untuk tempat ditulis terpisah (di kantor); 'di' untuk kata kerja ditulis menyambung (dikirim).",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-bahasa-indonesia-20261218-a-03",
+      "subtes": "TWK",
+      "topik": "bahasa-indonesia",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Kalimat berikut yang paling efektif adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Para hadirin dimohon untuk berdiri."
+        },
+        {
+          "k": "B",
+          "teks": "Harga bahan pokok naik ke atas sejak bulan lalu."
+        },
+        {
+          "k": "C",
+          "teks": "Kita harus bekerja keras agar supaya target tercapai."
+        },
+        {
+          "k": "D",
+          "teks": "Pelayanan di kantor itu sangat cepat sekali."
+        },
+        {
+          "k": "E",
+          "teks": "Semua peserta diminta hadir pukul 08.00."
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Kalimat efektif tidak boros kata (tidak pleonastis).",
+          "Opsi A: 'para hadirin' boros karena 'hadirin' sudah jamak. Opsi B: 'naik ke atas' boros. Opsi C: 'agar supaya' boros. Opsi D: 'sangat ... sekali' boros.",
+          "Opsi E hemat dan jelas; penulisan jam 08.00 juga sesuai EYD."
+        ],
+        "rumusCepat": null,
+        "trik": "Cari pasangan kata bermakna sama: para + hadirin, naik + ke atas, agar + supaya, sangat + sekali, demi + untuk."
+      },
+      "versiSederhana": "Kalimat yang baik tidak memakai kata yang artinya dobel, seperti 'sangat ... sekali'.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-bahasa-indonesia-20261218-a-04",
+      "subtes": "TWK",
+      "topik": "bahasa-indonesia",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Kalimat yang penggunaan huruf kapitalnya sesuai dengan EYD adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Rapat digelar pada hari Senin di Bandung."
+        },
+        {
+          "k": "B",
+          "teks": "Ia fasih berbahasa inggris dan arab."
+        },
+        {
+          "k": "C",
+          "teks": "Kami berlibur ke danau Toba bersama keluarga."
+        },
+        {
+          "k": "D",
+          "teks": "Laporan itu diserahkan pada bulan agustus."
+        },
+        {
+          "k": "E",
+          "teks": "Penduduk desa itu kebanyakan berasal dari suku jawa."
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Nama hari, bulan, bangsa/bahasa/suku, dan nama geografi diawali huruf kapital.",
+          "Opsi B: Inggris dan Arab. Opsi C: Danau Toba (unsur geografi yang menjadi bagian nama diri). Opsi D: Agustus. Opsi E: Jawa (kata 'suku' tetap huruf kecil).",
+          "Opsi A sudah tepat: Senin dan Bandung berhuruf kapital."
+        ],
+        "rumusCepat": null,
+        "trik": "Periksa setiap nama diri dalam kalimat: hari, bulan, bahasa, suku, dan nama tempat harus berhuruf kapital."
+      },
+      "versiSederhana": "Nama hari, bulan, bahasa, suku, dan tempat selalu diawali huruf besar.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-bahasa-indonesia-20261218-a-05",
+      "subtes": "TWK",
+      "topik": "bahasa-indonesia",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Kalimat yang penggunaan tanda komanya tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Ia sudah berusaha keras tetapi, hasilnya belum memuaskan."
+        },
+        {
+          "k": "B",
+          "teks": "Ia sudah berusaha keras, tetapi hasilnya belum memuaskan."
+        },
+        {
+          "k": "C",
+          "teks": "Kepala dinas mengatakan, bahwa anggaran sudah cair."
+        },
+        {
+          "k": "D",
+          "teks": "Karena hujan deras pertandingan itu ditunda."
+        },
+        {
+          "k": "E",
+          "teks": "Saya tidak hadir karena, sedang sakit."
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Koma dipakai sebelum kata penghubung pertentangan seperti tetapi, melainkan, dan sedangkan (opsi B).",
+          "Koma tidak dipakai sebelum 'bahwa' (opsi C) dan tidak diletakkan sesudah kata penghubung (opsi A dan E).",
+          "Anak kalimat yang mendahului induk kalimat diikuti koma: 'Karena hujan deras, pertandingan itu ditunda.' (opsi D kurang koma)."
+        ],
+        "rumusCepat": null,
+        "trik": "Koma ditulis SEBELUM 'tetapi', bukan sesudahnya, dan tidak pernah sebelum 'bahwa'."
+      },
+      "versiSederhana": "Tanda koma diletakkan sebelum kata 'tetapi'.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-bahasa-indonesia-20261218-a-06",
+      "subtes": "TWK",
+      "topik": "bahasa-indonesia",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Bacalah paragraf berikut.\n\nBanyak warga kini mengurus dokumen kependudukan melalui layanan daring. Mereka tidak perlu lagi antre berjam-jam di kantor. Berkas cukup diunggah dari rumah, dan statusnya dapat dipantau kapan saja. Meskipun demikian, warga yang belum terbiasa menggunakan internet masih memerlukan pendampingan petugas.\n\nIde pokok paragraf tersebut adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Warga harus antre berjam-jam untuk mengurus dokumen"
+        },
+        {
+          "k": "B",
+          "teks": "Layanan daring memudahkan pengurusan dokumen kependudukan, meskipun sebagian warga masih perlu didampingi"
+        },
+        {
+          "k": "C",
+          "teks": "Semua warga sudah mahir menggunakan internet"
+        },
+        {
+          "k": "D",
+          "teks": "Petugas tidak lagi diperlukan di kantor kependudukan"
+        },
+        {
+          "k": "E",
+          "teks": "Status berkas dapat dipantau kapan saja"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Kalimat pertama menyatakan gagasan umum (layanan daring untuk dokumen kependudukan); kalimat kedua dan ketiga menjelaskan kemudahannya; kalimat terakhir memberi catatan pembatas.",
+          "Opsi B merangkum seluruh paragraf. Opsi E hanya rincian; opsi A, C, dan D bertentangan dengan isi paragraf."
+        ],
+        "rumusCepat": null,
+        "trik": "Ide pokok harus mencakup seluruh paragraf. Opsi yang hanya memuat satu rincian atau bertentangan dengan teks dapat langsung dicoret."
+      },
+      "versiSederhana": "Paragraf itu intinya: mengurus dokumen secara daring lebih mudah, tetapi sebagian orang masih perlu dibantu.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-bahasa-indonesia-20261218-a-07",
+      "subtes": "TWK",
+      "topik": "bahasa-indonesia",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Kalimat yang penulisan gabungan katanya sesuai dengan EYD adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Surat itu sudah di tanda tangani oleh kepala bagian."
+        },
+        {
+          "k": "B",
+          "teks": "Kedua instansi sepakat untuk bekerjasama."
+        },
+        {
+          "k": "C",
+          "teks": "Bus antar kota itu berangkat setiap jam."
+        },
+        {
+          "k": "D",
+          "teks": "Kontrak kerja sama itu sudah ditandatangani kedua pihak."
+        },
+        {
+          "k": "E",
+          "teks": "Ia sedang menempuh program pasca sarjana."
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Gabungan kata ditulis terpisah: kerja sama, tanda tangan.",
+          "Gabungan kata yang mendapat awalan dan akhiran sekaligus ditulis serangkai: ditandatangani.",
+          "Unsur terikat seperti antar- dan pasca- ditulis serangkai: antarkota, pascasarjana. Kata 'bekerja sama' tetap dipisah karena hanya mendapat awalan."
+        ],
+        "rumusCepat": "Awalan + akhiran sekaligus → serangkai (ditandatangani); hanya awalan → tetap terpisah (bekerja sama).",
+        "trik": "Ingat contoh kunci: kerja sama / bekerja sama / dikerjasamakan; tanda tangan / bertanda tangan / ditandatangani."
+      },
+      "versiSederhana": "'Kerja sama' ditulis terpisah, tetapi 'ditandatangani' ditulis menyambung karena dapat awalan dan akhiran sekaligus.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-bahasa-indonesia-20261218-a-08",
+      "subtes": "TWK",
+      "topik": "bahasa-indonesia",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Kalimat yang menggunakan kata berimbuhan baku adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Panitia merubah jadwal karena cuaca buruk."
+        },
+        {
+          "k": "B",
+          "teks": "Ia bertugas menterjemahkan dokumen asing."
+        },
+        {
+          "k": "C",
+          "teks": "Pemerintah mengubah aturan perizinan agar lebih sederhana."
+        },
+        {
+          "k": "D",
+          "teks": "Warga diimbau tidak mengkonsumsi makanan kedaluwarsa."
+        },
+        {
+          "k": "E",
+          "teks": "Semua pihak diharapkan mensukseskan acara itu."
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Kata dasar 'ubah' mendapat awalan meng- menjadi mengubah; 'merubah' tidak baku.",
+          "Huruf awal k, p, t, s pada kata dasar luluh ketika mendapat awalan meng-/me-: menerjemahkan, mengonsumsi, menyukseskan."
+        ],
+        "rumusCepat": "meN- + k/p/t/s → luluh (terjemah → menerjemahkan, konsumsi → mengonsumsi, sukses → menyukseskan).",
+        "trik": "Ingat 'KPTS luluh'. Kata 'merubah' selalu salah karena kata dasarnya 'ubah'."
+      },
+      "versiSederhana": "Yang benar: mengubah, menerjemahkan, mengonsumsi, menyukseskan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-18"
+      }
+    }
+  ]
+}

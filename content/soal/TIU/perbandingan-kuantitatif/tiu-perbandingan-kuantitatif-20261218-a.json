@@ -1,0 +1,254 @@
+{
+  "batch": "tiu-perbandingan-kuantitatif-20261218-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-18"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf b angka 2) huruf c)",
+  "soal": [
+    {
+      "id": "tiu-perbandingan-kuantitatif-20261218-a-01",
+      "subtes": "TIU",
+      "topik": "perbandingan-kuantitatif",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "X = 25% dari 360\nY = 3/4 dari 120\n\nHubungan yang tepat antara X dan Y adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "X > Y"
+        },
+        {
+          "k": "B",
+          "teks": "X < Y"
+        },
+        {
+          "k": "C",
+          "teks": "X = Y"
+        },
+        {
+          "k": "D",
+          "teks": "X = 2Y"
+        },
+        {
+          "k": "E",
+          "teks": "Hubungan X dan Y tidak dapat ditentukan"
+        }
+      ],
+      "kunci": "C",
+      "hitung": {
+        "jenis": "perbandingan",
+        "x": "25%*360",
+        "y": "3/4*120"
+      },
+      "pembahasan": {
+        "langkah": ["X = 0,25 × 360 = 90.", "Y = 3/4 × 120 = 90.", "X = Y."],
+        "rumusCepat": null,
+        "trik": "25% = 1/4; hitung kedua nilai sampai tuntas sebelum membandingkan."
+      },
+      "versiSederhana": "Keduanya sama-sama 90.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-perbandingan-kuantitatif-20261218-a-02",
+      "subtes": "TIU",
+      "topik": "perbandingan-kuantitatif",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "X = 2⁷\nY = 5³\n\nHubungan yang tepat antara X dan Y adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "X > Y"
+        },
+        {
+          "k": "B",
+          "teks": "X < Y"
+        },
+        {
+          "k": "C",
+          "teks": "X = Y"
+        },
+        {
+          "k": "D",
+          "teks": "X = 2Y"
+        },
+        {
+          "k": "E",
+          "teks": "Hubungan X dan Y tidak dapat ditentukan"
+        }
+      ],
+      "kunci": "A",
+      "hitung": {
+        "jenis": "perbandingan",
+        "x": "2^7",
+        "y": "5^3"
+      },
+      "pembahasan": {
+        "langkah": ["X = 2⁷ = 128.", "Y = 5³ = 125.", "128 > 125, jadi X > Y."],
+        "rumusCepat": "Hafalkan pangkat 2 sampai 2¹⁰ dan pangkat 3 bilangan 1–10.",
+        "trik": "Jangan tertipu pangkat yang lebih besar; hitung nilainya."
+      },
+      "versiSederhana": "2 pangkat 7 = 128, 5 pangkat 3 = 125. X lebih besar.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-perbandingan-kuantitatif-20261218-a-03",
+      "subtes": "TIU",
+      "topik": "perbandingan-kuantitatif",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "X = 7/9\nY = 0,78\n\nHubungan yang tepat antara X dan Y adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "X > Y"
+        },
+        {
+          "k": "B",
+          "teks": "X < Y"
+        },
+        {
+          "k": "C",
+          "teks": "X = Y"
+        },
+        {
+          "k": "D",
+          "teks": "X = 2Y"
+        },
+        {
+          "k": "E",
+          "teks": "Hubungan X dan Y tidak dapat ditentukan"
+        }
+      ],
+      "kunci": "B",
+      "hitung": {
+        "jenis": "perbandingan",
+        "x": "7/9",
+        "y": "0.78"
+      },
+      "pembahasan": {
+        "langkah": ["7/9 = 0,777... (angka 7 berulang).", "0,7777... < 0,78, jadi X < Y."],
+        "rumusCepat": "1/9 = 0,111...; n/9 = 0,nnn...",
+        "trik": "Pecahan per 9 menghasilkan angka berulang; bandingkan digit demi digit."
+      },
+      "versiSederhana": "7/9 itu 0,777..., sedikit lebih kecil dari 0,78.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-perbandingan-kuantitatif-20261218-a-04",
+      "subtes": "TIU",
+      "topik": "perbandingan-kuantitatif",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "X = jumlah semua bilangan ganjil dari 1 sampai 19\nY = 11² − 21\n\nHubungan yang tepat antara X dan Y adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "X > Y"
+        },
+        {
+          "k": "B",
+          "teks": "X < Y"
+        },
+        {
+          "k": "C",
+          "teks": "X = Y"
+        },
+        {
+          "k": "D",
+          "teks": "X = 2Y"
+        },
+        {
+          "k": "E",
+          "teks": "Hubungan X dan Y tidak dapat ditentukan"
+        }
+      ],
+      "kunci": "C",
+      "hitung": {
+        "jenis": "perbandingan",
+        "x": "1+3+5+7+9+11+13+15+17+19",
+        "y": "11^2-21"
+      },
+      "pembahasan": {
+        "langkah": [
+          "Bilangan ganjil 1 sampai 19 ada 10 buah; jumlah n bilangan ganjil pertama = n², jadi X = 10² = 100.",
+          "Y = 121 − 21 = 100.",
+          "X = Y."
+        ],
+        "rumusCepat": "1 + 3 + 5 + ... + (2n − 1) = n².",
+        "trik": "Banyak bilangan ganjil dari 1 sampai k (k ganjil) = (k + 1) : 2."
+      },
+      "versiSederhana": "Jumlah sepuluh bilangan ganjil pertama = 100, dan 121 − 21 juga 100.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-perbandingan-kuantitatif-20261218-a-05",
+      "subtes": "TIU",
+      "topik": "perbandingan-kuantitatif",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Sebuah barang berharga Rp100.000.\nX = harga setelah diskon 20% kemudian diskon lagi 10% dari harga setelah diskon pertama\nY = harga setelah diskon tunggal 30%\n\nHubungan yang tepat antara X dan Y adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "X > Y"
+        },
+        {
+          "k": "B",
+          "teks": "X < Y"
+        },
+        {
+          "k": "C",
+          "teks": "X = Y"
+        },
+        {
+          "k": "D",
+          "teks": "X = 2Y"
+        },
+        {
+          "k": "E",
+          "teks": "Hubungan X dan Y tidak dapat ditentukan"
+        }
+      ],
+      "kunci": "A",
+      "hitung": {
+        "jenis": "perbandingan",
+        "x": "100000*0.8*0.9",
+        "y": "100000*0.7"
+      },
+      "pembahasan": {
+        "langkah": [
+          "X = 100.000 × 0,8 × 0,9 = 72.000.",
+          "Y = 100.000 × 0,7 = 70.000.",
+          "72.000 > 70.000, jadi X > Y."
+        ],
+        "rumusCepat": "Diskon bertingkat a% lalu b% setara diskon a + b − (a × b)/100 persen.",
+        "trik": "Diskon 20% + 10% bertingkat hanya setara 28%, bukan 30%."
+      },
+      "versiSederhana": "Diskon bertingkat 20% lalu 10% hanya sama dengan diskon 28%, jadi harganya lebih mahal dari diskon 30%.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-18"
+      }
+    }
+  ]
+}

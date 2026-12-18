@@ -1,0 +1,372 @@
+{
+  "batch": "twk-bela-negara-20261218-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-18"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf a angka 3)",
+  "soal": [
+    {
+      "id": "twk-bela-negara-20261218-a-01",
+      "subtes": "TWK",
+      "topik": "bela-negara",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Ketentuan bahwa setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara tercantum dalam UUD 1945 ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Pasal 27 ayat (1)"
+        },
+        {
+          "k": "B",
+          "teks": "Pasal 30 ayat (2)"
+        },
+        {
+          "k": "C",
+          "teks": "Pasal 27 ayat (3)"
+        },
+        {
+          "k": "D",
+          "teks": "Pasal 31 ayat (1)"
+        },
+        {
+          "k": "E",
+          "teks": "Pasal 28A"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Pasal 27 ayat (3) UUD 1945: 'Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara.'",
+          "Pengecoh: Pasal 27 ayat (1) tentang persamaan kedudukan dalam hukum dan pemerintahan, Pasal 30 ayat (2) tentang sistem pertahanan dan keamanan rakyat semesta, Pasal 31 ayat (1) tentang hak atas pendidikan, Pasal 28A tentang hak hidup."
+        ],
+        "rumusCepat": null,
+        "trik": "'Upaya pembelaan negara' → Pasal 27 ayat (3); 'usaha pertahanan dan keamanan negara' → Pasal 30."
+      },
+      "versiSederhana": "Hak dan kewajiban membela negara ada di Pasal 27 ayat (3) UUD 1945.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "catatan": "Pasal 27 ayat (3). Pasal 30 ayat (1) memuat hak dan kewajiban ikut serta dalam usaha pertahanan dan keamanan negara (mirip, tetapi opsi B menyebut ayat (2), jadi tidak ambigu).",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-bela-negara-20261218-a-02",
+      "subtes": "TWK",
+      "topik": "bela-negara",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Hari Bela Negara yang diperingati setiap 19 Desember berkaitan dengan peristiwa ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Pembentukan Pemerintahan Darurat Republik Indonesia (PDRI) pada 1948"
+        },
+        {
+          "k": "B",
+          "teks": "Serangan Umum 1 Maret 1949 di Yogyakarta"
+        },
+        {
+          "k": "C",
+          "teks": "Pertempuran 10 November 1945 di Surabaya"
+        },
+        {
+          "k": "D",
+          "teks": "Dekrit Presiden 5 Juli 1959"
+        },
+        {
+          "k": "E",
+          "teks": "Kongres Pemuda II pada 1928"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Pada 19 Desember 1948, ketika ibu kota Yogyakarta diserang dalam Agresi Militer Belanda II, dibentuk Pemerintahan Darurat Republik Indonesia (PDRI) di Sumatra Barat untuk menjaga keberlangsungan negara.",
+          "Peristiwa itu dijadikan dasar penetapan 19 Desember sebagai Hari Bela Negara."
+        ],
+        "rumusCepat": null,
+        "trik": "Cocokkan tanggal: 19 Desember ↔ PDRI 1948; 10 November ↔ Hari Pahlawan; 28 Oktober ↔ Sumpah Pemuda."
+      },
+      "versiSederhana": "19 Desember diperingati karena pada tanggal itu tahun 1948 dibentuk pemerintahan darurat agar Indonesia tetap ada.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-bela-negara-20261218-a-03",
+      "subtes": "TWK",
+      "topik": "bela-negara",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Menurut Pasal 30 ayat (2) UUD 1945, dalam sistem pertahanan dan keamanan rakyat semesta, kedudukan rakyat adalah sebagai ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Kekuatan utama"
+        },
+        {
+          "k": "B",
+          "teks": "Kekuatan cadangan khusus"
+        },
+        {
+          "k": "C",
+          "teks": "Komponen pengawas"
+        },
+        {
+          "k": "D",
+          "teks": "Kekuatan pendukung"
+        },
+        {
+          "k": "E",
+          "teks": "Pelaksana tunggal pertahanan"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Pasal 30 ayat (2) UUD 1945 menyatakan usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta oleh TNI dan Polri sebagai kekuatan utama, dan rakyat sebagai kekuatan pendukung."
+        ],
+        "rumusCepat": null,
+        "trik": "TNI dan Polri = kekuatan utama; rakyat = kekuatan pendukung."
+      },
+      "versiSederhana": "Dalam pertahanan negara, TNI dan Polri berada di depan, sedangkan rakyat membantu sebagai pendukung.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-bela-negara-20261218-a-04",
+      "subtes": "TWK",
+      "topik": "bela-negara",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Menurut Undang-Undang Nomor 3 Tahun 2002 tentang Pertahanan Negara, keikutsertaan warga negara dalam upaya bela negara diselenggarakan melalui cara berikut, KECUALI ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Pendidikan kewarganegaraan"
+        },
+        {
+          "k": "B",
+          "teks": "Keanggotaan dalam partai politik"
+        },
+        {
+          "k": "C",
+          "teks": "Pelatihan dasar kemiliteran secara wajib"
+        },
+        {
+          "k": "D",
+          "teks": "Pengabdian sebagai prajurit TNI secara sukarela atau secara wajib"
+        },
+        {
+          "k": "E",
+          "teks": "Pengabdian sesuai dengan profesi"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Pasal 9 ayat (2) UU 3/2002 menyebut empat cara: pendidikan kewarganegaraan; pelatihan dasar kemiliteran secara wajib; pengabdian sebagai prajurit TNI secara sukarela atau secara wajib; dan pengabdian sesuai dengan profesi.",
+          "Keanggotaan partai politik tidak termasuk dalam daftar tersebut."
+        ],
+        "rumusCepat": "Empat cara bela negara: pendidikan – pelatihan – prajurit – profesi.",
+        "trik": "Ingat '4P': Pendidikan kewarganegaraan, Pelatihan dasar kemiliteran, Prajurit TNI, Profesi."
+      },
+      "versiSederhana": "Ada empat jalan ikut bela negara menurut undang-undang; masuk partai politik bukan salah satunya.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "catatan": "Sesuai Pasal 9 ayat (2) UU 3/2002. Perlu diperhatikan bahwa UU 23/2019 tentang PSDN juga mengatur penyelenggaraan bela negara; kunci tetap B.",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-bela-negara-20261218-a-05",
+      "subtes": "TWK",
+      "topik": "bela-negara",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Seorang guru tetap mengajar dengan sungguh-sungguh di sebuah sekolah di pulau terluar meskipun fasilitasnya terbatas. Tindakan guru tersebut merupakan wujud bela negara melalui ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Pelatihan dasar kemiliteran"
+        },
+        {
+          "k": "B",
+          "teks": "Pengabdian sebagai prajurit TNI"
+        },
+        {
+          "k": "C",
+          "teks": "Pendidikan kewarganegaraan bagi dirinya sendiri"
+        },
+        {
+          "k": "D",
+          "teks": "Kegiatan kemasyarakatan yang bersifat sukarela"
+        },
+        {
+          "k": "E",
+          "teks": "Pengabdian sesuai dengan profesi"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Bela negara tidak selalu bersifat fisik atau militer.",
+          "Guru yang mengabdi sesuai keahliannya di wilayah terluar menjalankan bela negara melalui pengabdian sesuai profesi, sebagaimana disebut UU Pertahanan Negara."
+        ],
+        "rumusCepat": null,
+        "trik": "Bila tokohnya bekerja sesuai bidang keahliannya (guru, dokter, perawat), jawabannya 'pengabdian sesuai profesi'."
+      },
+      "versiSederhana": "Guru yang mengajar sepenuh hati di daerah terpencil sedang membela negara lewat pekerjaannya.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-bela-negara-20261218-a-06",
+      "subtes": "TWK",
+      "topik": "bela-negara",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Seorang pegawai menunda cuti yang sudah lama direncanakan untuk membantu evakuasi warga yang terdampak banjir di wilayah kerjanya. Nilai dasar bela negara yang paling tercermin dari tindakan itu adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Setia pada Pancasila sebagai ideologi negara"
+        },
+        {
+          "k": "B",
+          "teks": "Memiliki kemampuan awal bela negara"
+        },
+        {
+          "k": "C",
+          "teks": "Rela berkorban untuk bangsa dan negara"
+        },
+        {
+          "k": "D",
+          "teks": "Sadar berbangsa dan bernegara"
+        },
+        {
+          "k": "E",
+          "teks": "Cinta tanah air"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Nilai dasar bela negara (UU 23/2019): cinta tanah air, sadar berbangsa dan bernegara, setia pada Pancasila, rela berkorban untuk bangsa dan negara, serta memiliki kemampuan awal bela negara.",
+          "Menunda kepentingan pribadi (cuti) demi menolong sesama adalah wujud paling jelas dari rela berkorban."
+        ],
+        "rumusCepat": null,
+        "trik": "Kata kunci 'menunda/merelakan kepentingan pribadi demi orang banyak' → rela berkorban."
+      },
+      "versiSederhana": "Ia mengorbankan liburannya untuk menolong korban banjir. Itu namanya rela berkorban.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-bela-negara-20261218-a-07",
+      "subtes": "TWK",
+      "topik": "bela-negara",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Peredaran narkoba secara masif dan penyebaran paham yang bertentangan dengan Pancasila termasuk jenis ancaman ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Militer"
+        },
+        {
+          "k": "B",
+          "teks": "Nonmiliter"
+        },
+        {
+          "k": "C",
+          "teks": "Agresi bersenjata"
+        },
+        {
+          "k": "D",
+          "teks": "Pelanggaran wilayah"
+        },
+        {
+          "k": "E",
+          "teks": "Pemberontakan bersenjata"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Ancaman militer menggunakan kekuatan bersenjata yang terorganisasi, misalnya agresi, pelanggaran wilayah, atau pemberontakan bersenjata.",
+          "Narkoba dan penyebaran paham yang bertentangan dengan ideologi negara tidak memakai kekuatan bersenjata, sehingga termasuk ancaman nonmiliter yang dapat melemahkan ketahanan bangsa."
+        ],
+        "rumusCepat": null,
+        "trik": "Ada senjata/pasukan → militer. Tanpa senjata (ideologi, ekonomi, sosial, narkoba, teknologi) → nonmiliter."
+      },
+      "versiSederhana": "Narkoba dan paham anti-Pancasila tidak memakai senjata, tetapi tetap merusak bangsa. Itu ancaman nonmiliter.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-bela-negara-20261218-a-08",
+      "subtes": "TWK",
+      "topik": "bela-negara",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Seorang pemuda rutin menjaga kebugaran tubuh, hidup disiplin, dan mengikuti pelatihan pertolongan pertama agar siap membantu masyarakat saat terjadi bencana. Nilai dasar bela negara yang paling sesuai dengan perilaku tersebut adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Cinta tanah air"
+        },
+        {
+          "k": "B",
+          "teks": "Sadar berbangsa dan bernegara"
+        },
+        {
+          "k": "C",
+          "teks": "Setia pada Pancasila sebagai ideologi negara"
+        },
+        {
+          "k": "D",
+          "teks": "Rela berkorban untuk bangsa dan negara"
+        },
+        {
+          "k": "E",
+          "teks": "Memiliki kemampuan awal bela negara"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Nilai 'kemampuan awal bela negara' mencakup kesiapan fisik dan psikis, disiplin, serta keterampilan yang membuat seseorang siap berperan ketika dibutuhkan.",
+          "Pemuda itu membangun kesiapan diri (kebugaran, disiplin, keterampilan pertolongan pertama). Ia belum berkorban dalam peristiwa nyata, sehingga 'rela berkorban' kurang tepat."
+        ],
+        "rumusCepat": null,
+        "trik": "Bedakan 'menyiapkan diri' (kemampuan awal) dengan 'mengorbankan kepentingan pribadi' (rela berkorban)."
+      },
+      "versiSederhana": "Melatih fisik, disiplin, dan keterampilan supaya siap membantu = punya kemampuan awal bela negara.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-18"
+      }
+    }
+  ]
+}
