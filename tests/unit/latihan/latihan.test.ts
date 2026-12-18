@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { OpsiSoal } from "@/db/schema";
 import { pilihSoalLatihan } from "@/lib/latihan/pilih";
-import { skorJawaban } from "@/lib/latihan/skor";
+import { skorJawaban } from "@/lib/penilaian/skor";
 import { tanggalLokal } from "@/lib/latihan/tanggal";
 
 const opsi = (bobot?: number[]): OpsiSoal[] =>

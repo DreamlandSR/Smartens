@@ -126,12 +126,13 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-11: Pustaka penilaian & pemilihan soal
 
-- Status: todo
+- Status: review
 - User story: US-09, US-10
 - Kriteria penerimaan:
-  - [ ] Fungsi murni skor SKD/SKB dan evaluasi 3 skema ambang batas dari snapshot pengaturan
-  - [ ] Pemilihan soal: kuota per topik, campuran kesulitan, prioritas soal belum dilihat, deteksi stok kurang
-  - [ ] Tes unit termasuk nilai batas (65/80/166, total 311 & TIU 85, total 286 & TIU 60) dan kasus kosong
+  - [x] Fungsi murni skor SKD/SKB dan evaluasi 3 skema ambang batas dari snapshot pengaturan
+  - [x] Pemilihan soal: kuota per topik, campuran kesulitan, prioritas soal belum dilihat, deteksi stok kurang
+  - [x] Tes unit termasuk nilai batas (65/80/166, total 311 & TIU 85, total 286 & TIU 60) dan kasus kosong
+- Catatan: `src/lib/penilaian/{skor,snapshot}.ts`, `src/lib/simulasi/{pilih-soal,acak}.ts`, `src/server/pengaturan.ts`. Pemilihan deterministik per seed (mulberry32) agar sesi bisa direproduksi.
 
 ## T-12: Simulasi — API sesi
 
