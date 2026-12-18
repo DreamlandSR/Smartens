@@ -17,7 +17,7 @@ import {
 } from "@/db/schema";
 import type { Db } from "@/db/types";
 import { pilihSoalLatihan } from "@/lib/latihan/pilih";
-import { skorJawaban } from "@/lib/latihan/skor";
+import { skorJawaban } from "@/lib/penilaian/skor";
 import { tanggalLokal } from "@/lib/latihan/tanggal";
 import type { Pengguna } from "./akses";
 

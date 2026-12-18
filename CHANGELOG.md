@@ -6,6 +6,8 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 
 ### Ditambahkan
 
+- T-11: pustaka penilaian SKD/SKB dan evaluasi tiga skema ambang batas dari snapshot `pengaturan` (`lib/penilaian`); pemilihan soal simulasi dengan kuota rata per topik, campuran kesulitan, prioritas soal belum dilihat, pengisian dari kesulitan/topik lain, dan laporan kekurangan stok (`lib/simulasi`); `ambilSnapshotSeleksi`.
+
 - T-10: `/latihan` (daftar topik TWK/TIU/TKP dengan progres) dan `/latihan/[subtes]/[topik]` (filter kesulitan, soal acak yang belum dijawab didahulukan, pembahasan langsung setelah menjawab, skor bobot TKP, "jelaskan lebih sederhana", lencana "perlu ditinjau", tombol "laporkan soal" dengan batas laju); mencatat `jawaban_latihan` dan `aktivitas_harian` per tanggal zona waktu pengguna. Kunci/pembahasan baru dikirim setelah menjawab.
 
 - T-09: `/admin/tinjau` (filter subtes/topik/kesulitan/bendera/status, soal berbendera & berlaporan di atas, pintasan S/T/E/J/K, setujui, tolak dengan alasan), `/admin/soal/[id]` (edit lalu setujui, audit sebelum/sesudah), `/admin/laporan`, `/admin/impor`, peta cakupan topik × kesulitan × status di `/admin`; komponen `TampilanSoal`/`TampilanPembahasan` dipakai bersama pratinjau admin dan peserta.
@@ -22,6 +24,8 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 - T-04: `pnpm content:import [--dry-run]` — impor idempoten (soal baru `perlu_ditinjau`, soal terverifikasi yang berubah kembali ditinjau, soal ditolak tidak ditimpa, bendera diperbarui), subtopik turunan, jabatan, materi & kartu, catatan `import_run`.
 
 ### Diubah
+
+- `skorJawaban` dipindah ke `lib/penilaian/skor.ts` dan kini menerima bobot dari snapshot.
 
 - Aturan isi soal dipisah (`periksaIsiSoal`) dan dipakai bersama validator berkas dan form edit admin (`isiSoalSchema`).
 
