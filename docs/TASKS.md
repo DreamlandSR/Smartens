@@ -156,13 +156,13 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-14: Akun & hak data pribadi
 
-- Status: todo
+- Status: review
 - User story: US-03
 - Kriteria penerimaan:
-  - [ ] `/akun`: nama panggilan, ubah sandi, zona waktu (WIB/WITA/WIT)
-  - [ ] Unduh data JSON (semua tabel milik pengguna)
-  - [ ] Hapus akun (ketik "HAPUS" + sandi) → cascade; tes integrasi memastikan tidak ada sisa baris
-  - [ ] Persetujuan ulang: bila `consent_version` pengguna < `VERSI_PERSETUJUAN`, minta setuju versi baru saat masuk (dijanjikan di `/privasi`)
+  - [x] `/akun`: nama panggilan, ubah sandi, zona waktu (WIB/WITA/WIT)
+  - [x] Unduh data JSON (semua tabel milik pengguna)
+  - [x] Hapus akun (ketik "HAPUS" + sandi) → cascade; tes integrasi memastikan tidak ada sisa baris
+  - [x] Persetujuan ulang: bila `consent_version` pengguna < `VERSI_PERSETUJUAN`, minta setuju versi baru saat masuk (dijanjikan di `/privasi`)
 
 ## T-15: QA & rilis R1
 

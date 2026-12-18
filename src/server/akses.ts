@@ -1,3 +1,5 @@
+import { perluPersetujuanUlang } from "@/lib/auth/konstanta";
+
 /** Pemeriksaan peran murni (tanpa Next), dipakai ulang oleh requireAdmin dan fungsi inti admin. */
 export type Pengguna = {
   id: string;
@@ -5,6 +7,8 @@ export type Pengguna = {
   email: string;
   role: "peserta" | "admin";
   mustChangePassword: boolean;
+  /** Versi persetujuan privasi pengguna lebih lama dari VERSI_PERSETUJUAN. */
+  perluPersetujuan: boolean;
 };
 
 export class GalatAkses extends Error {
@@ -24,6 +28,7 @@ export function kePengguna(u: {
   email: string;
   role?: string | null;
   mustChangePassword?: boolean | null;
+  consentVersion?: string | null;
 }): Pengguna {
   return {
     id: u.id,
@@ -31,5 +36,6 @@ export function kePengguna(u: {
     email: u.email,
     role: u.role === "admin" ? "admin" : "peserta",
     mustChangePassword: u.mustChangePassword === true,
+    perluPersetujuan: perluPersetujuanUlang(u.consentVersion),
   };
 }

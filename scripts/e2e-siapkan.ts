@@ -13,6 +13,7 @@ import { seedDasar } from "../src/db/seed";
 import { bacaSemuaKonten } from "../src/lib/content/baca-berkas";
 import { validasiKonten } from "../src/lib/content/validasi";
 import { muatKontenDasar } from "../src/lib/content/muat";
+import { VERSI_PERSETUJUAN } from "../src/lib/auth/konstanta";
 import { buatAuth } from "../src/server/auth";
 import { E2E } from "../tests/e2e/data-uji";
 
@@ -65,8 +66,19 @@ async function main() {
       const r = await auth.api.signUpEmail({
         body: { name: E2E.admin.nama, email: E2E.admin.email, password: E2E.admin.sandi },
       });
-      await db.update(user).set({ role: "admin" }).where(eq(user.id, r.user.id));
+      await db
+        .update(user)
+        .set({ role: "admin", consentVersion: VERSI_PERSETUJUAN, consentAt: new Date() })
+        .where(eq(user.id, r.user.id));
       await db.insert(inviteCode).values({ code: E2E.undangan, maxUses: 50, createdBy: r.user.id });
+      // Peserta dengan persetujuan versi lama (uji persetujuan ulang).
+      const lama = await auth.api.signUpEmail({
+        body: { name: "Peserta Lama", email: E2E.lama.email, password: E2E.lama.sandi },
+      });
+      await db
+        .update(user)
+        .set({ consentVersion: "2026-01-01", consentAt: new Date("2026-01-01T00:00:00Z") })
+        .where(eq(user.id, lama.user.id));
     }
     console.log("✓ DB e2e siap");
   } finally {

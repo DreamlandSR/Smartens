@@ -16,13 +16,19 @@ export const ambilPengguna = cache(async (): Promise<Pengguna | null> => {
   return kePengguna(sesi.user);
 });
 
-/** Wajib masuk. Bila sandi wajib diganti, arahkan ke /ganti-sandi (kecuali halaman itu sendiri). */
+/**
+ * Wajib masuk. Urutan: sandi sementara harus diganti dulu (/ganti-sandi), lalu persetujuan
+ * privasi versi terbaru (/persetujuan). Halaman hak data (/akun) memakai `bolehBelumSetuju`
+ * agar pengguna yang tidak setuju tetap bisa mengunduh atau menghapus datanya.
+ */
 export async function requireUser(
-  opsi: { bolehWajibGantiSandi?: boolean } = {},
+  opsi: { bolehWajibGantiSandi?: boolean; bolehBelumSetuju?: boolean } = {},
 ): Promise<Pengguna> {
   const p = await ambilPengguna();
   if (!p) redirect("/masuk");
   if (p.mustChangePassword && !opsi.bolehWajibGantiSandi) redirect("/ganti-sandi");
+  if (p.perluPersetujuan && !opsi.bolehBelumSetuju && !p.mustChangePassword)
+    redirect("/persetujuan");
   return p;
 }
 
