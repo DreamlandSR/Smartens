@@ -16,6 +16,7 @@
     "check": "pnpm lint && pnpm format:check && pnpm typecheck && pnpm content:validate && pnpm test && pnpm build",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "tsx scripts/migrasi.ts",
+    "db:hak-akses": "tsx scripts/hak-akses.ts",
     "db:seed": "tsx scripts/seed.ts",
     "content:validate": "tsx scripts/content-validate.ts",
     "content:import": "tsx scripts/content-import.ts",

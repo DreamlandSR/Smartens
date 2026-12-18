@@ -1,26 +1,17 @@
--- Peran basis data Smartens (docs/ARSITEKTUR.md §5.4).
--- Bagian A dijalankan SEBELUM migrasi pertama, bagian B SETELAH migrasi pertama;
--- keduanya SEKALI per lingkungan (staging, produksi) oleh pemilik DB (neondb_owner) di SQL Editor Neon.
+-- Peran basis data Smartens (docs/ARSITEKTUR.md §5.4, docs/RILIS.md §1).
 -- Peran dibuat lewat konsol Neon (Roles) agar sandinya dikelola Neon; skrip ini hanya mengatur hak.
---   migrator       : pemilik skema, menjalankan `pnpm db:migrate`
+--   migrator       : pemilik tabel, menjalankan `pnpm db:migrate` dan `pnpm db:hak-akses`
 --   app_rw         : aplikasi di Vercel
 --   content_import : skrip `pnpm content:import` / `pnpm db:seed` di komputer admin
+--
+-- Jalankan SEKALI per branch (staging, produksi) di SQL Editor Neon sebagai neondb_owner,
+-- SEBELUM `pnpm db:migrate`. Hak tingkat TABEL tidak diatur di sini: tabel dimiliki migrator,
+-- jadi GRANT tabel dari neondb_owner tidak berlaku ("No privileges were granted").
+-- Setelah migrasi, jalankan `pnpm db:hak-akses` (sebagai migrator).
 
--- ===== Bagian A: SEBELUM `pnpm db:migrate` =====
 -- Postgres 15+: peran baru tidak boleh CREATE di schema public tanpa izin pemilik.
 GRANT USAGE, CREATE ON SCHEMA public TO migrator;
 
--- ===== Bagian B: SETELAH `pnpm db:migrate` =====
--- Pastikan tabel dimiliki migrator (jalankan migrasi dengan peran migrator).
+-- Tutup akses bawaan, lalu buka USAGE schema untuk peran aplikasi dan impor.
 REVOKE ALL ON SCHEMA public FROM PUBLIC;
 GRANT USAGE ON SCHEMA public TO app_rw, content_import;
-
--- Aplikasi: baca/tulis semua tabel.
-GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA public TO app_rw;
-ALTER DEFAULT PRIVILEGES FOR ROLE migrator IN SCHEMA public
-  GRANT SELECT, INSERT, UPDATE, DELETE ON TABLES TO app_rw;
-
--- Impor konten: hanya tabel konten, TANPA akses tabel akun/aktivitas.
-GRANT SELECT, INSERT, UPDATE ON subtes, topik, jabatan, soal, materi, kartu, pengaturan, import_run
-  TO content_import;
--- Tabel baru TIDAK otomatis diberikan ke content_import; tambahkan GRANT eksplisit bila perlu.

@@ -20,10 +20,9 @@ commit. Simpan hanya di `.env.local` (komputer Anda) dan pengaturan Vercel.
 
    ```bash
    # .env.local berisi URL branch yang sedang disiapkan
-   # SQL Editor Neon (neondb_owner): jalankan Bagian A scripts/sql/peran.sql
-   #   GRANT USAGE, CREATE ON SCHEMA public TO migrator;
-   pnpm db:migrate                 # memakai DATABASE_URL_MIGRATOR
-   # SQL Editor Neon (neondb_owner): jalankan Bagian B scripts/sql/peran.sql
+   # 1) SQL Editor Neon (neondb_owner, branch yang benar): jalankan seluruh scripts/sql/peran.sql
+   pnpm db:migrate                 # membuat tabel (peran migrator, koneksi langsung)
+   pnpm db:hak-akses               # hak tabel untuk app_rw & content_import (sebagai migrator)
    pnpm db:seed                    # kisi-kisi + pengaturan seleksi (memakai CONTENT_IMPORT_DATABASE_URL)
    pnpm content:import             # soal dari content/ (status awal perlu_ditinjau)
    pnpm bootstrap:admin --undangan=5   # admin pertama + kode undangan (memakai DATABASE_URL = app_rw)
@@ -73,7 +72,7 @@ commit. Simpan hanya di `.env.local` (komputer Anda) dan pengaturan Vercel.
 ## 4. Produksi (setelah persetujuan)
 
 1. Cadangan: di Neon, buat branch **`cadangan-pra-rilis-<tanggal>`** dari `main` (salinan instan).
-2. Migrasi `main` (peran `migrator`), `peran.sql`, `db:seed`, `content:import`, `bootstrap:admin`.
+2. `peran.sql` (SQL Editor), `db:migrate`, `db:hak-akses`, `db:seed`, `content:import`, `bootstrap:admin`.
 3. Merge ke `main` → Vercel men-deploy Production.
 4. Uji asap: `/`, `/masuk`, masuk admin, `/admin`, satu latihan, `/robots.txt`, header keamanan
    (`curl -sI https://<domain>/` → `content-security-policy`, `strict-transport-security`).

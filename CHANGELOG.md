@@ -35,6 +35,8 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 
 ### Diubah
 
+- Hak tabel kini diberikan oleh `pnpm db:hak-akses` (sebagai `migrator`, pemilik tabel); `peran.sql` hanya mengatur schema dan dijalankan sebelum migrasi. Diuji di Neon staging: migrasi, seed, dan impor 150 soal berhasil dengan peran terbatas.
+
 - `pnpm db:migrate` memakai `scripts/migrasi.ts` (menampilkan sebab galat dan saran); `peran.sql` kini punya Bagian A (`GRANT CREATE ON SCHEMA public TO migrator`, sebelum migrasi pertama, wajib di Postgres 15+) dan Bagian B; panduan Neon di `docs/RILIS.md` diperjelas (auto-delete, pooling per peran).
 
 - `pnpm db:lokal` membuat folder `.data/` bila belum ada (sebelumnya gagal ENOENT); skrip CLI (seed, impor, bootstrap admin) menampilkan penyebab galat DB, mis. ECONNREFUSED, beserta saran.

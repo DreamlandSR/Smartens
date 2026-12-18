@@ -32,6 +32,7 @@ pnpm dev                     # http://localhost:3000
 | `pnpm build`                                         | Build produksi                                                                                                           |
 | `pnpm check`                                         | lint + format:check + typecheck + test + build sekaligus                                                                 |
 | `pnpm db:generate`                                   | Membuat migrasi SQL dari `src/db/schema.ts`                                                                              |
+| `pnpm db:hak-akses`                                  | Hak tabel untuk `app_rw`/`content_import` (sebagai `migrator`), setelah migrasi                                          |
 | `pnpm db:migrate`                                    | Menjalankan migrasi (peran `migrator`; staging dulu, produksi setelah persetujuan)                                       |
 | `pnpm db:seed [--timpa-pengaturan]`                  | Memuat kisi-kisi + pengaturan seleksi dari `content/` (idempoten; pengaturan yang ada tidak ditimpa kecuali dengan flag) |
 | `pnpm db:lokal`                                      | Menjalankan Postgres lokal (PGlite) untuk mencoba tanpa Neon                                                             |
