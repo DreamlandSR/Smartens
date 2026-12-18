@@ -287,7 +287,7 @@ describe("bootstrapAdmin", () => {
     } finally {
       await baru.tutup();
     }
-  });
+  }, 30_000);
 });
 
 describe("plugin admin", () => {

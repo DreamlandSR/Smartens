@@ -8,7 +8,10 @@ import { eq } from "drizzle-orm";
 import { migrate } from "drizzle-orm/node-postgres/migrator";
 import { inviteCode, user } from "../src/db/schema";
 import { hostLokal, sambungDb } from "../src/db/sambung";
+import { imporKonten } from "../src/db/impor-konten";
 import { seedDasar } from "../src/db/seed";
+import { bacaSemuaKonten } from "../src/lib/content/baca-berkas";
+import { validasiKonten } from "../src/lib/content/validasi";
 import { muatKontenDasar } from "../src/lib/content/muat";
 import { buatAuth } from "../src/server/auth";
 import { E2E } from "../tests/e2e/data-uji";
@@ -21,6 +24,15 @@ async function main() {
     await migrate(db as never, { migrationsFolder: path.join(process.cwd(), "src/db/migrations") });
     const { kisiKisi, seleksi } = await muatKontenDasar();
     await seedDasar(db, kisiKisi, seleksi);
+    // Batch percobaan dari content/ sebagai data tinjauan.
+    const berkas = await bacaSemuaKonten();
+    const laporan = validasiKonten({ kisiKisi, ...berkas });
+    await imporKonten(db, {
+      kisiKisi,
+      seleksi,
+      laporan,
+      berkas: [...berkas.soal, ...berkas.materi, ...berkas.jabatan].map((b) => b.path),
+    });
 
     const ada = await db.select().from(user).where(eq(user.email, E2E.admin.email));
     if (!ada.length) {

@@ -222,6 +222,69 @@ export const pembahasanSchema = z.object({
   alasanBobot: z.partialRecord(kunciOpsi, z.string().trim().min(1)).nullish(),
 });
 
+type IsiSoalDasar = {
+  subtes: z.infer<typeof kodeSubtes>;
+  tipe: "pilihan_tunggal" | "tkp_berbobot" | "figural";
+  opsi: z.infer<typeof opsiSchema>[];
+  kunci?: KunciOpsi | null;
+  pembahasan: z.infer<typeof pembahasanSchema>;
+};
+
+/** Aturan isi soal yang dipakai bersama oleh berkas konten dan form edit admin. */
+function periksaIsiSoal(
+  s: IsiSoalDasar,
+  masalah: (path: (string | number)[], message: string) => void,
+) {
+  s.opsi.forEach((o, i) => {
+    if (o.k !== KUNCI_OPSI[i]) masalah(["opsi", i, "k"], `opsi ke-${i + 1} harus ${KUNCI_OPSI[i]}`);
+  });
+  const teks = s.opsi.map((o) => o.teks.toLowerCase().replace(/\s+/g, " "));
+  if (new Set(teks).size !== teks.length) masalah(["opsi"], "ada teks opsi yang sama");
+
+  const tkp = s.tipe === "tkp_berbobot";
+  if ((s.subtes === "TKP") !== tkp) {
+    masalah(["tipe"], "soal TKP harus bertipe tkp_berbobot, dan sebaliknya");
+  }
+  if (s.tipe === "figural" && s.subtes !== "TIU") masalah(["tipe"], "soal figural hanya untuk TIU");
+
+  if (tkp) {
+    if (s.kunci) masalah(["kunci"], "soal TKP tidak memakai kunci; pakai bobot 1–5 per opsi");
+    const bobot = s.opsi.map((o) => o.bobot);
+    if (bobot.some((b) => b === undefined)) {
+      masalah(["opsi"], "setiap opsi TKP wajib punya bobot");
+    } else if ([...bobot].sort().join() !== "1,2,3,4,5") {
+      masalah(["opsi"], "bobot TKP harus 1, 2, 3, 4, 5 masing-masing tepat sekali");
+    }
+    for (const k of KUNCI_OPSI) {
+      if (!s.pembahasan.alasanBobot?.[k]) {
+        masalah(["pembahasan", "alasanBobot", k], `alasan bobot opsi ${k} wajib diisi`);
+      }
+    }
+  } else {
+    if (!s.kunci) masalah(["kunci"], "kunci wajib diisi (A–E)");
+    if (s.opsi.some((o) => o.bobot !== undefined)) masalah(["opsi"], "bobot hanya untuk soal TKP");
+    if (s.pembahasan.alasanBobot)
+      masalah(["pembahasan", "alasanBobot"], "alasanBobot hanya untuk TKP");
+  }
+}
+
+/** Isi soal yang boleh diubah admin di halaman tinjauan (subtes/tipe tetap dari DB). */
+export const isiSoalSchema = z
+  .object({
+    subtes: kodeSubtes,
+    tipe: z.enum(["pilihan_tunggal", "tkp_berbobot", "figural"]),
+    kesulitan: z.enum(["mudah", "sedang", "sulit"]),
+    pertanyaan: z.string().trim().min(1, "pertanyaan wajib diisi"),
+    opsi: z.array(opsiSchema).length(5, "opsi harus tepat 5 (A–E)"),
+    kunci: kunciOpsi.nullish(),
+    pembahasan: pembahasanSchema,
+    versiSederhana: z.string().trim().min(1, "versi sederhana wajib diisi"),
+  })
+  .superRefine((s, ctx) =>
+    periksaIsiSoal(s, (path, message) => ctx.addIssue({ code: "custom", path, message })),
+  );
+export type IsiSoal = z.infer<typeof isiSoalSchema>;
+
 export const soalSchema = z
   .object({
     id: idKonten,
@@ -252,13 +315,6 @@ export const soalSchema = z
     const masalah = (path: (string | number)[], message: string) =>
       ctx.addIssue({ code: "custom", path, message });
 
-    s.opsi.forEach((o, i) => {
-      if (o.k !== KUNCI_OPSI[i])
-        masalah(["opsi", i, "k"], `opsi ke-${i + 1} harus ${KUNCI_OPSI[i]}`);
-    });
-    const teks = s.opsi.map((o) => o.teks.toLowerCase().replace(/\s+/g, " "));
-    if (new Set(teks).size !== teks.length) masalah(["opsi"], "ada teks opsi yang sama");
-
     // Sumber soal: SKB → jabatan; lainnya → topik.
     if (s.subtes === "SKB") {
       if (!s.jabatan) masalah(["jabatan"], "soal SKB wajib punya jabatan");
@@ -266,36 +322,10 @@ export const soalSchema = z
       if (!s.topik) masalah(["topik"], "soal SKD wajib punya topik");
       if (s.jabatan) masalah(["jabatan"], "hanya soal SKB yang punya jabatan");
     }
-
-    const tkp = s.tipe === "tkp_berbobot";
-    if ((s.subtes === "TKP") !== tkp) {
-      masalah(["tipe"], "soal TKP harus bertipe tkp_berbobot, dan sebaliknya");
-    }
-    if (s.tipe === "figural" && s.subtes !== "TIU")
-      masalah(["tipe"], "soal figural hanya untuk TIU");
     if (s.tipe === "figural" && !s.figur) masalah(["figur"], "soal figural wajib punya figur");
+    if (s.tipe === "tkp_berbobot" && s.hitung) masalah(["hitung"], "soal TKP tidak memakai hitung");
 
-    if (tkp) {
-      if (s.kunci) masalah(["kunci"], "soal TKP tidak memakai kunci; pakai bobot 1–5 per opsi");
-      const bobot = s.opsi.map((o) => o.bobot);
-      if (bobot.some((b) => b === undefined)) {
-        masalah(["opsi"], "setiap opsi TKP wajib punya bobot");
-      } else if ([...bobot].sort().join() !== "1,2,3,4,5") {
-        masalah(["opsi"], "bobot TKP harus 1, 2, 3, 4, 5 masing-masing tepat sekali");
-      }
-      for (const k of KUNCI_OPSI) {
-        if (!s.pembahasan.alasanBobot?.[k]) {
-          masalah(["pembahasan", "alasanBobot", k], `alasan bobot opsi ${k} wajib diisi`);
-        }
-      }
-      if (s.hitung) masalah(["hitung"], "soal TKP tidak memakai hitung");
-    } else {
-      if (!s.kunci) masalah(["kunci"], "kunci wajib diisi (A–E)");
-      if (s.opsi.some((o) => o.bobot !== undefined))
-        masalah(["opsi"], "bobot hanya untuk soal TKP");
-      if (s.pembahasan.alasanBobot)
-        masalah(["pembahasan", "alasanBobot"], "alasanBobot hanya untuk TKP");
-    }
+    periksaIsiSoal(s, masalah);
   });
 export type SoalKonten = z.infer<typeof soalSchema>;
 

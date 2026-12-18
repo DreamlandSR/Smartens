@@ -147,6 +147,8 @@ Tambahan format (diputuskan di T-03, lihat `src/lib/content/schema.ts`):
 - Soal yang sudah `terverifikasi` tetapi isinya berubah (hash berbeda) **kembali ke `perlu_ditinjau`** dan versinya naik. Status `ditolak` tidak ditimpa.
 - Satu baris `import_runs` dicatat per eksekusi. Mode `--dry-run` tersedia.
 
+**Edit soal oleh admin (T-09):** edit di `/admin/soal/[id]` hanya mengubah DB (versi naik, isi sebelum/sesudah dicatat di `audit_log`); `content_hash` tetap hash berkas. Impor ulang berkas yang sama tidak menimpa edit; bila berkas diubah, isi berkas dipakai dan soal kembali `perlu_ditinjau`. Perubahan permanen sebaiknya juga ditulis ke berkas `content/`.
+
 ## 5. Skema basis data (Postgres)
 
 Konvensi: `snake_case`, PK `uuid` (kecuali dicatat), `created_at`/`updated_at` `timestamptz`.
