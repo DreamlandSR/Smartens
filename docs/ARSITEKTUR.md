@@ -249,6 +249,9 @@ Perilaku simulasi:
 - **Pemilihan soal:** hanya soal terverifikasi. Kuota per subtes dibagi rata ke topik resmi (sisa dibagi bergiliran), dengan campuran kesulitan bawaan 30% mudah, 50% sedang, 20% sulit. Soal yang belum pernah dilihat pengguna di simulasi diprioritaskan. Bila stok kurang, pengguna diberi tahu sebelum mulai.
 - **Timer:** klien menghitung mundur dari `batasPada` dengan koreksi selisih jam server. Saat waktu habis, klien memanggil `selesai`. Sesi yang lewat batas juga difinalkan otomatis setiap kali sesi atau dasbor diakses.
 - **Autosave:** setiap perubahan dikirim (debounce 300 ms) dan juga disimpan di `localStorage` sebagai antrean. Bila jaringan putus, antrean dikirim ulang dan banner "belum tersimpan" ditampilkan.
+- **API (T-12):** route handler di `src/app/api/simulasi/**` lewat `tanganiApi`: 401 bila belum masuk, 403 bila sandi sementara belum diganti atau header `Origin` bukan situs sendiri (pertahanan CSRF untuk PUT/POST), 404 untuk sesi milik orang lain, 409 untuk sesi berjalan/sudah selesai/waktu habis, 422 untuk input tidak valid atau stok kurang. Semua respons `Cache-Control: no-store`. Jawaban dan finalisasi mengunci baris sesi (`SELECT … FOR UPDATE`) sehingga jawaban yang datang bersamaan dengan finalisasi tidak hilang/tercampur. `selesai_pada` sesi yang difinalkan otomatis dicatat sama dengan `batas_pada`.
+- **Prioritas soal baru (revisi T-12):** soal yang belum dilihat didahulukan secara ketat: bila topik kehabisan soal baru, kuotanya diisi soal baru dari topik lain sebelum memakai soal lama.
+- **Mode uji:** `SMARTENS_SIMULASI_UJI` (JSON durasi/kuota kecil) hanya berlaku bila `DATABASE_URL` menunjuk host lokal; dipakai e2e.
 - **Penilaian** (`lib/penilaian`, fungsi murni): TWK/TIU/SKB benar 5, lainnya 0; TKP sesuai bobot opsi, kosong 0. Hasilnya dievaluasi terhadap setiap skema di snapshot: umum (per subtes), cum laude/diaspora (total + TIU), disabilitas/Papua (total + TIU).
 
 ## 8. Autentikasi & otorisasi

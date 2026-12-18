@@ -346,10 +346,21 @@ export const jawabanLatihan = pgTable(
   ],
 );
 
+/** Skor sesi (dihitung server saat finalisasi; bentuk rinci ada di lib/penilaian/skor). */
 export type SkorSimulasi = {
-  perSubtes: Record<string, number>;
+  perSubtes: Record<
+    string,
+    { skor: number; maks: number; jumlah: number; dijawab: number; kosong: number; benar: number }
+  >;
   total: number;
-  skema: { kode: string; lulus: boolean }[];
+  maks: number;
+  skema: {
+    kode: string;
+    nama: string;
+    acuan: string;
+    memenuhi: boolean;
+    syarat: { kunci: string; minimum: number; nilai: number; terpenuhi: boolean }[];
+  }[];
 };
 
 export const sesiSimulasi = pgTable(

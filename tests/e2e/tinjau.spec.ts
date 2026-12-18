@@ -31,7 +31,8 @@ test("tinjauan: filter, pintasan keyboard, setujui, tolak, edit", async ({ page,
   await page.goto("/admin/tinjau?subtes=TIU");
   await axe(page);
   const antrean = page.getByRole("navigation", { name: "Antrean soal" }).getByRole("link");
-  await expect(antrean).toHaveCount(10);
+  // 10 soal TIU, 3 di antaranya (soal cerita) sudah diverifikasi saat persiapan e2e
+  await expect(antrean).toHaveCount(7);
   await expect(page.getByText("Pratinjau (tampilan peserta)")).toBeVisible();
   await expect(page.getByRole("radio")).toHaveCount(5);
   await expect(page.getByText("Jawaban benar:")).toBeVisible();
@@ -45,7 +46,7 @@ test("tinjauan: filter, pintasan keyboard, setujui, tolak, edit", async ({ page,
 
   // S setujui → pindah ke berikutnya, antrean berkurang
   await page.keyboard.press("s");
-  await expect(antrean).toHaveCount(9);
+  await expect(antrean).toHaveCount(6);
   await expect(aktif(page)).not.toHaveText(pertama!);
 
   // T fokus ke alasan → tolak
@@ -58,10 +59,10 @@ test("tinjauan: filter, pintasan keyboard, setujui, tolak, edit", async ({ page,
       .getByLabel(/Alasan tolak/)
       .evaluate((e: HTMLTextAreaElement) => e.validity.valueMissing),
   ).toBe(true);
-  await expect(antrean).toHaveCount(9);
+  await expect(antrean).toHaveCount(6);
   await page.getByLabel(/Alasan tolak/).fill("Pengecoh terlalu lemah");
   await page.getByRole("button", { name: "Tolak" }).click();
-  await expect(antrean).toHaveCount(8);
+  await expect(antrean).toHaveCount(5);
 
   // Soal yang ditolak tampil di filter ditolak beserta alasannya
   await page.goto("/admin/tinjau?status=ditolak");
@@ -87,7 +88,7 @@ test("tinjauan: filter, pintasan keyboard, setujui, tolak, edit", async ({ page,
   await page.goto("/admin");
   await axe(page);
   await expect(
-    page.getByRole("heading", { name: /Peta cakupan soal \(2 terverifikasi\)/ }),
+    page.getByRole("heading", { name: /Peta cakupan soal \(9 terverifikasi\)/ }),
   ).toBeVisible();
   await page.goto("/admin/laporan");
   // Isi bergantung pada spec lain (latihan mengirim laporan); cukup pastikan halaman tampil.

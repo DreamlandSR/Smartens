@@ -117,6 +117,14 @@ describe("pilihSoalSimulasi", () => {
     expect(h.soal.filter((id) => dilihat.has(id))).toEqual([]);
   });
 
+  it("soal baru dari topik lain didahulukan atas soal lama di topik sendiri", () => {
+    // t1 hanya punya soal yang sudah dilihat; topik TWK lain masih punya banyak soal baru.
+    const k = kandidat.map((x) => ({ ...x, pernahDilihat: x.topikId === "t1" }));
+    const h = pilih(k);
+    expect(h.perSubtes.TWK).toHaveLength(30);
+    expect(h.perSubtes.TWK.some((id) => id.startsWith("t1-"))).toBe(false);
+  });
+
   it("sudah dilihat tetap dipakai bila yang baru tidak cukup", () => {
     const k = kandidat.map((x) => ({ ...x, pernahDilihat: true }));
     expect(pilih(k).cukup).toBe(true);
