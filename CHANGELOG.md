@@ -6,6 +6,8 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 
 ### Ditambahkan
 
+- T-12: API sesi simulasi `POST/GET /api/simulasi`, `GET /api/simulasi/[id]` (tanpa kunci), `PUT …/jawaban`, `POST …/selesai`; satu sesi berjalan per pengguna, cek stok, batas waktu + toleransi dari snapshot, finalisasi idempoten dan otomatis saat diakses, pemeriksaan Origin.
+
 - T-11: pustaka penilaian SKD/SKB dan evaluasi tiga skema ambang batas dari snapshot `pengaturan` (`lib/penilaian`); pemilihan soal simulasi dengan kuota rata per topik, campuran kesulitan, prioritas soal belum dilihat, pengisian dari kesulitan/topik lain, dan laporan kekurangan stok (`lib/simulasi`); `ambilSnapshotSeleksi`.
 
 - T-10: `/latihan` (daftar topik TWK/TIU/TKP dengan progres) dan `/latihan/[subtes]/[topik]` (filter kesulitan, soal acak yang belum dijawab didahulukan, pembahasan langsung setelah menjawab, skor bobot TKP, "jelaskan lebih sederhana", lencana "perlu ditinjau", tombol "laporkan soal" dengan batas laju); mencatat `jawaban_latihan` dan `aktivitas_harian` per tanggal zona waktu pengguna. Kunci/pembahasan baru dikirim setelah menjawab.
@@ -24,6 +26,8 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 - T-04: `pnpm content:import [--dry-run]` — impor idempoten (soal baru `perlu_ditinjau`, soal terverifikasi yang berubah kembali ditinjau, soal ditolak tidak ditimpa, bendera diperbarui), subtopik turunan, jabatan, materi & kartu, catatan `import_run`.
 
 ### Diubah
+
+- Pemilihan soal simulasi: soal baru dari topik lain didahulukan atas soal lama di topik sendiri. Bentuk `SkorSimulasi` kini menyimpan rekap per subtes dan rincian syarat tiap skema.
 
 - `skorJawaban` dipindah ke `lib/penilaian/skor.ts` dan kini menerima bobot dari snapshot.
 

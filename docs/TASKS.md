@@ -136,12 +136,12 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-12: Simulasi — API sesi
 
-- Status: todo
+- Status: review
 - User story: US-09
 - Kriteria penerimaan:
-  - [ ] `POST /api/simulasi`, `GET /api/simulasi/[id]` (tanpa kunci), `PUT …/jawaban`, `POST …/selesai` sesuai ARSITEKTUR §7
-  - [ ] Satu sesi berjalan per pengguna; jawaban ditolak setelah batas + 30 dtk; finalisasi idempoten dan otomatis saat diakses
-  - [ ] Tes integrasi: IDOR (sesi orang lain → 404), lewat batas waktu, selesai ganda
+  - [x] `POST /api/simulasi`, `GET /api/simulasi/[id]` (tanpa kunci), `PUT …/jawaban`, `POST …/selesai` sesuai ARSITEKTUR §7
+  - [x] Satu sesi berjalan per pengguna; jawaban ditolak setelah batas + 30 dtk; finalisasi idempoten dan otomatis saat diakses
+  - [x] Tes integrasi: IDOR (sesi orang lain → 404), lewat batas waktu, selesai ganda
 
 ## T-13: Simulasi — antarmuka CAT & hasil
 

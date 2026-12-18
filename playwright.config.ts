@@ -1,3 +1,4 @@
+import { E2E } from "./tests/e2e/data-uji";
 import { defineConfig, devices } from "@playwright/test";
 
 const PORT = Number(process.env.PORT ?? 3000);
@@ -9,6 +10,8 @@ const envUji = {
   DATABASE_URL: `postgres://postgres:postgres@127.0.0.1:${PORT_DB}/postgres`,
   BETTER_AUTH_SECRET: "rahasia-e2e-hanya-untuk-tes-lokal-0123456789",
   BETTER_AUTH_URL: baseURL,
+  // Simulasi singkat (hanya berlaku untuk DB lokal; lihat src/server/api-simulasi.ts).
+  SMARTENS_SIMULASI_UJI: JSON.stringify(E2E.simulasiUji),
 };
 
 export default defineConfig({

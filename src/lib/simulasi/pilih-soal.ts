@@ -2,8 +2,9 @@
  * Pemilihan soal simulasi (fungsi murni, ARSITEKTUR §5):
  * - kuota tiap subtes dibagi rata ke topik resmi; sisa dibagi bergiliran mulai dari topik acak;
  * - tiap topik memakai campuran kesulitan dari snapshot (pembulatan sisa terbesar);
- * - soal yang belum pernah dilihat pengguna di simulasi didahulukan;
- * - kekurangan di satu kesulitan/topik diisi dari kesulitan lain lalu topik lain di subtes yang sama;
+ * - soal yang belum pernah dilihat pengguna di simulasi didahulukan secara ketat: kekurangan soal
+ *   baru di satu kesulitan/topik diisi soal baru dari kesulitan lain, lalu topik lain di subtes
+ *   yang sama; soal yang sudah dilihat baru dipakai bila soal baru di subtes itu habis;
  * - bila stok subtes tetap kurang, dilaporkan di `kekurangan` (pengguna diberi tahu sebelum mulai).
  */
 import { acakUrutan } from "./acak";
@@ -101,23 +102,31 @@ export function pilihSoalSimulasi(input: {
       daftarTopik.length,
       Math.floor(acak() * Math.max(1, daftarTopik.length)),
     );
+    const baru = stok.filter((k) => !k.pernahDilihat);
     const terpilih: KandidatSimulasi[] = [];
+    // Tahap 1: soal BARU per topik sesuai kuota & campuran kesulitan (lalu kesulitan lain).
     daftarTopik.forEach((t, i) => {
       const q = kuotaTopik[i];
       const milikTopik = stok.filter((k) => k.topikId === t.id);
       if (milikTopik.length < q)
         hasil.topikKurang.push({ subtes, topikId: t.id, kuota: q, tersedia: milikTopik.length });
+      const baruTopik = baru.filter((k) => k.topikId === t.id);
       const target = bagiKesulitan(q, campuran);
       const dariTopik: KandidatSimulasi[] = [];
       for (const k of KESULITAN)
         dariTopik.push(
-          ...ambil(urutPrioritas(milikTopik.filter((x) => x.kesulitan === k)), target[k]),
+          ...ambil(
+            acakUrutan(
+              baruTopik.filter((x) => x.kesulitan === k),
+              acak,
+            ),
+            target[k],
+          ),
         );
-      // Kesulitan lain di topik yang sama
-      dariTopik.push(...ambil(urutPrioritas(milikTopik), q - dariTopik.length));
+      dariTopik.push(...ambil(acakUrutan(baruTopik, acak), q - dariTopik.length));
       terpilih.push(...dariTopik);
     });
-    // Sisa kuota (topik kurang / tanpa topik) diisi dari seluruh stok subtes
+    // Tahap 2: sisa kuota dari soal baru topik lain, lalu (terakhir) soal yang sudah pernah dilihat.
     terpilih.push(...ambil(urutPrioritas(stok), butuh - terpilih.length));
 
     if (terpilih.length < butuh) {

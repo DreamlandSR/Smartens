@@ -4,9 +4,9 @@
  * HANYA untuk host lokal; menolak berjalan terhadap DB lain.
  */
 import path from "node:path";
-import { eq } from "drizzle-orm";
+import { and, eq, inArray, or } from "drizzle-orm";
 import { migrate } from "drizzle-orm/node-postgres/migrator";
-import { inviteCode, user } from "../src/db/schema";
+import { inviteCode, soal, topik, user } from "../src/db/schema";
 import { hostLokal, sambungDb } from "../src/db/sambung";
 import { imporKonten } from "../src/db/impor-konten";
 import { seedDasar } from "../src/db/seed";
@@ -33,6 +33,26 @@ async function main() {
       laporan,
       berkas: [...berkas.soal, ...berkas.materi, ...berkas.jabatan].map((b) => b.path),
     });
+    // Soal terverifikasi untuk simulasi uji: topik yang tidak disentuh spec tinjauan/latihan.
+    const topikSim = await db
+      .select({ id: topik.id })
+      .from(topik)
+      .where(
+        or(
+          and(eq(topik.subtesKode, "TWK"), eq(topik.slug, E2E.topikSimulasi.TWK)),
+          and(eq(topik.subtesKode, "TIU"), eq(topik.slug, E2E.topikSimulasi.TIU)),
+          and(eq(topik.subtesKode, "TKP"), eq(topik.slug, E2E.topikSimulasi.TKP)),
+        ),
+      );
+    await db
+      .update(soal)
+      .set({ status: "terverifikasi", ditinjauPada: new Date() })
+      .where(
+        inArray(
+          soal.topikId,
+          topikSim.map((t) => t.id),
+        ),
+      );
 
     const ada = await db.select().from(user).where(eq(user.email, E2E.admin.email));
     if (!ada.length) {
