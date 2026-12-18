@@ -6,6 +6,8 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 
 ### Ditambahkan
 
+- T-10: `/latihan` (daftar topik TWK/TIU/TKP dengan progres) dan `/latihan/[subtes]/[topik]` (filter kesulitan, soal acak yang belum dijawab didahulukan, pembahasan langsung setelah menjawab, skor bobot TKP, "jelaskan lebih sederhana", lencana "perlu ditinjau", tombol "laporkan soal" dengan batas laju); mencatat `jawaban_latihan` dan `aktivitas_harian` per tanggal zona waktu pengguna. Kunci/pembahasan baru dikirim setelah menjawab.
+
 - T-09: `/admin/tinjau` (filter subtes/topik/kesulitan/bendera/status, soal berbendera & berlaporan di atas, pintasan S/T/E/J/K, setujui, tolak dengan alasan), `/admin/soal/[id]` (edit lalu setujui, audit sebelum/sesudah), `/admin/laporan`, `/admin/impor`, peta cakupan topik × kesulitan × status di `/admin`; komponen `TampilanSoal`/`TampilanPembahasan` dipakai bersama pratinjau admin dan peserta.
 
 - T-08: admin `/admin` (ringkasan), `/admin/undangan` (buat dengan kuota/masa berlaku/catatan, salin kode & tautan, nonaktifkan, pemakaian), `/admin/pengguna` (daftar, sandi sementara tampil sekali, nonaktifkan/aktifkan); semua aksi tercatat di `audit_log`.

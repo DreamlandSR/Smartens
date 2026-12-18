@@ -115,13 +115,14 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-10: Latihan per topik
 
-- Status: todo
+- Status: review
 - User story: US-08
 - Kriteria penerimaan:
-  - [ ] Pilih subtes → topik → kesulitan; soal acak (yang belum dijawab diprioritaskan)
-  - [ ] Setelah menjawab: benar/salah atau bobot, pembahasan (langkah, rumus cepat, trik, alasan bobot TKP), tombol "versi lebih sederhana"
-  - [ ] Lencana "perlu ditinjau" untuk soal yang belum diverifikasi; tombol "laporkan soal"
-  - [ ] Mencatat `jawaban_latihan` dan `aktivitas_harian`
+  - [x] Pilih subtes → topik → kesulitan; soal acak (yang belum dijawab diprioritaskan)
+  - [x] Setelah menjawab: benar/salah atau bobot, pembahasan (langkah, rumus cepat, trik, alasan bobot TKP), tombol "versi lebih sederhana"
+  - [x] Lencana "perlu ditinjau" untuk soal yang belum diverifikasi; tombol "laporkan soal"
+  - [x] Mencatat `jawaban_latihan` dan `aktivitas_harian`
+- Catatan: soal figural belum ditampilkan di latihan sampai penampil figural tersedia; skor per soal (`src/lib/latihan/skor.ts`) dipakai ulang di T-11.
 
 ## T-11: Pustaka penilaian & pemilihan soal
 
