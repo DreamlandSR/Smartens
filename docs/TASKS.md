@@ -105,13 +105,13 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-09: Admin — tinjauan soal & laporan
 
-- Status: todo
+- Status: review
 - User story: US-06, US-07
 - Kriteria penerimaan:
-  - [ ] `/admin/tinjau`: filter subtes/topik/kesulitan/bendera; soal berbendera di atas; pintasan keyboard (S setujui, T tolak, E edit, J/K navigasi)
-  - [ ] Setujui / edit lalu setujui / tolak dengan alasan; tercatat siapa dan kapan
-  - [ ] `/admin/laporan` untuk laporan peserta; `/admin/impor` riwayat impor; peta jumlah soal per topik × kesulitan × status
-  - [ ] Pratinjau soal sama persis dengan tampilan peserta
+  - [x] `/admin/tinjau`: filter subtes/topik/kesulitan/bendera; soal berbendera di atas; pintasan keyboard (S setujui, T tolak, E edit, J/K navigasi)
+  - [x] Setujui / edit lalu setujui / tolak dengan alasan; tercatat siapa dan kapan
+  - [x] `/admin/laporan` untuk laporan peserta; `/admin/impor` riwayat impor; peta jumlah soal per topik × kesulitan × status
+  - [x] Pratinjau soal sama persis dengan tampilan peserta
 
 ## T-10: Latihan per topik
 

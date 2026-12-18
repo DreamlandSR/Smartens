@@ -6,6 +6,8 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 
 ### Ditambahkan
 
+- T-09: `/admin/tinjau` (filter subtes/topik/kesulitan/bendera/status, soal berbendera & berlaporan di atas, pintasan S/T/E/J/K, setujui, tolak dengan alasan), `/admin/soal/[id]` (edit lalu setujui, audit sebelum/sesudah), `/admin/laporan`, `/admin/impor`, peta cakupan topik × kesulitan × status di `/admin`; komponen `TampilanSoal`/`TampilanPembahasan` dipakai bersama pratinjau admin dan peserta.
+
 - T-08: admin `/admin` (ringkasan), `/admin/undangan` (buat dengan kuota/masa berlaku/catatan, salin kode & tautan, nonaktifkan, pemakaian), `/admin/pengguna` (daftar, sandi sementara tampil sekali, nonaktifkan/aktifkan); semua aksi tercatat di `audit_log`.
 - E2E dengan DB sungguhan (PGlite socket): alur undangan → daftar → sandi sementara → wajib ganti → nonaktif; `pnpm db:lokal` untuk mencoba tanpa Neon.
 
@@ -18,6 +20,8 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 - T-04: `pnpm content:import [--dry-run]` — impor idempoten (soal baru `perlu_ditinjau`, soal terverifikasi yang berubah kembali ditinjau, soal ditolak tidak ditimpa, bendera diperbarui), subtopik turunan, jabatan, materi & kartu, catatan `import_run`.
 
 ### Diubah
+
+- Aturan isi soal dipisah (`periksaIsiSoal`) dan dipakai bersama validator berkas dan form edit admin (`isiSoalSchema`).
 
 - Koneksi DB memilih driver sesuai URL (`pg` untuk localhost, Neon untuk lainnya) di aplikasi dan semua skrip.
 
