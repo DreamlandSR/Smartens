@@ -35,6 +35,8 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 
 ### Diubah
 
+- `pnpm db:lokal` membuat folder `.data/` bila belum ada (sebelumnya gagal ENOENT); skrip CLI (seed, impor, bootstrap admin) menampilkan penyebab galat DB, mis. ECONNREFUSED, beserta saran.
+
 - Tes memakai batch percobaan tetap (`tests/bantuan/konten-uji.ts`) agar penambahan konten tidak mengubah angka uji.
 
 - Keamanan: soal di simulasi yang sedang berjalan tidak lagi muncul/dinilai di latihan (kunci tidak bocor sebelum sesi selesai); Origin tidak valid di API simulasi kini 403.

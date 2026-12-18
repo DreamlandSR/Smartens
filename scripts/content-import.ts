@@ -3,6 +3,7 @@
  * Dijalankan di komputer admin dengan CONTENT_IMPORT_DATABASE_URL (peran content_import).
  */
 import { config } from "dotenv";
+import { pesanGalat } from "../src/lib/pesan-galat";
 import { imporKonten } from "../src/db/impor-konten";
 import { sambungDb } from "../src/db/sambung";
 import { bacaSemuaKonten } from "../src/lib/content/baca-berkas";
@@ -62,6 +63,6 @@ async function main() {
 }
 
 main().catch((e: unknown) => {
-  console.error(e instanceof Error ? e.message : e);
+  console.error(pesanGalat(e));
   process.exit(1);
 });
