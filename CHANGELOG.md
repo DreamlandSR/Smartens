@@ -6,6 +6,8 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 
 ### Ditambahkan
 
+- T-15: halaman 404/galat berbahasa Indonesia, `robots.txt` (hanya halaman publik) dan `sitemap.xml`, tes header keamanan; `docs/REVIEW-R1.md` dan panduan rilis `docs/RILIS.md`.
+
 - T-14: `/akun` (nama panggilan, zona waktu WIB/WITA/WIT, ubah sandi, unduh data JSON lewat `GET /api/akun/ekspor`, hapus akun dengan "HAPUS" + sandi), `/persetujuan` (persetujuan ulang saat versi kebijakan naik).
 
 - T-13: `/simulasi` (cek stok, durasi standar/diperpanjang, riwayat), layar CAT `/simulasi/[id]` (timer dari jam server dengan teks + ikon, panel nomor dijawab/ragu/kosong dengan ikon dan label, ragu-ragu, kosongkan, sebelumnya/berikutnya, autosave dengan antrean `localStorage` dan banner "belum tersimpan", lanjut setelah refresh, dialog konfirmasi selesai, kirim otomatis saat waktu habis), `/simulasi/[id]/hasil` (skor per subtes, tiga skema ambang batas dengan rincian syarat dan rujukan Lampiran II, pembahasan semua soal dengan saringan).
@@ -30,6 +32,8 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 - T-04: `pnpm content:import [--dry-run]` — impor idempoten (soal baru `perlu_ditinjau`, soal terverifikasi yang berubah kembali ditinjau, soal ditolak tidak ditimpa, bendera diperbarui), subtopik turunan, jabatan, materi & kartu, catatan `import_run`.
 
 ### Diubah
+
+- Keamanan: soal di simulasi yang sedang berjalan tidak lagi muncul/dinilai di latihan (kunci tidak bocor sebelum sesi selesai); Origin tidak valid di API simulasi kini 403.
 
 - Kebijakan privasi versi 2026-12-18: menambahkan laporan soal ke daftar data dan menjelaskan catatan audit admin; pengguna lama diminta menyetujui ulang.
 

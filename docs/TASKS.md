@@ -166,13 +166,14 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-15: QA & rilis R1
 
-- Status: todo
+- Status: doing
 - User story: semua R1
 - Kriteria penerimaan:
   - [ ] Repo GitHub + Vercel + Neon `staging`/`main` + peran DB; variabel env diset di Vercel
-  - [ ] Skill `review-standar-website` dijalankan; temuan kritis diperbaiki
+  - [x] Skill `review-standar-website` dijalankan; temuan kritis diperbaiki (`docs/REVIEW-R1.md`)
   - [ ] UAT admin di staging (ponsel + laptop); ≥ 500 soal terverifikasi
   - [ ] Checklist Fase 6 (HTTPS, header, privasi, backup, rollback); deploy produksi setelah persetujuan eksplisit
+- Catatan: panduan langkah Neon/Vercel/UAT/produksi/rollback di `docs/RILIS.md`. Butir lain menunggu admin.
 
 ## R2 — Belajar & analisis
 

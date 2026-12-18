@@ -1,0 +1,99 @@
+# Panduan rilis R1 — Smartens
+
+Panduan ini untuk admin (pemilik proyek). Urutannya: siapkan Neon → siapkan Vercel → staging →
+UAT → produksi. **Deploy produksi dan migrasi produksi hanya setelah persetujuan eksplisit.**
+Jangan pernah menempelkan kata sandi DB, `BETTER_AUTH_SECRET`, atau URL koneksi ke chat, issue, atau
+commit. Simpan hanya di `.env.local` (komputer Anda) dan pengaturan Vercel.
+
+## 1. Neon (basis data)
+
+1. Buat akun di neon.tech, lalu **New project**: nama `smartens`, versi Postgres bawaan, region
+   **AWS Asia Pacific (Singapore)** (sesuai kebijakan privasi).
+2. Branch: `main` = produksi. Buat branch **`staging`** dari `main`.
+3. Di **Roles**, buat tiga peran (di kedua branch): `migrator`, `app_rw`, `content_import`. Neon
+   membuat sandinya; salin langsung ke `.env.local`/Vercel, jangan ke tempat lain.
+4. Di **Connection details**, ambil URL **pooled** untuk tiap peran.
+5. Untuk tiap branch (staging dulu), dari komputer Anda:
+
+   ```bash
+   # .env.local berisi URL branch yang sedang disiapkan
+   pnpm db:migrate                 # memakai DATABASE_URL_MIGRATOR
+   # Jalankan scripts/sql/peran.sql di SQL Editor Neon (sebagai pemilik DB), SEKALI per branch
+   pnpm db:seed                    # kisi-kisi + pengaturan seleksi (memakai CONTENT_IMPORT_DATABASE_URL)
+   pnpm content:import             # soal dari content/ (status awal perlu_ditinjau)
+   pnpm bootstrap:admin --undangan=5   # admin pertama + kode undangan (memakai DATABASE_URL = app_rw)
+   ```
+
+6. Pastikan **point-in-time restore** aktif dan catat lama jendela riwayatnya (tergantung paket;
+   lihat Settings → Storage/History di konsol Neon). Ini cadangan utama.
+
+## 2. Vercel (aplikasi)
+
+1. **Add New → Project**, impor repo `DreamlandSR/Smartens`. Framework terdeteksi Next.js.
+2. Settings → General → **Node.js Version: 22.x**. Region fungsi sudah `sin1` lewat `vercel.json`.
+3. Settings → Environment Variables (pisahkan **Preview** = staging dan **Production**):
+
+   | Variabel               | Preview (staging)                                             | Production                                          |
+   | ---------------------- | ------------------------------------------------------------- | --------------------------------------------------- |
+   | `DATABASE_URL`         | URL pooled `app_rw` branch `staging`                          | URL pooled `app_rw` branch `main`                   |
+   | `BETTER_AUTH_SECRET`   | `openssl rand -base64 32` (baru)                              | `openssl rand -base64 32` (berbeda dari staging)    |
+   | `BETTER_AUTH_URL`      | URL staging, mis. `https://smartens-git-staging-….vercel.app` | domain produksi, mis. `https://smartens.vercel.app` |
+   | `APP_DEFAULT_TIMEZONE` | `Asia/Jakarta`                                                | `Asia/Jakarta`                                      |
+
+   **Jangan** set `SMARTENS_SIMULASI_UJI`, `DATABASE_URL_MIGRATOR`, atau
+   `CONTENT_IMPORT_DATABASE_URL` di Vercel; ketiganya hanya untuk komputer admin/tes.
+
+4. Settings → Git: **Production Branch = `main`**. Branch lain otomatis menjadi Preview.
+5. Settings → Deployment Protection: aktifkan **Vercel Authentication** untuk Preview agar
+   staging tidak bisa dibuka publik.
+
+## 3. Staging dan UAT
+
+1. Gabungkan tumpukan branch `feat/T-01 … T-15` ke branch `staging` (atau buka PR ke `main` dan
+   pakai Preview deployment-nya). Pastikan CI hijau di GitHub.
+2. Buka URL staging di **ponsel dan laptop**, lalu jalankan daftar periksa UAT:
+   - [ ] Masuk sebagai admin; buat undangan; daftar sebagai peserta di jendela lain
+   - [ ] Tinjau soal (S/T/E/J/K), edit, tolak dengan alasan; peta cakupan bertambah
+   - [ ] Latihan per topik: jawab, pembahasan, "jelaskan lebih sederhana", laporkan soal
+   - [ ] Laporan muncul di `/admin/laporan`
+   - [ ] Simulasi SKD penuh (110 soal, 100 menit) — butuh stok terverifikasi cukup
+   - [ ] Matikan Wi-Fi sebentar saat simulasi: banner "belum tersimpan", lalu tersimpan lagi
+   - [ ] Hasil: skor per subtes, tiga skema ambang batas, pembahasan
+   - [ ] Akun: ubah zona waktu, unduh data, hapus akun uji
+   - [ ] Mode gelap/terang; tampilan di layar 360 px
+3. **Stok soal:** target R1 ≥ 500 soal terverifikasi, minimal komposisi simulasi
+   (TWK 30, TIU 35, TKP 45) dan idealnya ≥ 2× agar simulasi kedua tidak mengulang soal.
+   Peta cakupan di `/admin` menunjukkan topik yang masih kosong.
+
+## 4. Produksi (setelah persetujuan)
+
+1. Cadangan: di Neon, buat branch **`cadangan-pra-rilis-<tanggal>`** dari `main` (salinan instan).
+2. Migrasi `main` (peran `migrator`), `peran.sql`, `db:seed`, `content:import`, `bootstrap:admin`.
+3. Merge ke `main` → Vercel men-deploy Production.
+4. Uji asap: `/`, `/masuk`, masuk admin, `/admin`, satu latihan, `/robots.txt`, header keamanan
+   (`curl -sI https://<domain>/` → `content-security-policy`, `strict-transport-security`).
+
+## 5. Rollback
+
+- **Aplikasi:** Vercel → Deployments → pilih deployment sebelumnya → **Promote to Production**
+  (instan, tanpa build ulang).
+- **Basis data:** migrasi Drizzle tidak punya skrip turun. Pulihkan dengan Neon **Restore**
+  (point-in-time ke sebelum migrasi) atau arahkan `DATABASE_URL` ke branch cadangan. Karena itu,
+  setiap migrasi produksi wajib didahului branch cadangan (langkah 4.1).
+- Migrasi selalu diuji di `staging` dulu.
+
+## 6. Daftar periksa Fase 6
+
+- [x] HTTPS (Vercel) + HSTS, CSP bernonce, X-Frame-Options, nosniff, Referrer-Policy,
+      Permissions-Policy (diuji e2e `rilis.spec.ts`)
+- [x] Kebijakan privasi (UU PDP) aktif, persetujuan berversi + persetujuan ulang
+- [x] `robots.txt` (hanya halaman publik) dan `sitemap.xml`
+- [x] Halaman 404 dan galat berbahasa Indonesia, tanpa detail teknis
+- [x] README, CHANGELOG, panduan ini
+- [ ] Neon `staging`/`main` + peran DB; env Vercel diset (admin)
+- [ ] Cadangan (PITR aktif + branch cadangan pra-rilis) dan rencana rollback dicoba di staging
+- [ ] Migrasi diuji di staging
+- [ ] UAT ponsel + laptop lulus; ≥ 500 soal terverifikasi
+- [ ] Pemantauan: Vercel → Logs (galat server ditandai kode rujukan `digest` di halaman galat).
+      Opsional: Vercel Web Analytics (tanpa cookie) — bila diaktifkan, tambahkan ke kebijakan privasi.
+- [ ] **Persetujuan eksplisit pemilik** sebelum deploy produksi
