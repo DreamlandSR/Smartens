@@ -24,7 +24,7 @@ Prinsip:
 1. **Website tidak memanggil AI.** Semua konten AI dibuat di komputer admin, disimpan di git, lalu diimpor.
 2. **Server adalah sumber kebenaran.** Penilaian, timer simulasi, kunci jawaban, dan otorisasi semuanya di server.
 3. **Peraturan adalah data.** Komposisi soal, durasi, bobot, dan ambang batas disimpan di tabel `settings` dengan rujukan Kepmen. Tidak ada angka resmi yang ditulis mati di komponen.
-4. **Minim layanan.** Hanya Vercel + Neon. Tanpa Redis, antrean, atau cron: simulasi yang lewat batas waktu difinalkan saat diakses.
+4. **Minim layanan.** Hanya Vercel (fungsi di wilayah `sin1`, lihat `vercel.json`) + Neon (Singapura). Tanpa Redis, antrean, atau cron: simulasi yang lewat batas waktu difinalkan saat diakses.
 
 ## 2. Stack & versi
 

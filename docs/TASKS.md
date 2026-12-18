@@ -86,13 +86,13 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-07: Tata letak, tema, halaman publik
 
-- Status: todo
+- Status: review
 - User story: US-18, US-19
 - Kriteria penerimaan:
-  - [ ] Identitas visual Smartens (warna, tipografi, logo teks sendiri); mode terang/gelap mengikuti sistem + tombol ganti
-  - [ ] Navigasi mobile-first (360 px) dan desktop; footer dengan sumber, disclaimer, privasi
-  - [ ] `/`, `/tentang` (Kepmen 674/2026, disclaimer, penjelasan soal AI), `/privasi` (UU PDP, transfer ke Singapura, hak pengguna, kontak)
-  - [ ] Tes axe: tidak ada pelanggaran serius di kedua tema
+  - [x] Identitas visual Smartens (warna, tipografi, logo teks sendiri); mode terang/gelap mengikuti sistem + tombol ganti
+  - [x] Navigasi mobile-first (360 px) dan desktop; footer dengan sumber, disclaimer, privasi
+  - [x] `/`, `/tentang` (Kepmen 674/2026, disclaimer, penjelasan soal AI), `/privasi` (UU PDP, transfer ke Singapura, hak pengguna, kontak)
+  - [x] Tes axe: tidak ada pelanggaran serius di kedua tema
 
 ## T-08: Admin — undangan & pengguna
 
@@ -160,6 +160,7 @@ Target R1: ≥ 500 soal terverifikasi.
   - [ ] `/akun`: nama panggilan, ubah sandi, zona waktu (WIB/WITA/WIT)
   - [ ] Unduh data JSON (semua tabel milik pengguna)
   - [ ] Hapus akun (ketik "HAPUS" + sandi) → cascade; tes integrasi memastikan tidak ada sisa baris
+  - [ ] Persetujuan ulang: bila `consent_version` pengguna < `VERSI_PERSETUJUAN`, minta setuju versi baru saat masuk (dijanjikan di `/privasi`)
 
 ## T-15: QA & rilis R1
 

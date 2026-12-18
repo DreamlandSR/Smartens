@@ -22,16 +22,16 @@ export function Medan({ label, name, galat, bantuan, id, ...rest }: Props) {
         name={name}
         aria-invalid={galat ? true : undefined}
         aria-describedby={[idBantuan, idGalat].filter(Boolean).join(" ") || undefined}
-        className="min-h-11 rounded-lg border border-neutral-400 bg-transparent px-3 text-base outline-none focus-visible:ring-2 focus-visible:ring-blue-600 aria-[invalid=true]:border-red-600 dark:border-neutral-600 dark:aria-[invalid=true]:border-red-400"
+        className="border-teks-lembut/60 bg-permukaan aria-[invalid=true]:border-bahaya min-h-11 rounded-lg border px-3 text-base"
         {...rest}
       />
       {bantuan && (
-        <p id={idBantuan} className="text-sm text-neutral-600 dark:text-neutral-400">
+        <p id={idBantuan} className="text-teks-lembut text-sm">
           {bantuan}
         </p>
       )}
       {galat && (
-        <p id={idGalat} className="text-sm text-red-700 dark:text-red-400">
+        <p id={idGalat} className="text-bahaya text-sm">
           {galat}
         </p>
       )}
@@ -43,7 +43,7 @@ export function PesanGalat({ pesan }: { pesan?: string }) {
   return (
     <div role="alert" aria-live="assertive">
       {pesan && (
-        <p className="rounded-lg border border-red-600 bg-red-50 px-3 py-2 text-sm text-red-800 dark:border-red-400 dark:bg-red-950 dark:text-red-200">
+        <p className="border-bahaya bg-bahaya-lembut text-teks rounded-lg border px-3 py-2 text-sm">
           {pesan}
         </p>
       )}
@@ -57,7 +57,7 @@ export function TombolUtama({ children, sibuk }: { children: React.ReactNode; si
       type="submit"
       disabled={sibuk}
       aria-disabled={sibuk}
-      className="min-h-11 rounded-lg bg-blue-700 px-4 font-medium text-white hover:bg-blue-800 focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2 focus-visible:outline-none disabled:opacity-70"
+      className="bg-utama text-utama-teks hover:bg-utama-hover min-h-11 rounded-lg px-4 font-semibold disabled:opacity-70"
     >
       {sibuk ? "Memproses…" : children}
     </button>
@@ -66,12 +66,11 @@ export function TombolUtama({ children, sibuk }: { children: React.ReactNode; si
 
 export function KartuAuth({ judul, children }: { judul: string; children: React.ReactNode }) {
   return (
-    <main className="mx-auto flex w-full max-w-md flex-1 flex-col justify-center gap-6 px-4 py-10">
-      <h1 className="text-2xl font-semibold tracking-tight">{judul}</h1>
-      {children}
-      <p className="text-xs text-neutral-600 dark:text-neutral-400">
-        Smartens tidak berafiliasi dengan BKN maupun KemenPANRB.
-      </p>
+    <main className="mx-auto flex w-full max-w-md flex-1 flex-col justify-center px-4 py-10">
+      <div className="border-garis bg-permukaan flex flex-col gap-6 rounded-2xl border p-5 sm:p-8">
+        <h1 className="text-2xl font-bold tracking-tight">{judul}</h1>
+        {children}
+      </div>
     </main>
   );
 }
