@@ -1,10 +1,16 @@
 -- Peran basis data Smartens (docs/ARSITEKTUR.md §5.4).
--- Jalankan SEKALI per lingkungan (staging, produksi) oleh pemilik DB, SETELAH migrasi pertama.
+-- Bagian A dijalankan SEBELUM migrasi pertama, bagian B SETELAH migrasi pertama;
+-- keduanya SEKALI per lingkungan (staging, produksi) oleh pemilik DB (neondb_owner) di SQL Editor Neon.
 -- Peran dibuat lewat konsol Neon (Roles) agar sandinya dikelola Neon; skrip ini hanya mengatur hak.
 --   migrator       : pemilik skema, menjalankan `pnpm db:migrate`
 --   app_rw         : aplikasi di Vercel
 --   content_import : skrip `pnpm content:import` / `pnpm db:seed` di komputer admin
 
+-- ===== Bagian A: SEBELUM `pnpm db:migrate` =====
+-- Postgres 15+: peran baru tidak boleh CREATE di schema public tanpa izin pemilik.
+GRANT USAGE, CREATE ON SCHEMA public TO migrator;
+
+-- ===== Bagian B: SETELAH `pnpm db:migrate` =====
 -- Pastikan tabel dimiliki migrator (jalankan migrasi dengan peran migrator).
 REVOKE ALL ON SCHEMA public FROM PUBLIC;
 GRANT USAGE ON SCHEMA public TO app_rw, content_import;

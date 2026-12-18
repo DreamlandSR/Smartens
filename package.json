@@ -15,7 +15,7 @@
     "e2e": "playwright test",
     "check": "pnpm lint && pnpm format:check && pnpm typecheck && pnpm content:validate && pnpm test && pnpm build",
     "db:generate": "drizzle-kit generate",
-    "db:migrate": "drizzle-kit migrate",
+    "db:migrate": "tsx scripts/migrasi.ts",
     "db:seed": "tsx scripts/seed.ts",
     "content:validate": "tsx scripts/content-validate.ts",
     "content:import": "tsx scripts/content-import.ts",

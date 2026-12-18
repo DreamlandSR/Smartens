@@ -9,16 +9,21 @@ commit. Simpan hanya di `.env.local` (komputer Anda) dan pengaturan Vercel.
 
 1. Buat akun di neon.tech, lalu **New project**: nama `smartens`, versi Postgres bawaan, region
    **AWS Asia Pacific (Singapore)** (sesuai kebijakan privasi).
-2. Branch: `main` = produksi. Buat branch **`staging`** dari `main`.
+2. Branch: branch bawaan (`production`/`main`) = produksi. Buat branch **`staging`** darinya dengan
+   **Auto-delete: Never** (bawaannya "After 1 day" akan menghapus staging).
 3. Di **Roles**, buat tiga peran (di kedua branch): `migrator`, `app_rw`, `content_import`. Neon
    membuat sandinya; salin langsung ke `.env.local`/Vercel, jangan ke tempat lain.
-4. Di **Connection details**, ambil URL **pooled** untuk tiap peran.
+4. Di **Connect**, salin connection string lengkap (sandi ikut di dalamnya) untuk tiap peran:
+   `app_rw` dan `content_import` dengan **pooling ON**, `migrator` dengan **pooling OFF** (koneksi
+   langsung, host tanpa `-pooler`).
 5. Untuk tiap branch (staging dulu), dari komputer Anda:
 
    ```bash
    # .env.local berisi URL branch yang sedang disiapkan
+   # SQL Editor Neon (neondb_owner): jalankan Bagian A scripts/sql/peran.sql
+   #   GRANT USAGE, CREATE ON SCHEMA public TO migrator;
    pnpm db:migrate                 # memakai DATABASE_URL_MIGRATOR
-   # Jalankan scripts/sql/peran.sql di SQL Editor Neon (sebagai pemilik DB), SEKALI per branch
+   # SQL Editor Neon (neondb_owner): jalankan Bagian B scripts/sql/peran.sql
    pnpm db:seed                    # kisi-kisi + pengaturan seleksi (memakai CONTENT_IMPORT_DATABASE_URL)
    pnpm content:import             # soal dari content/ (status awal perlu_ditinjau)
    pnpm bootstrap:admin --undangan=5   # admin pertama + kode undangan (memakai DATABASE_URL = app_rw)
