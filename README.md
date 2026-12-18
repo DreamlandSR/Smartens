@@ -35,6 +35,7 @@ pnpm dev                     # http://localhost:3000
 | `pnpm db:generate` | Membuat migrasi SQL dari `src/db/schema.ts` |
 | `pnpm db:migrate` | Menjalankan migrasi (peran `migrator`; staging dulu, produksi setelah persetujuan) |
 | `pnpm db:seed [--timpa-pengaturan]` | Memuat kisi-kisi + pengaturan seleksi dari `content/` (idempoten; pengaturan yang ada tidak ditimpa kecuali dengan flag) |
+| `pnpm db:lokal` | Menjalankan Postgres lokal (PGlite) untuk mencoba tanpa Neon |
 | `pnpm bootstrap:admin [--undangan=N]` | Membuat admin pertama dari `ADMIN_EMAIL` (sandi diminta interaktif); opsional sekaligus kode undangan untuk N orang |
 | `pnpm content:validate [--bendera]` | Memeriksa seluruh `content/` (gagal bila ada galat; `--bendera` merinci bendera) |
 | `pnpm content:import [--dry-run]` | Validasi lalu impor `content/` ke DB (peran `content_import`); soal bermasalah dilewati |
@@ -42,6 +43,14 @@ pnpm dev                     # http://localhost:3000
 | `pnpm content:tulis-periksa <jawaban.json>` | Membandingkan jawaban pemeriksa dengan kunci (oleh kode) dan menulis `periksa` |
 
 Hak akses peran DB: `scripts/sql/peran.sql`.
+
+## Mencoba di lokal tanpa Neon
+
+1. Terminal 1: `pnpm db:lokal` (Postgres PGlite di port 5433, data di `.data/`).
+2. Di `.env.local`: `DATABASE_URL`, `DATABASE_URL_MIGRATOR`, dan `CONTENT_IMPORT_DATABASE_URL` diisi `postgres://postgres:postgres@127.0.0.1:5433/postgres`, `BETTER_AUTH_SECRET` (hasil `openssl rand -base64 32`), `BETTER_AUTH_URL=http://localhost:3000`, `ADMIN_EMAIL`.
+3. Terminal 2: `pnpm db:migrate && pnpm db:seed && pnpm bootstrap:admin --undangan=5 && pnpm dev`.
+
+Untuk URL `localhost`, aplikasi otomatis memakai driver `pg`; selain itu memakai driver Neon. E2E (`pnpm e2e`) menyiapkan DB PGlite-nya sendiri berisi data uji fiktif.
 
 ## Alur konten (admin, di komputer sendiri)
 

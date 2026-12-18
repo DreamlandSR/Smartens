@@ -6,6 +6,9 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 
 ### Ditambahkan
 
+- T-08: admin `/admin` (ringkasan), `/admin/undangan` (buat dengan kuota/masa berlaku/catatan, salin kode & tautan, nonaktifkan, pemakaian), `/admin/pengguna` (daftar, sandi sementara tampil sekali, nonaktifkan/aktifkan); semua aksi tercatat di `audit_log`.
+- E2E dengan DB sungguhan (PGlite socket): alur undangan → daftar → sandi sementara → wajib ganti → nonaktif; `pnpm db:lokal` untuk mencoba tanpa Neon.
+
 - T-07: identitas visual Smartens (toska + tembaga, Plus Jakarta Sans, logo sendiri), tema terang/gelap/sistem lewat cookie (tanpa skrip inline, tanpa kedipan), header dengan menu seluler tanpa JS, footer berisi disclaimer/sumber/privasi, halaman `/`, `/tentang` (data dari berkas konten), `/privasi` (UU PDP, transfer ke Singapura), `vercel.json` wilayah `sin1`, tes axe di kedua tema.
 
 - T-06: autentikasi Better Auth (email + sandi, plugin admin): `/masuk`, `/daftar` dengan kode undangan dan persetujuan privasi berversi, `/ganti-sandi` (wajib bila sandi sementara), keluar; `requireUser()`/`requireAdmin()`; batas laju di DB; `proxy.ts` dengan cek sesi optimistis dan CSP bernonce; header keamanan; `pnpm bootstrap:admin`; tes e2e axe.
@@ -15,6 +18,8 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 - T-04: `pnpm content:import [--dry-run]` — impor idempoten (soal baru `perlu_ditinjau`, soal terverifikasi yang berubah kembali ditinjau, soal ditolak tidak ditimpa, bendera diperbarui), subtopik turunan, jabatan, materi & kartu, catatan `import_run`.
 
 ### Diubah
+
+- Koneksi DB memilih driver sesuai URL (`pg` untuk localhost, Neon untuk lainnya) di aplikasi dan semua skrip.
 
 - `cacheComponents` dimatikan; semua halaman dirender dinamis agar CSP bernonce berlaku.
 - Klien DB dibuat saat pertama dipakai (build tidak butuh `DATABASE_URL`).

@@ -3,11 +3,8 @@
  * Dijalankan di komputer admin dengan CONTENT_IMPORT_DATABASE_URL (peran content_import).
  */
 import { config } from "dotenv";
-import { Pool } from "@neondatabase/serverless";
-import { drizzle } from "drizzle-orm/neon-serverless";
-import * as schema from "../src/db/schema";
 import { imporKonten } from "../src/db/impor-konten";
-import type { Db } from "../src/db/types";
+import { sambungDb } from "../src/db/sambung";
 import { bacaSemuaKonten } from "../src/lib/content/baca-berkas";
 import { muatKontenDasar } from "../src/lib/content/muat";
 import { validasiKonten } from "../src/lib/content/validasi";
@@ -38,9 +35,8 @@ async function main() {
     );
   }
 
-  const pool = new Pool({ connectionString: url });
+  const { db, tutup } = sambungDb(url);
   try {
-    const db = drizzle({ client: pool, schema }) as unknown as Db;
     const h = await imporKonten(
       db,
       {
@@ -61,7 +57,7 @@ async function main() {
     console.log(`  jabatan: ${h.jabatan.baru} baru, ${h.jabatan.diperbarui} diperbarui`);
     h.log.forEach((l) => console.log(`  · ${l}`));
   } finally {
-    await pool.end();
+    await tutup();
   }
 }
 
