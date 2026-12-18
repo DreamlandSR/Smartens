@@ -1,0 +1,48 @@
+/**
+ * Menyiapkan DB untuk e2e (PGlite socket lokal, data uji fiktif):
+ * migrasi → seed kisi-kisi → admin uji → kode undangan uji.
+ * HANYA untuk host lokal; menolak berjalan terhadap DB lain.
+ */
+import path from "node:path";
+import { eq } from "drizzle-orm";
+import { migrate } from "drizzle-orm/node-postgres/migrator";
+import { inviteCode, user } from "../src/db/schema";
+import { hostLokal, sambungDb } from "../src/db/sambung";
+import { seedDasar } from "../src/db/seed";
+import { muatKontenDasar } from "../src/lib/content/muat";
+import { buatAuth } from "../src/server/auth";
+import { E2E } from "../tests/e2e/data-uji";
+
+async function main() {
+  const url = process.env.DATABASE_URL ?? "";
+  if (!hostLokal(url)) throw new Error("e2e-siapkan hanya untuk DB lokal");
+  const { db, tutup } = sambungDb(url);
+  try {
+    await migrate(db as never, { migrationsFolder: path.join(process.cwd(), "src/db/migrations") });
+    const { kisiKisi, seleksi } = await muatKontenDasar();
+    await seedDasar(db, kisiKisi, seleksi);
+
+    const ada = await db.select().from(user).where(eq(user.email, E2E.admin.email));
+    if (!ada.length) {
+      const auth = buatAuth({
+        db,
+        secret: process.env.BETTER_AUTH_SECRET!,
+        baseURL: process.env.BETTER_AUTH_URL!,
+        denganNextCookies: false,
+      });
+      const r = await auth.api.signUpEmail({
+        body: { name: E2E.admin.nama, email: E2E.admin.email, password: E2E.admin.sandi },
+      });
+      await db.update(user).set({ role: "admin" }).where(eq(user.id, r.user.id));
+      await db.insert(inviteCode).values({ code: E2E.undangan, maxUses: 50, createdBy: r.user.id });
+    }
+    console.log("✓ DB e2e siap");
+  } finally {
+    await tutup();
+  }
+}
+
+main().catch((e: unknown) => {
+  console.error(e);
+  process.exit(1);
+});

@@ -5,10 +5,7 @@
  */
 import { config } from "dotenv";
 import { createInterface } from "node:readline";
-import { Pool } from "@neondatabase/serverless";
-import { drizzle } from "drizzle-orm/neon-serverless";
-import * as schema from "../src/db/schema";
-import type { Db } from "../src/db/types";
+import { sambungDb } from "../src/db/sambung";
 import { buatAuth } from "../src/server/auth";
 import { bootstrapAdmin } from "../src/server/bootstrap";
 import { buatUndangan } from "../src/server/undangan";
@@ -45,8 +42,7 @@ async function main() {
   const argUndangan = process.argv.find((a) => a.startsWith("--undangan="));
   const jumlahUndangan = argUndangan ? Number(argUndangan.split("=")[1]) : 0;
 
-  const pool = new Pool({ connectionString: url });
-  const db = drizzle({ client: pool, schema }) as unknown as Db;
+  const { db, tutup } = sambungDb(url);
   const auth = buatAuth({ db, secret, baseURL, denganNextCookies: false });
   try {
     console.log(`Membuat admin untuk ${email}`);
@@ -64,7 +60,7 @@ async function main() {
       console.log(`  Tautan: ${baseURL}/daftar?kode=${u.code}`);
     }
   } finally {
-    await pool.end();
+    await tutup();
   }
 }
 

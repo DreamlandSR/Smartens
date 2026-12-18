@@ -96,12 +96,12 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-08: Admin — undangan & pengguna
 
-- Status: todo
+- Status: review
 - User story: US-01, US-02
 - Kriteria penerimaan:
-  - [ ] `/admin/undangan`: buat (kuota, kedaluwarsa, catatan), nonaktifkan, lihat pemakaian
-  - [ ] `/admin/pengguna`: daftar, setel sandi sementara (tampil sekali), nonaktifkan
-  - [ ] Semua aksi tercatat di `audit_log`
+  - [x] `/admin/undangan`: buat (kuota, kedaluwarsa, catatan), nonaktifkan, lihat pemakaian
+  - [x] `/admin/pengguna`: daftar, setel sandi sementara (tampil sekali), nonaktifkan
+  - [x] Semua aksi tercatat di `audit_log`
 
 ## T-09: Admin — tinjauan soal & laporan
 

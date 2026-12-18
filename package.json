@@ -21,13 +21,15 @@
     "content:import": "tsx scripts/content-import.ts",
     "content:tanpa-kunci": "tsx scripts/soal-tanpa-kunci.ts",
     "content:tulis-periksa": "tsx scripts/tulis-periksa.ts",
-    "bootstrap:admin": "tsx scripts/bootstrap-admin.ts"
+    "bootstrap:admin": "tsx scripts/bootstrap-admin.ts",
+    "db:lokal": "pglite-server --db=.data/pglite --port=5433 --max-connections=10"
   },
   "dependencies": {
     "@neondatabase/serverless": "1.2.2",
     "better-auth": "^1.7.30",
     "drizzle-orm": "0.45.4",
     "next": "16.5.3",
+    "pg": "^8.23.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "server-only": "^0.0.1",
@@ -36,9 +38,11 @@
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
     "@electric-sql/pglite": "^0.6.3",
+    "@electric-sql/pglite-socket": "^0.3.4",
     "@playwright/test": "1.66.0",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^22.20.8",
+    "@types/pg": "^8.23.1",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "dotenv": "^18.0.10",
