@@ -97,9 +97,12 @@ test("simulasi hanya dengan keyboard: mulai → jawab → ragu → refresh → l
   // Luring: jawaban masuk antrean lokal + banner; kembali daring → terkirim
   await tombolNomor(page, 3).focus();
   await page.keyboard.press("Enter");
+  // Tunggu soal 3 tampil dulu; tanpa ini Space bisa jatuh ke soal lama saat mesin sibuk.
+  await expect(page.getByText("Soal 3 dari 6")).toBeVisible();
   await context.setOffline(true);
   await page.getByRole("radio").nth(2).focus();
   await page.keyboard.press("Space");
+  await expect(page.getByRole("radio").nth(2)).toBeChecked();
   await expect(page.getByRole("alert").filter({ hasText: "Belum tersimpan" })).toBeVisible();
   expect(
     await page.evaluate(() => Object.keys(localStorage).some((k) => k.startsWith("smartens-sim-"))),

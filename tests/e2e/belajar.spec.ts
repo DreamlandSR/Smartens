@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { axe, daftarPeserta, masukAdmin } from "./pembantu";
+import { axe, daftarPeserta, masukAdminKonten } from "./pembantu";
 
 test("belajar: daftar topik → materi → versi sederhana → latihan topik", async ({ page }) => {
   await daftarPeserta(page, "belajar", 7);
@@ -36,9 +36,8 @@ test("belajar: topik tidak dikenal → 404", async ({ page }) => {
   expect(r?.status()).toBe(404);
 });
 
-test("admin melihat daftar materi", async ({ page, isMobile }) => {
-  test.skip(isMobile, "cukup sekali (batas login admin)");
-  await masukAdmin(page, 7);
+test("admin melihat daftar materi", async ({ page }) => {
+  await masukAdminKonten(page, 7);
   await page.goto("/admin/materi");
   await expect(page.getByRole("heading", { name: "Materi belajar" })).toBeVisible();
   await expect(page.getByRole("link", { name: /TIU · Deret angka/ })).toBeVisible();

@@ -28,13 +28,14 @@ export async function daftarPeserta(page: Page, label: string, subnet: number) {
   await expect(page).toHaveURL(/\/beranda$/);
 }
 
-export async function masukAdmin(page: Page, subnet: number) {
+/** Masuk sebagai admin konten (bukan admin utama; lihat E2E.adminKonten). */
+export async function masukAdminKonten(page: Page, subnet: number) {
   await page.context().setExtraHTTPHeaders({
     "x-forwarded-for": `10.0.${subnet}.${Math.floor(Math.random() * 250) + 1}`,
   });
   await page.goto("/masuk");
-  await page.getByLabel("Email", { exact: true }).fill(E2E.admin.email);
-  await page.getByLabel("Kata sandi", { exact: true }).fill(E2E.admin.sandi);
+  await page.getByLabel("Email", { exact: true }).fill(E2E.adminKonten.email);
+  await page.getByLabel("Kata sandi", { exact: true }).fill(E2E.adminKonten.sandi);
   await page.getByRole("button", { name: "Masuk", exact: true }).click();
   await expect(page).toHaveURL(/\/beranda$/);
 }
