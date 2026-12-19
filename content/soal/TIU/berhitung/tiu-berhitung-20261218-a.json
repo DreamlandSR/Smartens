@@ -1,0 +1,299 @@
+{
+  "batch": "tiu-berhitung-20261218-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-18"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf b angka 2) huruf a)",
+  "soal": [
+    {
+      "id": "tiu-berhitung-20261218-a-01",
+      "subtes": "TIU",
+      "topik": "berhitung",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Hasil dari 125 × 16 adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "1.800"
+        },
+        {
+          "k": "B",
+          "teks": "2.000"
+        },
+        {
+          "k": "C",
+          "teks": "2.250"
+        },
+        {
+          "k": "D",
+          "teks": "2.400"
+        },
+        {
+          "k": "E",
+          "teks": "1.950"
+        }
+      ],
+      "kunci": "B",
+      "hitung": {
+        "jenis": "ekspresi",
+        "ekspresi": "125*16"
+      },
+      "pembahasan": {
+        "langkah": ["125 × 16 = 125 × 8 × 2 = 1.000 × 2 = 2.000."],
+        "rumusCepat": "125 × 8 = 1.000.",
+        "trik": "Pecah pengali agar bertemu pasangan 'bulat': 125 × 8, 25 × 4, 5 × 2."
+      },
+      "versiSederhana": "125 dikali 8 jadi 1.000, lalu dikali 2 jadi 2.000.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-berhitung-20261218-a-02",
+      "subtes": "TIU",
+      "topik": "berhitung",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Nilai dari 3/8 × 240 + 20% × 150 adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "100"
+        },
+        {
+          "k": "B",
+          "teks": "110"
+        },
+        {
+          "k": "C",
+          "teks": "115"
+        },
+        {
+          "k": "D",
+          "teks": "120"
+        },
+        {
+          "k": "E",
+          "teks": "130"
+        }
+      ],
+      "kunci": "D",
+      "hitung": {
+        "jenis": "ekspresi",
+        "ekspresi": "3/8*240 + 20%*150"
+      },
+      "pembahasan": {
+        "langkah": [
+          "3/8 × 240 = 240 : 8 × 3 = 30 × 3 = 90.",
+          "20% × 150 = 0,2 × 150 = 30.",
+          "90 + 30 = 120."
+        ],
+        "rumusCepat": "a/b × n = (n : b) × a.",
+        "trik": "Bagi dulu baru kali agar angkanya tetap kecil."
+      },
+      "versiSederhana": "Tiga per delapan dari 240 adalah 90, dua puluh persen dari 150 adalah 30, jumlahnya 120.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-berhitung-20261218-a-03",
+      "subtes": "TIU",
+      "topik": "berhitung",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Hasil dari 2,5 × 3,6 : 0,45 adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "2"
+        },
+        {
+          "k": "B",
+          "teks": "18"
+        },
+        {
+          "k": "C",
+          "teks": "20"
+        },
+        {
+          "k": "D",
+          "teks": "200"
+        },
+        {
+          "k": "E",
+          "teks": "9"
+        }
+      ],
+      "kunci": "C",
+      "hitung": {
+        "jenis": "ekspresi",
+        "ekspresi": "2.5*3.6/0.45"
+      },
+      "pembahasan": {
+        "langkah": ["2,5 × 3,6 = 9.", "9 : 0,45 = 900 : 45 = 20."],
+        "rumusCepat": "Bagi desimal: kalikan pembilang dan penyebut dengan 10ⁿ sampai penyebut bulat.",
+        "trik": "Ubah 9 : 0,45 menjadi 900 : 45 agar mudah."
+      },
+      "versiSederhana": "2,5 kali 3,6 sama dengan 9, lalu 9 dibagi 0,45 sama dengan 20.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-berhitung-20261218-a-04",
+      "subtes": "TIU",
+      "topik": "berhitung",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Nilai dari 1,25 + 2/5 − 0,15 adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "1,4"
+        },
+        {
+          "k": "B",
+          "teks": "1,45"
+        },
+        {
+          "k": "C",
+          "teks": "1,6"
+        },
+        {
+          "k": "D",
+          "teks": "1,55"
+        },
+        {
+          "k": "E",
+          "teks": "1,5"
+        }
+      ],
+      "kunci": "E",
+      "hitung": {
+        "jenis": "ekspresi",
+        "ekspresi": "1.25 + 2/5 - 0.15"
+      },
+      "pembahasan": {
+        "langkah": ["Ubah ke desimal: 2/5 = 0,4.", "1,25 + 0,4 − 0,15 = 1,65 − 0,15 = 1,5."],
+        "rumusCepat": "Samakan bentuk: semua desimal atau semua pecahan.",
+        "trik": "Pecahan berpenyebut 2, 4, 5, 10, 20, 25 mudah diubah ke desimal."
+      },
+      "versiSederhana": "2/5 sama dengan 0,4. Jadi 1,25 + 0,4 − 0,15 = 1,5.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-berhitung-20261218-a-05",
+      "subtes": "TIU",
+      "topik": "berhitung",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Nilai dari 15% × 480 − 12,5% × 320 adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "24"
+        },
+        {
+          "k": "B",
+          "teks": "28"
+        },
+        {
+          "k": "C",
+          "teks": "40"
+        },
+        {
+          "k": "D",
+          "teks": "36"
+        },
+        {
+          "k": "E",
+          "teks": "32"
+        }
+      ],
+      "kunci": "E",
+      "hitung": {
+        "jenis": "ekspresi",
+        "ekspresi": "15%*480 - 12.5%*320"
+      },
+      "pembahasan": {
+        "langkah": [
+          "15% × 480 = 0,15 × 480 = 72.",
+          "12,5% = 1/8, jadi 12,5% × 320 = 40.",
+          "72 − 40 = 32."
+        ],
+        "rumusCepat": "12,5% = 1/8; 25% = 1/4; 37,5% = 3/8.",
+        "trik": "Hafalkan persen yang setara pecahan sederhana untuk menghemat waktu."
+      },
+      "versiSederhana": "15% dari 480 adalah 72, 12,5% dari 320 adalah 40, selisihnya 32.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-berhitung-20261218-a-06",
+      "subtes": "TIU",
+      "topik": "berhitung",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Nilai dari (2⁵ × 3²) : (4² × 6) adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "2"
+        },
+        {
+          "k": "B",
+          "teks": "3"
+        },
+        {
+          "k": "C",
+          "teks": "4"
+        },
+        {
+          "k": "D",
+          "teks": "6"
+        },
+        {
+          "k": "E",
+          "teks": "9"
+        }
+      ],
+      "kunci": "B",
+      "hitung": {
+        "jenis": "ekspresi",
+        "ekspresi": "(2^5*3^2)/(4^2*6)"
+      },
+      "pembahasan": {
+        "langkah": [
+          "Ubah ke bilangan pokok yang sama: 4² = 2⁴ dan 6 = 2 × 3.",
+          "Pembilang: 2⁵ × 3². Penyebut: 2⁴ × 2 × 3 = 2⁵ × 3.",
+          "Hasil: (2⁵ × 3²) : (2⁵ × 3) = 3."
+        ],
+        "rumusCepat": "aᵐ : aⁿ = aᵐ⁻ⁿ.",
+        "trik": "Sederhanakan pangkat sebelum menghitung angka besar."
+      },
+      "versiSederhana": "Ubah semuanya menjadi pangkat 2 dan 3, lalu coret yang sama; tersisa 3.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-18"
+      }
+    }
+  ]
+}

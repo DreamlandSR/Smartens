@@ -36,3 +36,16 @@ describe("buatCsp", () => {
     expect(buatCsp("abc", true)).toContain("'unsafe-eval'");
   });
 });
+
+describe("asalSama (pertahanan CSRF API)", () => {
+  it("hanya origin yang sama", async () => {
+    const { asalSama } = await import("@/lib/keamanan/asal");
+    const url = "https://smartens.example/api/simulasi";
+    expect(asalSama("https://smartens.example", url)).toBe(true);
+    expect(asalSama("https://jahat.example", url)).toBe(false);
+    expect(asalSama("https://smartens.example.jahat.example", url)).toBe(false);
+    expect(asalSama(null, url)).toBe(false);
+    expect(asalSama("null", url)).toBe(false);
+    expect(asalSama("bukan url", url)).toBe(false);
+  });
+});

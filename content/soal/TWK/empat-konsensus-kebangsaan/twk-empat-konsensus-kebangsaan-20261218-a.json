@@ -1,0 +1,372 @@
+{
+  "batch": "twk-empat-konsensus-kebangsaan-20261218-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-18"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf a angka 4)",
+  "soal": [
+    {
+      "id": "twk-empat-konsensus-kebangsaan-20261218-a-01",
+      "subtes": "TWK",
+      "topik": "empat-konsensus-kebangsaan",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Pancasila sebagai dasar negara disahkan secara konstitusional pada tanggal ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "1 Juni 1945"
+        },
+        {
+          "k": "B",
+          "teks": "18 Agustus 1945"
+        },
+        {
+          "k": "C",
+          "teks": "22 Juni 1945"
+        },
+        {
+          "k": "D",
+          "teks": "17 Agustus 1945"
+        },
+        {
+          "k": "E",
+          "teks": "1 Oktober 1945"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Pada 18 Agustus 1945, PPKI mengesahkan UUD 1945 yang Pembukaannya memuat rumusan Pancasila. Sejak itu Pancasila sah sebagai dasar negara.",
+          "1 Juni 1945 adalah Hari Lahir Pancasila (pidato dalam sidang BPUPKI); 22 Juni 1945 adalah tanggal Piagam Jakarta; 17 Agustus 1945 adalah Proklamasi Kemerdekaan."
+        ],
+        "rumusCepat": null,
+        "trik": "Disahkan = keputusan PPKI = 18 Agustus 1945. Dilahirkan/diusulkan = 1 Juni 1945."
+      },
+      "versiSederhana": "Pancasila resmi menjadi dasar negara sehari setelah proklamasi, yaitu 18 Agustus 1945.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-empat-konsensus-kebangsaan-20261218-a-02",
+      "subtes": "TWK",
+      "topik": "empat-konsensus-kebangsaan",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Berdasarkan Pasal 1 ayat (1) UUD 1945, bentuk negara dan bentuk pemerintahan Indonesia secara berturut-turut adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Republik dan kesatuan"
+        },
+        {
+          "k": "B",
+          "teks": "Federasi dan republik"
+        },
+        {
+          "k": "C",
+          "teks": "Kesatuan dan monarki konstitusional"
+        },
+        {
+          "k": "D",
+          "teks": "Kesatuan dan republik"
+        },
+        {
+          "k": "E",
+          "teks": "Serikat dan parlementer"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Pasal 1 ayat (1) UUD 1945: 'Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik.'",
+          "Bentuk negara = kesatuan; bentuk pemerintahan = republik. Opsi A urutannya terbalik."
+        ],
+        "rumusCepat": null,
+        "trik": "Perhatikan urutan yang ditanyakan: 'bentuk negara' dulu, baru 'bentuk pemerintahan'."
+      },
+      "versiSederhana": "Indonesia adalah negara kesatuan yang pemerintahannya berbentuk republik.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-empat-konsensus-kebangsaan-20261218-a-03",
+      "subtes": "TWK",
+      "topik": "empat-konsensus-kebangsaan",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Pernyataan 'Negara Indonesia adalah negara hukum' tercantum dalam UUD 1945 ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Pasal 1 ayat (3)"
+        },
+        {
+          "k": "B",
+          "teks": "Pasal 1 ayat (2)"
+        },
+        {
+          "k": "C",
+          "teks": "Pasal 2 ayat (1)"
+        },
+        {
+          "k": "D",
+          "teks": "Pasal 3 ayat (1)"
+        },
+        {
+          "k": "E",
+          "teks": "Pasal 4 ayat (1)"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Pasal 1 ayat (3) UUD 1945 (hasil perubahan ketiga): 'Negara Indonesia adalah negara hukum.'",
+          "Pasal 1 ayat (2) mengatur kedaulatan rakyat, Pasal 2 ayat (1) keanggotaan MPR, Pasal 3 ayat (1) wewenang MPR mengubah dan menetapkan UUD, Pasal 4 ayat (1) kekuasaan pemerintahan oleh Presiden."
+        ],
+        "rumusCepat": "Pasal 1: ayat (1) bentuk negara, ayat (2) kedaulatan, ayat (3) negara hukum.",
+        "trik": "Pasal 1 berisi tiga 'jati diri' negara secara berurutan: kesatuan-republik, kedaulatan rakyat, negara hukum."
+      },
+      "versiSederhana": "Kalimat 'Indonesia negara hukum' ada di Pasal 1 ayat (3).",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-empat-konsensus-kebangsaan-20261218-a-04",
+      "subtes": "TWK",
+      "topik": "empat-konsensus-kebangsaan",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Menurut Pasal 1 ayat (2) UUD 1945 hasil perubahan, kedaulatan berada di tangan rakyat dan dilaksanakan ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Sepenuhnya oleh Majelis Permusyawaratan Rakyat"
+        },
+        {
+          "k": "B",
+          "teks": "Oleh Presiden sebagai kepala negara"
+        },
+        {
+          "k": "C",
+          "teks": "Oleh Dewan Perwakilan Rakyat"
+        },
+        {
+          "k": "D",
+          "teks": "Melalui pemilihan umum saja"
+        },
+        {
+          "k": "E",
+          "teks": "Menurut Undang-Undang Dasar"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Pasal 1 ayat (2) UUD 1945 setelah perubahan: 'Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar.'",
+          "Opsi A adalah bunyi sebelum perubahan ('dilakukan sepenuhnya oleh Majelis Permusyawaratan Rakyat'), sehingga sering menjadi pengecoh."
+        ],
+        "rumusCepat": null,
+        "trik": "Hati-hati dengan bunyi UUD sebelum amendemen; soal biasanya menanyakan bunyi setelah perubahan."
+      },
+      "versiSederhana": "Sekarang kedaulatan rakyat dijalankan sesuai aturan UUD, bukan dipegang penuh oleh MPR.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-empat-konsensus-kebangsaan-20261218-a-05",
+      "subtes": "TWK",
+      "topik": "empat-konsensus-kebangsaan",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Warga sebuah RT menentukan jadwal ronda melalui rapat yang memberi kesempatan setiap warga menyampaikan pendapat, lalu menyepakati keputusan bersama. Perilaku tersebut paling mencerminkan pengamalan Pancasila sila ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Pertama"
+        },
+        {
+          "k": "B",
+          "teks": "Kedua"
+        },
+        {
+          "k": "C",
+          "teks": "Keempat"
+        },
+        {
+          "k": "D",
+          "teks": "Ketiga"
+        },
+        {
+          "k": "E",
+          "teks": "Kelima"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Sila keempat: 'Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan.'",
+          "Mengambil keputusan bersama melalui musyawarah dengan menghargai pendapat setiap orang adalah inti sila keempat."
+        ],
+        "rumusCepat": null,
+        "trik": "Musyawarah, mufakat, menghargai pendapat, tidak memaksakan kehendak → sila keempat."
+      },
+      "versiSederhana": "Memutuskan sesuatu lewat rapat dan kesepakatan bersama adalah contoh sila keempat.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-empat-konsensus-kebangsaan-20261218-a-06",
+      "subtes": "TWK",
+      "topik": "empat-konsensus-kebangsaan",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Menurut Pasal 37 UUD 1945, putusan untuk mengubah pasal-pasal Undang-Undang Dasar dilakukan dengan persetujuan sekurang-kurangnya ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Dua pertiga dari jumlah anggota MPR yang hadir"
+        },
+        {
+          "k": "B",
+          "teks": "Lima puluh persen ditambah satu anggota dari seluruh anggota MPR"
+        },
+        {
+          "k": "C",
+          "teks": "Sepertiga dari jumlah anggota MPR"
+        },
+        {
+          "k": "D",
+          "teks": "Dua pertiga dari jumlah anggota DPR"
+        },
+        {
+          "k": "E",
+          "teks": "Tiga perempat dari seluruh anggota MPR"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Pasal 37 UUD 1945: usul perubahan diajukan oleh sekurang-kurangnya 1/3 anggota MPR (ayat 1); sidang dihadiri sekurang-kurangnya 2/3 anggota MPR (ayat 3); putusan disetujui sekurang-kurangnya 50% ditambah satu anggota dari seluruh anggota MPR (ayat 4).",
+          "Pengecoh A dan C memakai angka dari ayat lain."
+        ],
+        "rumusCepat": "Pasal 37: usul ≥ 1/3 → hadir ≥ 2/3 → setuju ≥ 50% + 1 dari seluruh anggota MPR.",
+        "trik": "Urutan angka Pasal 37 naik-turun: 1/3 (usul), 2/3 (hadir), 50%+1 (putusan)."
+      },
+      "versiSederhana": "Untuk mengubah pasal UUD, harus disetujui lebih dari separuh seluruh anggota MPR.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "catatan": "Pasal 37 ayat (4): 50% + 1 dari seluruh anggota MPR. Syarat kehadiran 2/3 anggota MPR ada di ayat (3), sehingga pengecoh A cukup kuat tetapi tetap salah.",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-empat-konsensus-kebangsaan-20261218-a-07",
+      "subtes": "TWK",
+      "topik": "empat-konsensus-kebangsaan",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Makna semboyan Bhinneka Tunggal Ika yang paling tepat dalam kehidupan berbangsa adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Keberagaman suku, agama, dan budaya diakui serta dihargai dalam satu kesatuan bangsa Indonesia"
+        },
+        {
+          "k": "B",
+          "teks": "Keberagaman budaya perlu diseragamkan agar bangsa lebih mudah dipersatukan"
+        },
+        {
+          "k": "C",
+          "teks": "Setiap kelompok sebaiknya hidup terpisah agar perbedaan tidak menimbulkan konflik"
+        },
+        {
+          "k": "D",
+          "teks": "Persatuan hanya dapat terwujud bila semua warga memiliki latar belakang yang sama"
+        },
+        {
+          "k": "E",
+          "teks": "Budaya mayoritas menjadi ukuran bagi budaya kelompok lain"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Bhinneka Tunggal Ika berarti 'berbeda-beda tetapi tetap satu'; semboyan ini tercantum pada lambang negara sesuai Pasal 36A UUD 1945.",
+          "Perbedaan tidak dihapus atau dipisahkan, melainkan diakui dan dirajut menjadi satu kesatuan bangsa."
+        ],
+        "rumusCepat": null,
+        "trik": "Tolak opsi yang 'menyeragamkan', 'memisahkan', atau 'mengutamakan mayoritas'."
+      },
+      "versiSederhana": "Kita berbeda-beda, tetapi tetap satu bangsa dan saling menghargai.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-empat-konsensus-kebangsaan-20261218-a-08",
+      "subtes": "TWK",
+      "topik": "empat-konsensus-kebangsaan",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Pancasila disebut sebagai ideologi terbuka karena ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Nilai dasarnya dapat diganti sesuai keinginan generasi berikutnya"
+        },
+        {
+          "k": "B",
+          "teks": "Terbuka untuk digantikan oleh ideologi lain yang lebih modern"
+        },
+        {
+          "k": "C",
+          "teks": "Tidak memiliki rumusan yang baku dan tertulis"
+        },
+        {
+          "k": "D",
+          "teks": "Hanya berlaku bagi sebagian kelompok masyarakat"
+        },
+        {
+          "k": "E",
+          "teks": "Nilai dasarnya tetap, sedangkan penjabarannya dapat dikembangkan sesuai perkembangan zaman"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Ideologi terbuka memiliki tiga lapis nilai: nilai dasar (tetap, tidak berubah), nilai instrumental (kebijakan dan aturan pelaksana), dan nilai praksis (penerapan nyata).",
+          "Yang terbuka untuk dikembangkan adalah nilai instrumental dan praksis, bukan nilai dasarnya. Karena itu opsi A dan B keliru."
+        ],
+        "rumusCepat": "Nilai dasar tetap; nilai instrumental dan praksis berkembang.",
+        "trik": "Opsi yang menyebut nilai dasar 'diganti' atau Pancasila 'digantikan' pasti salah."
+      },
+      "versiSederhana": "Isi pokok Pancasila tidak berubah, tetapi cara menerapkannya boleh menyesuaikan zaman.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-18"
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "subtes": "TIU",
+  "topik": "deret-angka",
+  "dibuat": { "alat": "claude-code", "model": "claude-opus-5-5", "tanggal": "2026-12-19" },
+  "ringkasan": "## Apa yang diukur\n\nSoal deret angka mengukur kemampuan melihat **pola hubungan antarangka**. Anda diberi beberapa suku, lalu diminta menentukan suku berikutnya atau suku yang hilang. Kuncinya bukan menghafal deret, tetapi tahu urutan cara memeriksa pola.\n\n## Konsep inti\n\n### Deret aritmetika (selisih tetap)\n\nSetiap suku diperoleh dengan menambah atau mengurangi bilangan yang sama. Contoh: 4, 9, 14, 19, … selisihnya selalu 5, jadi suku berikutnya 24.\n\nRumus suku ke-n: `Un = a + (n − 1) × b`, dengan *a* suku pertama dan *b* beda. Suku ke-20 deret di atas: 4 + 19 × 5 = 99.\n\n### Deret geometri (rasio tetap)\n\nSetiap suku diperoleh dengan mengalikan atau membagi bilangan yang sama. Contoh: 3, 6, 12, 24, … selalu dikali 2, jadi suku berikutnya 48.\n\nRumus suku ke-n: `Un = a × r^(n − 1)`, dengan *r* rasio.\n\n### Deret bertingkat\n\nSelisihnya tidak tetap, tetapi **selisih itu sendiri membentuk pola**. Contoh: 1, 3, 7, 13, 21, … selisihnya 2, 4, 6, 8 (naik 2), jadi selisih berikutnya 10 dan suku berikutnya 31.\n\n### Pola penjumlahan dua suku (mirip Fibonacci)\n\nSetiap suku adalah jumlah dua suku sebelumnya. Contoh: 1, 4, 5, 9, 14, … karena 1 + 4 = 5, 4 + 5 = 9, 5 + 9 = 14, maka berikutnya 9 + 14 = 23.\n\n### Deret selang-seling\n\nDua deret disisipkan bergantian. Ciri khasnya angka naik-turun. Contoh: 2, 20, 4, 18, 6, 16, … Suku ganjil 2, 4, 6 (naik 2); suku genap 20, 18, 16 (turun 2). Suku berikutnya adalah suku ke-7, milik deret ganjil: 8.\n\n### Pola kombinasi dan bilangan khusus\n\nKadang satu suku diolah dengan dua operasi, misalnya dikali 2 lalu dikurangi 1: 3, 5, 9, 17, … berikutnya 17 × 2 − 1 = 33. Kenali juga bilangan kuadrat (1, 4, 9, 16, 25) dan kubik (1, 8, 27, 64, 125).\n\n| Pola | Ciri | Contoh |\n|---|---|---|\n| Aritmetika | selisih sama | 4, 9, 14, 19 |\n| Geometri | rasio sama | 3, 6, 12, 24 |\n| Bertingkat | selisih berpola | 1, 3, 7, 13, 21 |\n| Penjumlahan | jumlah dua suku | 1, 4, 5, 9, 14 |\n| Selang-seling | naik-turun | 2, 20, 4, 18, 6 |\n\n## Cara mengerjakan soal\n\n1. Tulis **selisih** di bawah setiap pasangan suku. Bila sama, itu aritmetika.\n2. Bila selisih tidak sama, periksa apakah selisihnya berpola (bertingkat).\n3. Bila angka melonjak cepat, coba **rasio** (geometri) atau kombinasi kali-tambah.\n4. Bila angka naik-turun, pisahkan suku ganjil dan genap (selang-seling).\n5. Coba jumlahkan dua suku berurutan (pola penjumlahan).\n6. Setelah menemukan pola, **uji pada semua suku** yang diberikan, lalu hitung suku yang diminta.\n\n> **Trik:** CAT tidak memakai kalkulator. Biasakan menulis selisih dan rasio di kertas buram, dan batasi waktu sekitar satu menit per soal. Bila buntu, tandai dan lanjutkan.\n\n## Kesalahan umum\n\n- Hanya memeriksa dua suku pertama, lalu menyimpulkan pola yang ternyata tidak berlaku di suku berikutnya.\n- Mengira deret selang-seling sebagai deret acak karena angkanya naik-turun.\n- Salah menentukan posisi suku yang diminta, misalnya pada deret selang-seling suku berikutnya milik deret ganjil, bukan genap.\n- Salah hitung pada perkalian besar. Periksa ulang dengan cara mundur: dari jawaban, apakah polanya kembali ke suku terakhir?",
+  "versiSederhana": "Bayangkan deret angka seperti anak tangga. Tugas Anda menebak anak tangga berikutnya dengan melihat **jarak** antartangga.\n\n- Bila jaraknya selalu sama (misalnya selalu naik 5), tinggal tambahkan jarak itu lagi.\n- Bila angkanya berlipat (2, 4, 8, 16), berarti dikali. Cari pengalinya.\n- Bila jaraknya berubah, lihat apakah perubahan jarak itu teratur (2, 4, 6, 8 → berikutnya 10).\n- Bila angkanya naik-turun, mungkin ada dua barisan yang berselang-seling. Pisahkan dulu, lalu lihat masing-masing.\n\nJadi, mulailah dari menulis jarak antarangka. Hampir semua soal deret bisa dipecahkan dari situ.",
+  "kartu": [
+    {
+      "id": "kartu-tiu-deret-angka-01",
+      "depan": "Apa ciri deret aritmetika?",
+      "belakang": "Selisih antarsuku selalu sama. Contoh: 4, 9, 14, 19 (selalu ditambah 5)."
+    },
+    {
+      "id": "kartu-tiu-deret-angka-02",
+      "depan": "Rumus suku ke-n deret aritmetika",
+      "belakang": "Un = a + (n − 1) × b, dengan a suku pertama dan b beda (selisih)."
+    },
+    {
+      "id": "kartu-tiu-deret-angka-03",
+      "depan": "Apa ciri deret geometri?",
+      "belakang": "Rasio (hasil bagi) antarsuku selalu sama. Contoh: 3, 6, 12, 24 (selalu dikali 2)."
+    },
+    {
+      "id": "kartu-tiu-deret-angka-04",
+      "depan": "Rumus suku ke-n deret geometri",
+      "belakang": "Un = a × r^(n − 1), dengan a suku pertama dan r rasio."
+    },
+    {
+      "id": "kartu-tiu-deret-angka-05",
+      "depan": "Apa itu deret bertingkat?",
+      "belakang": "Deret yang selisihnya tidak tetap tetapi membentuk pola. Contoh: 1, 3, 7, 13, 21 (selisih 2, 4, 6, 8)."
+    },
+    {
+      "id": "kartu-tiu-deret-angka-06",
+      "depan": "Pola penjumlahan dua suku (mirip Fibonacci)",
+      "belakang": "Setiap suku = jumlah dua suku sebelumnya. Contoh: 1, 4, 5, 9, 14, lalu 23."
+    },
+    {
+      "id": "kartu-tiu-deret-angka-07",
+      "depan": "Bagaimana mengenali deret selang-seling?",
+      "belakang": "Angkanya naik-turun. Pisahkan suku ganjil dan suku genap, lalu cari pola masing-masing."
+    },
+    {
+      "id": "kartu-tiu-deret-angka-08",
+      "depan": "Suku berikutnya dari 3, 5, 9, 17, …?",
+      "belakang": "33. Polanya dikali 2 lalu dikurangi 1: 17 × 2 − 1 = 33."
+    },
+    {
+      "id": "kartu-tiu-deret-angka-09",
+      "depan": "Langkah pertama saat menghadapi soal deret",
+      "belakang": "Tulis selisih setiap pasangan suku. Bila tidak berpola, coba rasio, lalu selang-seling dan penjumlahan."
+    },
+    {
+      "id": "kartu-tiu-deret-angka-10",
+      "depan": "Pola selisih pada bilangan kuadrat 1, 4, 9, 16, 25",
+      "belakang": "Selisihnya bilangan ganjil berurutan: 3, 5, 7, 9. Suku berikutnya 25 + 11 = 36 (6²)."
+    }
+  ]
+}

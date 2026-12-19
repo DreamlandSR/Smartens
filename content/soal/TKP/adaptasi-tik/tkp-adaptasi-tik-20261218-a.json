@@ -1,0 +1,343 @@
+{
+  "batch": "tkp-adaptasi-tik-20261218-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-18"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf c angka 4)",
+  "soal": [
+    {
+      "id": "tkp-adaptasi-tik-20261218-a-01",
+      "subtes": "TKP",
+      "topik": "adaptasi-tik",
+      "kesulitan": "mudah",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Instansi Anda mulai menggunakan aplikasi rapat daring. Beberapa rekan senior kesulitan menggunakannya. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Membantu mereka dan berbagi panduan singkat penggunaan aplikasi",
+          "bobot": 5
+        },
+        {
+          "k": "B",
+          "teks": "Menyarankan mereka mengikuti rapat secara tatap muka saja",
+          "bobot": 2
+        },
+        {
+          "k": "C",
+          "teks": "Membantu bila mereka meminta",
+          "bobot": 4
+        },
+        {
+          "k": "D",
+          "teks": "Menganggap itu urusan bagian teknologi informasi",
+          "bobot": 1
+        },
+        {
+          "k": "E",
+          "teks": "Mengirimkan tautan video tutorial dari internet",
+          "bobot": 3
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Adaptasi TIK mencakup membantu lingkungan kerja memanfaatkan teknologi agar tugas lebih mudah."
+        ],
+        "rumusCepat": null,
+        "trik": "Membantu langsung + berbagi panduan berbobot tertinggi.",
+        "alasanBobot": {
+          "A": "Bobot 5: membantu dan mendorong adaptasi bersama.",
+          "B": "Bobot 2: menghindari teknologi.",
+          "C": "Bobot 4: membantu, tetapi reaktif.",
+          "D": "Bobot 1: tidak peduli.",
+          "E": "Bobot 3: membantu minimal."
+        }
+      },
+      "versiSederhana": "Bantu rekan senior dan berikan panduan singkat.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "catatan": "pemeriksa: terbaik A (bobot 5), terburuk D (bobot 1)",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-adaptasi-tik-20261218-a-02",
+      "subtes": "TKP",
+      "topik": "adaptasi-tik",
+      "kesulitan": "sedang",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Anda menerima surel yang mengatasnamakan bagian kepegawaian dan meminta Anda memasukkan kata sandi melalui tautan tertentu. Alamat pengirimnya terlihat janggal. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Memasukkan kata sandi karena surel itu tampak resmi",
+          "bobot": 1
+        },
+        {
+          "k": "B",
+          "teks": "Mengabaikan surel tersebut",
+          "bobot": 3
+        },
+        {
+          "k": "C",
+          "teks": "Tidak mengeklik tautan dan melaporkan surel itu kepada tim keamanan informasi instansi",
+          "bobot": 5
+        },
+        {
+          "k": "D",
+          "teks": "Membalas surel untuk menanyakan keasliannya",
+          "bobot": 2
+        },
+        {
+          "k": "E",
+          "teks": "Menanyakan keaslian surel kepada bagian kepegawaian melalui kontak resmi",
+          "bobot": 4
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Pemanfaatan TIK yang bijak mencakup kewaspadaan terhadap phishing dan pelaporan insiden."
+        ],
+        "rumusCepat": null,
+        "trik": "Jangan berinteraksi dengan tautan mencurigakan; laporkan ke pihak berwenang.",
+        "alasanBobot": {
+          "A": "Bobot 1: membocorkan akun.",
+          "B": "Bobot 3: aman bagi diri sendiri, tetapi tidak melindungi rekan lain.",
+          "C": "Bobot 5: aman dan melindungi organisasi.",
+          "D": "Bobot 2: berisiko karena berinteraksi dengan pengirim palsu.",
+          "E": "Bobot 4: aman, tetapi tim keamanan belum mengetahui ancamannya."
+        }
+      },
+      "versiSederhana": "Jangan klik tautannya; laporkan ke tim keamanan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "catatan": "pemeriksa: terbaik C (bobot 5), terburuk A (bobot 1); C dan E sama-sama baik; C dipilih karena melaporkan ke tim keamanan.",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-adaptasi-tik-20261218-a-03",
+      "subtes": "TKP",
+      "topik": "adaptasi-tik",
+      "kesulitan": "sedang",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Aplikasi baru di kantor membuat sebagian tugas Anda lebih cepat, tetapi Anda menemukan fitur yang menghasilkan data keliru. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Berhenti menggunakan aplikasi dan kembali ke cara lama",
+          "bobot": 2
+        },
+        {
+          "k": "B",
+          "teks": "Tetap menggunakan aplikasi dan memperbaiki data secara manual tanpa melapor",
+          "bobot": 3
+        },
+        {
+          "k": "C",
+          "teks": "Melaporkan kesalahan beserta contoh kasusnya kepada pengelola aplikasi, sambil memeriksa ulang data yang terdampak",
+          "bobot": 5
+        },
+        {
+          "k": "D",
+          "teks": "Mengeluhkan aplikasi tersebut kepada rekan-rekan",
+          "bobot": 1
+        },
+        {
+          "k": "E",
+          "teks": "Melaporkan kesalahan kepada pengelola aplikasi",
+          "bobot": 4
+        }
+      ],
+      "pembahasan": {
+        "langkah": ["Adaptasi TIK berarti menerima teknologi baru sambil ikut memperbaikinya."],
+        "rumusCepat": null,
+        "trik": "Laporan yang disertai bukti dan langkah pengamanan data berbobot tertinggi.",
+        "alasanBobot": {
+          "A": "Bobot 2: menolak perubahan.",
+          "B": "Bobot 3: menutupi masalah dari pengelola.",
+          "C": "Bobot 5: konstruktif dan menjaga kualitas data.",
+          "D": "Bobot 1: tidak solutif.",
+          "E": "Bobot 4: tepat, tetapi kurang lengkap."
+        }
+      },
+      "versiSederhana": "Laporkan kesalahannya dengan contoh, dan cek lagi data yang mungkin salah.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "catatan": "pemeriksa: terbaik C (bobot 5), terburuk D (bobot 1); Urutan B (perbaiki manual tanpa lapor) vs A (kembali ke cara lama) bisa diperdebatkan.",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-adaptasi-tik-20261218-a-04",
+      "subtes": "TKP",
+      "topik": "adaptasi-tik",
+      "kesulitan": "sulit",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Atasan meminta Anda segera mengirim dokumen berisi data pribadi warga melalui aplikasi percakapan pribadi karena jaringan kantor sedang lambat. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Mengirim saja karena perintah atasan",
+          "bobot": 1
+        },
+        {
+          "k": "B",
+          "teks": "Mengirim dengan memberi kata sandi pada berkas",
+          "bobot": 3
+        },
+        {
+          "k": "C",
+          "teks": "Menolak mengirim tanpa memberi alternatif",
+          "bobot": 2
+        },
+        {
+          "k": "D",
+          "teks": "Menjelaskan risiko kebocoran data dan menawarkan kanal resmi instansi yang aman, misalnya menyalin ke perangkat terenkripsi milik kantor",
+          "bobot": 5
+        },
+        {
+          "k": "E",
+          "teks": "Menunggu jaringan kantor normal lalu mengirim lewat sistem resmi",
+          "bobot": 4
+        }
+      ],
+      "pembahasan": {
+        "langkah": ["Pemanfaatan TIK harus mematuhi prinsip etis dan perlindungan data pribadi."],
+        "rumusCepat": null,
+        "trik": "Lindungi data pribadi, tetapi tetap beri solusi agar pekerjaan berjalan.",
+        "alasanBobot": {
+          "A": "Bobot 1: melanggar perlindungan data.",
+          "B": "Bobot 3: mengurangi risiko, tetapi tetap memakai kanal yang tidak resmi.",
+          "C": "Bobot 2: benar soal keamanan, tetapi tidak solutif.",
+          "D": "Bobot 5: aman dan solutif.",
+          "E": "Bobot 4: aman, tetapi berpotensi menunda pekerjaan."
+        }
+      },
+      "versiSederhana": "Jangan kirim data warga lewat aplikasi pribadi; tawarkan cara resmi yang aman.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "catatan": "pemeriksa: terbaik D (bobot 5), terburuk A (bobot 1); B (kirim via aplikasi pribadi dengan sandi) vs C (menolak tanpa alternatif) sulit dibedakan; C dinilai lebih aman bagi data.",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-adaptasi-tik-20261218-a-05",
+      "subtes": "TKP",
+      "topik": "adaptasi-tik",
+      "kesulitan": "mudah",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Instansi Anda menyediakan pelatihan daring tentang aplikasi pengolah data terbaru. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Mengikuti pelatihan dan menerapkan hasilnya dalam pekerjaan",
+          "bobot": 5
+        },
+        {
+          "k": "B",
+          "teks": "Mengikuti pelatihan jika diwajibkan",
+          "bobot": 3
+        },
+        {
+          "k": "C",
+          "teks": "Mengikuti pelatihan untuk mendapat sertifikat",
+          "bobot": 4
+        },
+        {
+          "k": "D",
+          "teks": "Tidak mengikuti karena aplikasi lama masih bisa dipakai",
+          "bobot": 1
+        },
+        {
+          "k": "E",
+          "teks": "Menganggap pelatihan daring tidak efektif",
+          "bobot": 2
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Adaptasi TIK ditunjukkan dengan kemauan belajar teknologi baru dan memanfaatkannya untuk tugas."
+        ],
+        "rumusCepat": null,
+        "trik": "Belajar lalu menerapkan berbobot tertinggi.",
+        "alasanBobot": {
+          "A": "Bobot 5: belajar dan memanfaatkannya.",
+          "B": "Bobot 3: pasif.",
+          "C": "Bobot 4: ikut, tetapi motivasinya kurang tepat.",
+          "D": "Bobot 1: menolak perubahan.",
+          "E": "Bobot 2: menolak dan berprasangka."
+        }
+      },
+      "versiSederhana": "Ikuti pelatihannya dan pakai ilmunya untuk bekerja.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "catatan": "pemeriksa: terbaik A (bobot 5), terburuk D (bobot 1); B (jika diwajibkan) vs C (demi sertifikat) sulit dibedakan.",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-adaptasi-tik-20261218-a-06",
+      "subtes": "TKP",
+      "topik": "adaptasi-tik",
+      "kesulitan": "sedang",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Anda menemukan rekan menyebarkan informasi yang belum jelas kebenarannya tentang kebijakan instansi melalui media sosial. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Ikut membagikan agar rekan lain tahu",
+          "bobot": 1
+        },
+        {
+          "k": "B",
+          "teks": "Mengingatkan rekan secara pribadi dan menyarankan agar menunggu informasi resmi",
+          "bobot": 5
+        },
+        {
+          "k": "C",
+          "teks": "Membiarkan karena itu akun pribadi rekan",
+          "bobot": 2
+        },
+        {
+          "k": "D",
+          "teks": "Mengecek kebenaran informasi melalui kanal resmi instansi",
+          "bobot": 4
+        },
+        {
+          "k": "E",
+          "teks": "Menulis komentar bahwa informasi itu belum tentu benar",
+          "bobot": 3
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Bijak bermedia sosial termasuk tidak menyebarkan dan membantu mencegah penyebaran informasi yang belum terverifikasi."
+        ],
+        "rumusCepat": null,
+        "trik": "Mengingatkan secara pribadi dan merujuk ke sumber resmi berbobot tertinggi.",
+        "alasanBobot": {
+          "A": "Bobot 1: ikut menyebarkan.",
+          "B": "Bobot 5: mencegah dengan santun.",
+          "C": "Bobot 2: membiarkan.",
+          "D": "Bobot 4: berhati-hati, tetapi tidak mencegah penyebaran.",
+          "E": "Bobot 3: berpotensi memperpanjang polemik di ruang publik."
+        }
+      },
+      "versiSederhana": "Ingatkan rekan secara pribadi supaya menunggu informasi resmi.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "catatan": "pemeriksa: terbaik B (bobot 5), terburuk A (bobot 1); B vs D sulit dibedakan; D (cek kanal resmi) bisa dianggap terbaik.",
+        "tanggal": "2026-12-18"
+      }
+    }
+  ]
+}

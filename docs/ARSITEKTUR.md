@@ -221,6 +221,7 @@ Konvensi: `snake_case`, PK `uuid` (kecuali dicatat), `created_at`/`updated_at` `
 | `/admin/kisi-kisi`, `/admin/jabatan`                  | admin        | Lihat/setujui topik turunan, kelola jabatan                                                                   |
 | `/admin/undangan`, `/admin/pengguna`                  | admin        | Kode undangan; setel kata sandi sementara, nonaktifkan                                                        |
 | `/admin/pengaturan`, `/admin/impor`, `/admin/laporan` | admin        | Parameter seleksi, riwayat impor, laporan soal                                                                |
+| `/admin/materi`                                       | admin        | Daftar materi, setujui materi beserta kartunya                                                                |
 
 ## 7. Endpoint & aksi server
 

@@ -4,6 +4,7 @@
  * undangan untuk N orang (berlaku 14 hari).
  */
 import { config } from "dotenv";
+import { pesanGalat } from "../src/lib/pesan-galat";
 import { createInterface } from "node:readline";
 import { sambungDb } from "../src/db/sambung";
 import { buatAuth } from "../src/server/auth";
@@ -65,6 +66,6 @@ async function main() {
 }
 
 main().catch((e: unknown) => {
-  console.error(`✗ ${e instanceof Error ? e.message : e}`);
+  console.error(`✗ ${pesanGalat(e)}`);
   process.exit(1);
 });

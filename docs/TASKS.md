@@ -166,23 +166,26 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-15: QA & rilis R1
 
-- Status: todo
+- Status: doing
 - User story: semua R1
 - Kriteria penerimaan:
-  - [ ] Repo GitHub + Vercel + Neon `staging`/`main` + peran DB; variabel env diset di Vercel
-  - [ ] Skill `review-standar-website` dijalankan; temuan kritis diperbaiki
+  - [x] Repo GitHub + Vercel + Neon `staging` + peran DB; env Preview diset di Vercel (staging jalan dan dicek admin, 19 Des)
+  - [ ] Neon `main` (produksi): `peran.sql`, migrasi, hak akses, seed; env Production di Vercel
+  - [x] Skill `review-standar-website` dijalankan; temuan kritis diperbaiki (`docs/REVIEW-R1.md`)
   - [ ] UAT admin di staging (ponsel + laptop); ≥ 500 soal terverifikasi
   - [ ] Checklist Fase 6 (HTTPS, header, privasi, backup, rollback); deploy produksi setelah persetujuan eksplisit
+- Catatan: panduan langkah Neon/Vercel/UAT/produksi/rollback di `docs/RILIS.md`. Butir lain menunggu admin.
 
 ## R2 — Belajar & analisis
 
 ## T-16: Materi — `/buat-materi`, impor, halaman belajar
 
-- Status: todo · User story: US-11, US-12
+- Status: review · User story: US-11, US-12
 - Kriteria penerimaan:
-  - [ ] Perintah `/buat-materi`; skema + impor materi dan kartu
-  - [ ] `/belajar/[subtes]/[topik]`: ringkasan, versi sederhana, tautan ke latihan topik
-  - [ ] Markdown dirender tanpa HTML mentah
+  - [x] Perintah `/buat-materi`; skema + impor materi dan kartu
+  - [x] `/belajar/[subtes]/[topik]`: ringkasan, versi sederhana, tautan ke latihan topik
+  - [x] Markdown dirender tanpa HTML mentah
+- Catatan: pengurai Markdown sendiri (subset: judul, paragraf, daftar, kutipan, tabel, tebal/miring/kode) menghasilkan pohon data yang dirender sebagai elemen React, jadi tidak ada `dangerouslySetInnerHTML`; `content:validate` juga menolak tag HTML. Materi `draf` tetap tampil berlabel; admin menyetujuinya di `/admin/materi` (kartu ikut disetujui). Tampilan kartu hafalan menyusul di T-17. Satu materi contoh: TIU deret angka.
 
 ## T-17: Kartu hafalan (Leitner)
 

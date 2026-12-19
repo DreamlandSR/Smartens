@@ -12,6 +12,7 @@ function daftarTautan(p: Pengguna | null): Tautan[] {
   if (!p) return [{ href: "/tentang", label: "Tentang" }];
   const t: Tautan[] = [
     { href: "/beranda", label: "Beranda" },
+    { href: "/belajar", label: "Belajar" },
     { href: "/latihan", label: "Latihan" },
     { href: "/simulasi", label: "Simulasi" },
     { href: "/akun", label: "Akun" },
