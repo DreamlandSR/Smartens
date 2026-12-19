@@ -208,6 +208,7 @@ Konvensi: `snake_case`, PK `uuid` (kecuali dicatat), `created_at`/`updated_at` `
 | `/ganti-sandi`                                        | login        | Wajib bila `must_change_password`                                                                             |
 | `/dasbor`                                             | peserta      | Progres per subtes, streak, lencana, simulasi terakhir, rekomendasi                                           |
 | `/belajar`, `/belajar/[subtes]/[topik]`               | peserta      | Ringkasan materi (+ versi sederhana), kartu hafalan                                                           |
+| `/belajar/kartu`, `/belajar/[subtes]/[topik]/kartu`   | peserta      | Sesi kartu hafalan (Leitner): semua topik atau satu topik                                                     |
 | `/latihan`, `/latihan/[subtes]/[topik]`               | peserta      | Pilih topik/kesulitan; soal + pembahasan langsung                                                             |
 | `/simulasi`                                           | peserta      | Riwayat, mulai SKD (100 atau 130 menit)                                                                       |
 | `/simulasi/[id]`                                      | pemilik sesi | Antarmuka CAT                                                                                                 |

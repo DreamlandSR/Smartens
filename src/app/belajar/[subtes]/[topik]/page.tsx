@@ -4,15 +4,18 @@ import { notFound } from "next/navigation";
 import { Markdown } from "@/components/markdown";
 import { getDb } from "@/db/client";
 import { ambilMateriTopik } from "@/server/belajar";
+import { ringkasanKartu } from "@/server/kartu";
 import { requireUser } from "@/server/sesi";
 
 export const metadata: Metadata = { title: "Belajar — Smartens" };
 
 export default async function HalamanMateri({ params }: PageProps<"/belajar/[subtes]/[topik]">) {
-  await requireUser();
+  const p = await requireUser();
   const { subtes, topik } = await params;
-  const t = await ambilMateriTopik(getDb(), subtes.toUpperCase(), topik);
+  const db = getDb();
+  const t = await ambilMateriTopik(db, subtes.toUpperCase(), topik);
   if (!t) notFound();
+  const kartu = t.jumlahKartu > 0 ? await ringkasanKartu(db, p, { topikId: t.id }) : null;
   const m = t.materi;
 
   return (
@@ -70,6 +73,14 @@ export default async function HalamanMateri({ params }: PageProps<"/belajar/[sub
           </Link>
         ) : (
           <p className="text-teks-lembut">Soal latihan untuk topik ini belum tersedia.</p>
+        )}
+        {kartu && (
+          <Link
+            href={`/belajar/${t.subtes}/${t.slug}/kartu`}
+            className="border-garis hover:bg-permukaan-2 inline-flex min-h-11 items-center rounded-lg border px-4 font-medium"
+          >
+            Kartu hafalan ({kartu.jatuhTempo + kartu.baru} siap diulas)
+          </Link>
         )}
       </div>
       {t.acuan && <p className="text-teks-lembut text-sm">Acuan: {t.acuan}</p>}

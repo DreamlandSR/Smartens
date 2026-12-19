@@ -6,6 +6,8 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 
 ### Ditambahkan
 
+- T-17: kartu hafalan Leitner (`lib/belajar/leitner`, kotak 1–5, jeda 1/2/4/8/16 hari menurut zona waktu pengguna), `/belajar/kartu` dan `/belajar/[subtes]/[topik]/kartu` (lihat jawaban, "Ulangi"/"Sudah hafal"), jumlah kartu jatuh tempo dan kartu baru di beranda, daftar belajar, dan halaman materi.
+
 - T-16: mode belajar `/belajar` dan `/belajar/[subtes]/[topik]` (ringkasan materi, "versi lebih sederhana", tautan ke latihan topik, label materi belum ditinjau), `/admin/materi` (setujui materi beserta kartunya, tercatat di `audit_log`), perintah `/buat-materi`, pengurai Markdown terbatas yang dirender tanpa HTML (`lib/tampilan/markdown`), validator menolak HTML mentah dan lokasi berkas materi yang salah; materi contoh TIU deret angka (10 kartu).
 
 - Konten putaran 1: 120 soal baru (TWK 40, TIU 40 non-figural, TKP 40), semua lolos `/periksa-soal`; status awal `perlu_ditinjau`. Topik silogisme, penalaran induktif, dan analitis kini terisi.

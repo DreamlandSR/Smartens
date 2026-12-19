@@ -1,27 +1,8 @@
-import AxeBuilder from "@axe-core/playwright";
-import { expect, test, type Page } from "@playwright/test";
-import { E2E } from "./data-uji";
-
-let ip = 0;
-
-async function axe(page: Page) {
-  const h = await new AxeBuilder({ page })
-    .withTags(["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"])
-    .analyze();
-  expect(h.violations.map((v) => `${v.id}: ${v.help}`)).toEqual([]);
-}
-
-async function masukAdmin(page: Page) {
-  await page.context().setExtraHTTPHeaders({ "x-forwarded-for": `10.0.5.${++ip}` });
-  await page.goto("/masuk");
-  await page.getByLabel("Email", { exact: true }).fill(E2E.admin.email);
-  await page.getByLabel("Kata sandi", { exact: true }).fill(E2E.admin.sandi);
-  await page.getByRole("button", { name: "Masuk", exact: true }).click();
-  await expect(page).toHaveURL(/\/beranda$/);
-}
+import { expect, test } from "@playwright/test";
+import { axe, daftarPeserta, masukAdmin } from "./pembantu";
 
 test("belajar: daftar topik → materi → versi sederhana → latihan topik", async ({ page }) => {
-  await masukAdmin(page);
+  await daftarPeserta(page, "belajar", 7);
   await page.getByRole("link", { name: "Baca materi" }).click();
   await expect(page).toHaveURL(/\/belajar$/);
   await axe(page);
@@ -49,10 +30,15 @@ test("belajar: daftar topik → materi → versi sederhana → latihan topik", a
   await expect(page).toHaveURL(/\/latihan\/TIU\/deret-angka$/);
 });
 
-test("belajar: topik tidak dikenal → 404; admin melihat daftar materi", async ({ page }) => {
-  await masukAdmin(page);
+test("belajar: topik tidak dikenal → 404", async ({ page }) => {
+  await daftarPeserta(page, "belajar-404", 7);
   const r = await page.goto("/belajar/TIU/tidak-ada");
   expect(r?.status()).toBe(404);
+});
+
+test("admin melihat daftar materi", async ({ page, isMobile }) => {
+  test.skip(isMobile, "cukup sekali (batas login admin)");
+  await masukAdmin(page, 7);
   await page.goto("/admin/materi");
   await expect(page.getByRole("heading", { name: "Materi belajar" })).toBeVisible();
   await expect(page.getByRole("link", { name: /TIU · Deret angka/ })).toBeVisible();
@@ -65,7 +51,7 @@ test("belajar: materi dan versi sederhana lolos axe di tema gelap", async ({
   baseURL,
 }) => {
   await context.addCookies([{ name: "smartens-tema", value: "gelap", url: baseURL! }]);
-  await masukAdmin(page);
+  await daftarPeserta(page, "belajar-gelap", 7);
   await page.goto("/belajar/TIU/deret-angka");
   await expect(page.locator("html")).toHaveAttribute("data-tema", "gelap");
   await page.getByText("Tampilkan versi lebih sederhana").click();
