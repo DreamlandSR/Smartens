@@ -11,6 +11,7 @@ import {
   setelSandiSementara,
 } from "@/server/admin-pengguna";
 import { getAuth } from "@/server/auth";
+import { setujuiMateri } from "@/server/belajar";
 import { requireAdmin } from "@/server/sesi";
 import { alasanTolak, editSoal, selesaikanLaporan, setujuiSoal, tolakSoal } from "@/server/tinjau";
 import { buatUndangan, undanganInput } from "@/server/undangan";
@@ -155,4 +156,12 @@ export async function aksiSelesaiLaporan(fd: FormData): Promise<void> {
   const admin = await requireAdmin();
   await selesaikanLaporan(getDb(), admin, z.uuid().parse(fd.get("id")));
   revalidatePath("/admin", "layout");
+}
+
+// ─── Materi ─────────────────────────────────────────────────────────────────
+export async function aksiSetujuiMateri(fd: FormData): Promise<void> {
+  const admin = await requireAdmin();
+  await setujuiMateri(getDb(), admin, z.uuid().parse(fd.get("id")));
+  revalidatePath("/admin/materi");
+  revalidatePath("/belajar", "layout");
 }

@@ -1,0 +1,376 @@
+{
+  "batch": "twk-nasionalisme-20261218-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-18"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf a angka 1)",
+  "soal": [
+    {
+      "id": "twk-nasionalisme-20261218-a-01",
+      "subtes": "TWK",
+      "topik": "nasionalisme",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Perilaku yang paling mencerminkan nasionalisme di bidang ekonomi dalam kehidupan sehari-hari adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Membeli barang impor karena dianggap lebih bergengsi"
+        },
+        {
+          "k": "B",
+          "teks": "Menolak semua produk asing tanpa mempertimbangkan kebutuhan"
+        },
+        {
+          "k": "C",
+          "teks": "Mengutamakan produk dalam negeri yang mutunya bersaing"
+        },
+        {
+          "k": "D",
+          "teks": "Menyimpan seluruh tabungan dalam mata uang asing"
+        },
+        {
+          "k": "E",
+          "teks": "Membeli produk lokal hanya ketika harganya paling murah"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Nasionalisme di bidang ekonomi berarti ikut memajukan perekonomian bangsa sendiri.",
+          "Mengutamakan produk dalam negeri yang bermutu membantu produsen lokal tanpa menolak produk asing secara membabi buta.",
+          "Opsi B berlebihan (mengarah ke sikap tertutup), sedangkan A, D, dan E tidak dilandasi kepedulian pada bangsa."
+        ],
+        "rumusCepat": null,
+        "trik": "Cari opsi yang seimbang: berpihak pada bangsa sendiri, tetapi tetap rasional dan tidak memusuhi bangsa lain."
+      },
+      "versiSederhana": "Cinta tanah air di bidang ekonomi = memilih produk buatan Indonesia yang bagus mutunya.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-nasionalisme-20261218-a-02",
+      "subtes": "TWK",
+      "topik": "nasionalisme",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Sebuah komunitas pemuda di kota besar menyelenggarakan festival yang menampilkan tarian, musik, dan kuliner dari berbagai daerah di Indonesia. Nilai nasionalisme yang paling menonjol dari kegiatan itu adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Penghargaan terhadap keberagaman sebagai perekat persatuan bangsa"
+        },
+        {
+          "k": "B",
+          "teks": "Upaya mencari keuntungan dari kegiatan pariwisata"
+        },
+        {
+          "k": "C",
+          "teks": "Kebanggaan terhadap budaya daerah asal masing-masing di atas budaya lain"
+        },
+        {
+          "k": "D",
+          "teks": "Penyeragaman budaya daerah menjadi satu budaya nasional"
+        },
+        {
+          "k": "E",
+          "teks": "Pelestarian budaya asing di tengah masyarakat kota"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Tujuan pengukuran nasionalisme mencakup penghargaan terhadap keberagaman dan komitmen menjaga persatuan.",
+          "Festival yang menampilkan budaya banyak daerah memperkenalkan dan menghargai keberagaman, sehingga mempererat persatuan.",
+          "Opsi C mengarah ke kedaerahan sempit, opsi D bertentangan dengan Bhinneka Tunggal Ika."
+        ],
+        "rumusCepat": null,
+        "trik": "Kata kunci kegiatan lintas daerah biasanya 'keberagaman' dan 'persatuan'."
+      },
+      "versiSederhana": "Menampilkan budaya dari banyak daerah artinya menghargai perbedaan supaya bangsa makin bersatu.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-nasionalisme-20261218-a-03",
+      "subtes": "TWK",
+      "topik": "nasionalisme",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Nasionalisme Indonesia yang berlandaskan Pancasila berbeda dengan chauvinisme karena nasionalisme Indonesia ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Menempatkan kepentingan golongan di atas kepentingan bangsa"
+        },
+        {
+          "k": "B",
+          "teks": "Menolak kerja sama dengan bangsa lain dalam bentuk apa pun"
+        },
+        {
+          "k": "C",
+          "teks": "Menganggap bangsa sendiri paling unggul di antara bangsa lain"
+        },
+        {
+          "k": "D",
+          "teks": "Mencintai bangsa sendiri dengan tetap menghormati bangsa lain"
+        },
+        {
+          "k": "E",
+          "teks": "Hanya mementingkan kepentingan bangsa tanpa memedulikan kemanusiaan"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Chauvinisme adalah cinta bangsa secara berlebihan disertai anggapan bangsa lain lebih rendah.",
+          "Nasionalisme Pancasila dijiwai sila kedua (kemanusiaan yang adil dan beradab), sehingga cinta bangsa tidak disertai merendahkan bangsa lain.",
+          "Opsi B, C, dan E justru ciri chauvinisme atau sikap tertutup; opsi A bertentangan dengan nasionalisme."
+        ],
+        "rumusCepat": null,
+        "trik": "Nasionalisme Pancasila = cinta bangsa + menghormati bangsa lain. Opsi yang merendahkan atau menutup diri dari bangsa lain pasti salah."
+      },
+      "versiSederhana": "Cinta Indonesia boleh, tetapi tidak boleh merendahkan bangsa lain.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-nasionalisme-20261218-a-04",
+      "subtes": "TWK",
+      "topik": "nasionalisme",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Butir ketiga ikrar Sumpah Pemuda 28 Oktober 1928 menyatakan bahwa putra dan putri Indonesia ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Mengaku bertumpah darah yang satu, tanah Indonesia"
+        },
+        {
+          "k": "B",
+          "teks": "Mengaku berbangsa yang satu, bangsa Indonesia"
+        },
+        {
+          "k": "C",
+          "teks": "Bertekad mempertahankan kemerdekaan Indonesia"
+        },
+        {
+          "k": "D",
+          "teks": "Berjanji setia kepada Pancasila dan UUD 1945"
+        },
+        {
+          "k": "E",
+          "teks": "Menjunjung bahasa persatuan, bahasa Indonesia"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Ikrar Sumpah Pemuda terdiri atas tiga butir: (1) bertumpah darah yang satu, tanah Indonesia; (2) berbangsa yang satu, bangsa Indonesia; (3) menjunjung bahasa persatuan, bahasa Indonesia.",
+          "Opsi C dan D tidak ada dalam ikrar karena pada 1928 Indonesia belum merdeka dan Pancasila belum dirumuskan."
+        ],
+        "rumusCepat": "Urutan ikrar: tanah air → bangsa → bahasa.",
+        "trik": "Ingat urutannya 'tanah – bangsa – bahasa'; butir ketiga selalu tentang bahasa."
+      },
+      "versiSederhana": "Butir ketiga Sumpah Pemuda berisi janji menjunjung bahasa Indonesia sebagai bahasa persatuan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-nasionalisme-20261218-a-05",
+      "subtes": "TWK",
+      "topik": "nasionalisme",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Berikut ini yang BUKAN termasuk tujuan nasional sebagaimana tercantum dalam alinea keempat Pembukaan UUD 1945 adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia"
+        },
+        {
+          "k": "B",
+          "teks": "Menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agamanya"
+        },
+        {
+          "k": "C",
+          "teks": "Memajukan kesejahteraan umum"
+        },
+        {
+          "k": "D",
+          "teks": "Mencerdaskan kehidupan bangsa"
+        },
+        {
+          "k": "E",
+          "teks": "Ikut melaksanakan ketertiban dunia"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Alinea keempat Pembukaan UUD 1945 memuat empat tujuan nasional: melindungi segenap bangsa dan tumpah darah Indonesia, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia.",
+          "Jaminan kemerdekaan memeluk agama diatur dalam batang tubuh, yaitu Pasal 29 ayat (2) UUD 1945, bukan dalam rumusan tujuan nasional."
+        ],
+        "rumusCepat": "Tujuan nasional: lindungi – sejahterakan – cerdaskan – tertibkan dunia.",
+        "trik": "Hafalkan empat kata kerja tujuan nasional; opsi yang bukan salah satunya adalah jawaban."
+      },
+      "versiSederhana": "Tujuan negara di Pembukaan UUD ada empat: melindungi, menyejahterakan, mencerdaskan, dan ikut menjaga ketertiban dunia. Kebebasan beragama diatur di pasal lain.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-nasionalisme-20261218-a-06",
+      "subtes": "TWK",
+      "topik": "nasionalisme",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Bendera, bahasa, lambang negara, dan lagu kebangsaan merupakan sarana pemersatu dan identitas bangsa. Undang-undang yang mengatur keempatnya adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Undang-Undang Nomor 12 Tahun 2011"
+        },
+        {
+          "k": "B",
+          "teks": "Undang-Undang Nomor 23 Tahun 2019"
+        },
+        {
+          "k": "C",
+          "teks": "Undang-Undang Nomor 40 Tahun 2008"
+        },
+        {
+          "k": "D",
+          "teks": "Undang-Undang Nomor 24 Tahun 2009"
+        },
+        {
+          "k": "E",
+          "teks": "Undang-Undang Nomor 20 Tahun 2023"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "UU Nomor 24 Tahun 2009 mengatur Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan.",
+          "Pengecoh: UU 12/2011 tentang Pembentukan Peraturan Perundang-undangan, UU 23/2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara, UU 40/2008 tentang Penghapusan Diskriminasi Ras dan Etnis, UU 20/2023 tentang Aparatur Sipil Negara."
+        ],
+        "rumusCepat": null,
+        "trik": "Kaitkan nomor undang-undang dengan temanya; UU 24/2009 sering disebut 'UU Bendera, Bahasa, dan Lambang Negara'."
+      },
+      "versiSederhana": "Aturan tentang bendera, bahasa, lambang, dan lagu kebangsaan ada di UU Nomor 24 Tahun 2009.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-nasionalisme-20261218-a-07",
+      "subtes": "TWK",
+      "topik": "nasionalisme",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Pertandingan sepak bola antara dua kesebelasan daerah memicu saling ejek bernada kedaerahan di media sosial. Tindakan warga negara yang paling mencerminkan nasionalisme dalam situasi itu adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Membalas ejekan agar kelompok daerahnya tidak dianggap lemah"
+        },
+        {
+          "k": "B",
+          "teks": "Melaporkan semua akun pendukung lawan agar diblokir"
+        },
+        {
+          "k": "C",
+          "teks": "Berhenti menggunakan media sosial sampai keadaan mereda"
+        },
+        {
+          "k": "D",
+          "teks": "Tidak ikut menyebarkan ejekan dan mengajak warganet lain menjunjung sportivitas serta persatuan"
+        },
+        {
+          "k": "E",
+          "teks": "Membuat konten yang membandingkan keunggulan daerahnya dengan daerah lawan"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Nasionalisme menuntut komitmen menjaga persatuan dan menghargai keberagaman, termasuk di ruang digital.",
+          "Opsi D menahan diri sekaligus aktif mendorong persatuan, sehingga paling sesuai.",
+          "Opsi C tidak salah, tetapi pasif; opsi A, B, dan E justru memperuncing perpecahan."
+        ],
+        "rumusCepat": null,
+        "trik": "Bila semua opsi tampak wajar, pilih yang aktif menjaga persatuan, bukan sekadar menghindar."
+      },
+      "versiSederhana": "Jangan ikut mengejek; ajak orang lain tetap sportif dan bersatu sebagai sesama orang Indonesia.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "twk-nasionalisme-20261218-a-08",
+      "subtes": "TWK",
+      "topik": "nasionalisme",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Pernyataan yang paling tepat tentang hubungan nasionalisme dan globalisasi adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Nasionalisme harus ditinggalkan agar bangsa mampu bersaing secara global"
+        },
+        {
+          "k": "B",
+          "teks": "Globalisasi harus ditolak karena selalu mengancam identitas nasional"
+        },
+        {
+          "k": "C",
+          "teks": "Nasionalisme berarti menyaring pengaruh global sesuai nilai bangsa sambil tetap bersaing di tingkat dunia"
+        },
+        {
+          "k": "D",
+          "teks": "Globalisasi hanya berkaitan dengan ekonomi sehingga tidak memengaruhi nasionalisme"
+        },
+        {
+          "k": "E",
+          "teks": "Nasionalisme cukup ditunjukkan dengan menggunakan simbol negara pada setiap kegiatan"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Tujuan pengukuran nasionalisme menyebut 'tetap mempertahankan identitas nasional' dalam mewujudkan cita-cita nasional.",
+          "Sikap yang tepat adalah terbuka terhadap kemajuan global, tetapi menyaringnya dengan nilai-nilai bangsa.",
+          "Opsi A dan B ekstrem, opsi D keliru (globalisasi juga memengaruhi budaya dan gaya hidup), opsi E terlalu sempit."
+        ],
+        "rumusCepat": null,
+        "trik": "Hindari opsi ekstrem ('harus ditinggalkan', 'harus ditolak', 'hanya', 'cukup'). Jawaban TWK biasanya yang seimbang."
+      },
+      "versiSederhana": "Kita boleh ikut perkembangan dunia, asal tetap memegang nilai dan jati diri bangsa Indonesia.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-18"
+      }
+    }
+  ]
+}

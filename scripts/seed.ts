@@ -3,6 +3,7 @@
  * Memakai CONTENT_IMPORT_DATABASE_URL (peran content_import), atau DATABASE_URL untuk lokal.
  */
 import { config } from "dotenv";
+import { pesanGalat } from "../src/lib/pesan-galat";
 import { sambungDb } from "../src/db/sambung";
 import { seedDasar } from "../src/db/seed";
 import { muatKontenDasar } from "../src/lib/content/muat";
@@ -28,6 +29,6 @@ async function main() {
 }
 
 main().catch((e: unknown) => {
-  console.error(e instanceof Error ? e.message : e);
+  console.error(pesanGalat(e));
   process.exit(1);
 });

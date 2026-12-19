@@ -10,12 +10,12 @@ import { inviteCode, soal, topik, user } from "../src/db/schema";
 import { hostLokal, sambungDb } from "../src/db/sambung";
 import { imporKonten } from "../src/db/impor-konten";
 import { seedDasar } from "../src/db/seed";
-import { bacaSemuaKonten } from "../src/lib/content/baca-berkas";
 import { validasiKonten } from "../src/lib/content/validasi";
 import { muatKontenDasar } from "../src/lib/content/muat";
 import { VERSI_PERSETUJUAN } from "../src/lib/auth/konstanta";
 import { buatAuth } from "../src/server/auth";
 import { E2E } from "../tests/e2e/data-uji";
+import { bacaKontenUji } from "../tests/bantuan/konten-uji";
 
 async function main() {
   const url = process.env.DATABASE_URL ?? "";
@@ -26,7 +26,7 @@ async function main() {
     const { kisiKisi, seleksi } = await muatKontenDasar();
     await seedDasar(db, kisiKisi, seleksi);
     // Batch percobaan dari content/ sebagai data tinjauan.
-    const berkas = await bacaSemuaKonten();
+    const berkas = await bacaKontenUji();
     const laporan = validasiKonten({ kisiKisi, ...berkas });
     await imporKonten(db, {
       kisiKisi,

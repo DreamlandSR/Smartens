@@ -4,6 +4,7 @@ import { requireAdmin } from "@/server/sesi";
 const MENU = [
   { href: "/admin", label: "Ringkasan" },
   { href: "/admin/tinjau", label: "Tinjau soal" },
+  { href: "/admin/materi", label: "Materi" },
   { href: "/admin/laporan", label: "Laporan" },
   { href: "/admin/impor", label: "Impor" },
   { href: "/admin/undangan", label: "Undangan" },

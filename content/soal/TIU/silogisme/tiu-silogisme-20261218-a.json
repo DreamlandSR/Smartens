@@ -1,0 +1,286 @@
+{
+  "batch": "tiu-silogisme-20261218-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-18"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf b angka 1) huruf a)",
+  "soal": [
+    {
+      "id": "tiu-silogisme-20261218-a-01",
+      "subtes": "TIU",
+      "topik": "silogisme",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Semua pegawai Dinas Perhubungan wajib mengikuti apel pagi.\nRina adalah pegawai Dinas Perhubungan.\n\nKesimpulan yang tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Rina tidak wajib mengikuti apel pagi"
+        },
+        {
+          "k": "B",
+          "teks": "Rina wajib mengikuti apel pagi"
+        },
+        {
+          "k": "C",
+          "teks": "Sebagian pegawai Dinas Perhubungan tidak mengikuti apel pagi"
+        },
+        {
+          "k": "D",
+          "teks": "Semua yang mengikuti apel pagi adalah Rina"
+        },
+        {
+          "k": "E",
+          "teks": "Tidak dapat ditarik kesimpulan"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Premis 1: Semua A (pegawai Dinas Perhubungan) adalah B (wajib apel).",
+          "Premis 2: Rina adalah A.",
+          "Maka Rina adalah B: Rina wajib mengikuti apel pagi."
+        ],
+        "rumusCepat": "Semua A adalah B; x adalah A ⇒ x adalah B.",
+        "trik": "Ganti kalimat dengan huruf (A, B, x) agar pola silogisme terlihat jelas."
+      },
+      "versiSederhana": "Semua pegawai dinas itu wajib apel, dan Rina pegawai dinas itu, jadi Rina wajib apel.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-silogisme-20261218-a-02",
+      "subtes": "TIU",
+      "topik": "silogisme",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Jika hujan turun, jalan di depan kantor basah.\nHari ini jalan di depan kantor tidak basah.\n\nKesimpulan yang tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Hari ini hujan turun"
+        },
+        {
+          "k": "B",
+          "teks": "Jalan di depan kantor selalu kering"
+        },
+        {
+          "k": "C",
+          "teks": "Hari ini hujan turun, tetapi jalan cepat kering"
+        },
+        {
+          "k": "D",
+          "teks": "Hari ini hujan tidak turun"
+        },
+        {
+          "k": "E",
+          "teks": "Besok hujan akan turun"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Bentuk: Jika p maka q; bukan q. Maka bukan p (modus tollens).",
+          "p = hujan turun, q = jalan basah. Karena jalan tidak basah, hujan tidak turun."
+        ],
+        "rumusCepat": "p → q, ~q ⇒ ~p (modus tollens).",
+        "trik": "Jika akibatnya tidak terjadi, sebabnya pasti tidak terjadi. Sebaliknya, jika akibatnya terjadi, sebabnya belum tentu terjadi."
+      },
+      "versiSederhana": "Kalau hujan pasti jalan basah. Jalannya tidak basah, berarti tidak hujan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-silogisme-20261218-a-03",
+      "subtes": "TIU",
+      "topik": "silogisme",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Semua peserta pelatihan menerima sertifikat.\nSebagian penerima sertifikat adalah guru.\n\nKesimpulan yang tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Sebagian peserta pelatihan adalah guru"
+        },
+        {
+          "k": "B",
+          "teks": "Semua guru adalah peserta pelatihan"
+        },
+        {
+          "k": "C",
+          "teks": "Semua penerima sertifikat adalah peserta pelatihan"
+        },
+        {
+          "k": "D",
+          "teks": "Tidak ada guru yang menjadi peserta pelatihan"
+        },
+        {
+          "k": "E",
+          "teks": "Tidak dapat ditarik kesimpulan yang pasti tentang hubungan guru dan peserta pelatihan"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Premis 1: Semua P (peserta) adalah S (penerima sertifikat). Premis 2: Sebagian S adalah G (guru).",
+          "Guru yang menerima sertifikat bisa saja bukan peserta pelatihan (mereka menerima sertifikat dari kegiatan lain). Jadi hubungan P dan G tidak pasti.",
+          "Opsi A tampak masuk akal, tetapi tidak pasti benar; opsi C membalik premis 1 secara keliru."
+        ],
+        "rumusCepat": "Semua A adalah B + sebagian B adalah C ⇒ tidak ada kesimpulan pasti tentang A dan C.",
+        "trik": "Gambarkan diagram Venn: bila lingkaran G bisa diletakkan di luar P tanpa melanggar premis, kesimpulan tentang P dan G tidak pasti."
+      },
+      "versiSederhana": "Guru yang punya sertifikat belum tentu ikut pelatihan ini, jadi kita tidak bisa memastikan apa pun.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-silogisme-20261218-a-04",
+      "subtes": "TIU",
+      "topik": "silogisme",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Jika pegawai lulus pelatihan kepemimpinan, ia mendapat tunjangan tambahan.\nJika pegawai mendapat tunjangan tambahan, ia wajib menyusun laporan bulanan.\n\nKesimpulan yang tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Jika pegawai lulus pelatihan kepemimpinan, ia wajib menyusun laporan bulanan"
+        },
+        {
+          "k": "B",
+          "teks": "Jika pegawai wajib menyusun laporan bulanan, ia lulus pelatihan kepemimpinan"
+        },
+        {
+          "k": "C",
+          "teks": "Jika pegawai tidak lulus pelatihan kepemimpinan, ia tidak wajib menyusun laporan bulanan"
+        },
+        {
+          "k": "D",
+          "teks": "Semua pegawai wajib menyusun laporan bulanan"
+        },
+        {
+          "k": "E",
+          "teks": "Pegawai yang mendapat tunjangan tambahan pasti lulus pelatihan kepemimpinan"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Bentuk: p → q dan q → r. Maka p → r (silogisme hipotetis).",
+          "p = lulus pelatihan, q = mendapat tunjangan, r = wajib laporan.",
+          "Opsi B dan E membalik arah implikasi; opsi C mengingkari anteseden. Keduanya tidak sah."
+        ],
+        "rumusCepat": "p → q, q → r ⇒ p → r.",
+        "trik": "Rangkai implikasi seperti rantai: ujung awal (p) langsung ke ujung akhir (r)."
+      },
+      "versiSederhana": "Lulus pelatihan → dapat tunjangan → wajib laporan. Jadi yang lulus pelatihan wajib membuat laporan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-silogisme-20261218-a-05",
+      "subtes": "TIU",
+      "topik": "silogisme",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Tidak ada pegawai kontrak yang mendapat cuti besar.\nSebagian staf administrasi adalah pegawai kontrak.\n\nKesimpulan yang tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Semua staf administrasi tidak mendapat cuti besar"
+        },
+        {
+          "k": "B",
+          "teks": "Sebagian pegawai kontrak mendapat cuti besar"
+        },
+        {
+          "k": "C",
+          "teks": "Sebagian staf administrasi tidak mendapat cuti besar"
+        },
+        {
+          "k": "D",
+          "teks": "Semua staf administrasi mendapat cuti besar"
+        },
+        {
+          "k": "E",
+          "teks": "Sebagian staf administrasi mendapat cuti besar"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Premis 1: Tidak ada K (pegawai kontrak) yang C (cuti besar). Premis 2: Sebagian A (staf administrasi) adalah K.",
+          "Staf administrasi yang berstatus kontrak pasti tidak mendapat cuti besar. Jadi sebagian staf administrasi tidak mendapat cuti besar.",
+          "Opsi A terlalu luas; opsi E belum tentu benar karena staf yang bukan kontrak tidak dibahas."
+        ],
+        "rumusCepat": "Tidak ada A yang B + sebagian C adalah A ⇒ sebagian C bukan B.",
+        "trik": "Premis 'sebagian' hampir selalu menghasilkan kesimpulan 'sebagian'."
+      },
+      "versiSederhana": "Staf administrasi yang pegawai kontrak tidak dapat cuti besar, jadi ada sebagian staf yang tidak dapat cuti besar.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-silogisme-20261218-a-06",
+      "subtes": "TIU",
+      "topik": "silogisme",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Bima berangkat ke kantor dengan bus atau dengan kereta.\nJika naik kereta, Bima tiba di kantor sebelum pukul 07.30.\nHari ini Bima tiba di kantor pukul 07.45.\n\nKesimpulan yang tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Hari ini Bima naik kereta"
+        },
+        {
+          "k": "B",
+          "teks": "Hari ini Bima naik bus dan kereta"
+        },
+        {
+          "k": "C",
+          "teks": "Bima selalu terlambat jika naik bus"
+        },
+        {
+          "k": "D",
+          "teks": "Hari ini Bima naik bus"
+        },
+        {
+          "k": "E",
+          "teks": "Tidak dapat ditentukan kendaraan yang dinaiki Bima"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Dari premis 2 dan 3: Bima tidak tiba sebelum pukul 07.30, maka ia tidak naik kereta (modus tollens).",
+          "Dari premis 1 (bus atau kereta) dan 'tidak naik kereta', maka Bima naik bus (silogisme disjungtif).",
+          "Opsi C tidak dapat disimpulkan karena premis tidak membahas waktu tiba bila naik bus."
+        ],
+        "rumusCepat": "p ∨ q, q → r, ~r ⇒ ~q ⇒ p.",
+        "trik": "Kerjakan bertahap: singkirkan satu pilihan dengan modus tollens, lalu sisa pilihannya menjadi jawaban."
+      },
+      "versiSederhana": "Naik kereta pasti tiba sebelum 07.30. Bima tiba 07.45, berarti bukan kereta, jadi ia naik bus.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-18"
+      }
+    }
+  ]
+}

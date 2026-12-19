@@ -1,0 +1,397 @@
+{
+  "batch": "tkp-profesionalisme-20261218-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-18"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf c angka 5)",
+  "soal": [
+    {
+      "id": "tkp-profesionalisme-20261218-a-01",
+      "subtes": "TKP",
+      "topik": "profesionalisme",
+      "kesulitan": "mudah",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Atasan memberi Anda tugas yang belum pernah Anda kerjakan dengan tenggat satu minggu. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Mempelajari tugas tersebut, menyusun rencana kerja, dan berkonsultasi bila menemui kendala",
+          "bobot": 5
+        },
+        {
+          "k": "B",
+          "teks": "Mengerjakan sebisanya",
+          "bobot": 3
+        },
+        {
+          "k": "C",
+          "teks": "Meminta tugas diberikan kepada rekan yang lebih berpengalaman",
+          "bobot": 2
+        },
+        {
+          "k": "D",
+          "teks": "Menolak karena bukan keahlian Anda",
+          "bobot": 1
+        },
+        {
+          "k": "E",
+          "teks": "Mengerjakannya dengan meniru hasil kerja rekan sebelumnya",
+          "bobot": 4
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Profesionalisme ditunjukkan dengan komitmen, kemauan belajar, dan tanggung jawab atas hasil kerja."
+        ],
+        "rumusCepat": null,
+        "trik": "Bobot tertinggi: belajar + merencanakan + berkonsultasi.",
+        "alasanBobot": {
+          "A": "Bobot 5: bertanggung jawab dan terencana.",
+          "B": "Bobot 3: kurang optimal.",
+          "C": "Bobot 2: menghindar.",
+          "D": "Bobot 1: menolak tanggung jawab.",
+          "E": "Bobot 4: berusaha, tetapi kurang mandiri dan berisiko tidak sesuai."
+        }
+      },
+      "versiSederhana": "Pelajari tugasnya, buat rencana, dan tanya bila ada kesulitan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "catatan": "pemeriksa: terbaik A (bobot 5), terburuk D (bobot 1); B (sebisanya) vs E (meniru hasil rekan) sulit dibedakan.",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-profesionalisme-20261218-a-02",
+      "subtes": "TKP",
+      "topik": "profesionalisme",
+      "kesulitan": "sedang",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Anda menyadari ada kesalahan dalam laporan yang sudah Anda serahkan kepada atasan kemarin. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Diam saja karena atasan belum menyadarinya",
+          "bobot": 1
+        },
+        {
+          "k": "B",
+          "teks": "Memperbaiki laporan diam-diam lalu menggantinya",
+          "bobot": 2
+        },
+        {
+          "k": "C",
+          "teks": "Menunggu atasan menemukan kesalahan itu",
+          "bobot": 3
+        },
+        {
+          "k": "D",
+          "teks": "Segera memberi tahu atasan dan menyerahkan laporan yang sudah diperbaiki",
+          "bobot": 5
+        },
+        {
+          "k": "E",
+          "teks": "Memberi tahu atasan bahwa ada kesalahan",
+          "bobot": 4
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Akuntabilitas berarti berani mengakui kesalahan dan bertanggung jawab memperbaikinya."
+        ],
+        "rumusCepat": null,
+        "trik": "Mengakui + memperbaiki berbobot tertinggi.",
+        "alasanBobot": {
+          "A": "Bobot 1: menyembunyikan kesalahan.",
+          "B": "Bobot 2: tidak transparan.",
+          "C": "Bobot 3: pasif.",
+          "D": "Bobot 5: jujur dan bertanggung jawab.",
+          "E": "Bobot 4: jujur, tetapi belum memperbaiki."
+        }
+      },
+      "versiSederhana": "Akui kesalahannya ke atasan dan serahkan laporan yang sudah diperbaiki.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "catatan": "pemeriksa: terbaik D (bobot 5), terburuk A (bobot 1); A dan C hampir identik (sama-sama diam).",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-profesionalisme-20261218-a-03",
+      "subtes": "TKP",
+      "topik": "profesionalisme",
+      "kesulitan": "sedang",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Pekerjaan Anda sudah selesai lebih cepat daripada jadwal, sementara rekan satu tim masih kewalahan. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Beristirahat karena tugas Anda sudah selesai",
+          "bobot": 2
+        },
+        {
+          "k": "B",
+          "teks": "Pulang lebih awal",
+          "bobot": 1
+        },
+        {
+          "k": "C",
+          "teks": "Menawarkan bantuan kepada rekan",
+          "bobot": 4
+        },
+        {
+          "k": "D",
+          "teks": "Memeriksa kembali hasil pekerjaan sendiri",
+          "bobot": 3
+        },
+        {
+          "k": "E",
+          "teks": "Menawarkan bantuan kepada rekan dan melapor kepada atasan bahwa Anda siap menerima tugas lain",
+          "bobot": 5
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Komitmen dan kontribusi kepada organisasi tampak dari inisiatif memanfaatkan waktu untuk tujuan bersama."
+        ],
+        "rumusCepat": null,
+        "trik": "Inisiatif membantu tim dan organisasi berbobot tertinggi.",
+        "alasanBobot": {
+          "A": "Bobot 2: kurang berkontribusi.",
+          "B": "Bobot 1: melanggar disiplin kerja.",
+          "C": "Bobot 4: membantu tim.",
+          "D": "Bobot 3: baik, tetapi tidak berkontribusi lebih.",
+          "E": "Bobot 5: berkontribusi bagi tim dan organisasi."
+        }
+      },
+      "versiSederhana": "Tawarkan bantuan ke rekan, dan bilang ke atasan Anda siap mendapat tugas lain.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "catatan": "pemeriksa: terbaik E (bobot 5), terburuk B (bobot 1)",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-profesionalisme-20261218-a-04",
+      "subtes": "TKP",
+      "topik": "profesionalisme",
+      "kesulitan": "sulit",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Anda diminta menyelesaikan dua tugas dari dua atasan berbeda dengan tenggat yang sama, dan tidak mungkin keduanya selesai tepat waktu. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Mengerjakan tugas dari atasan yang lebih senior",
+          "bobot": 3
+        },
+        {
+          "k": "B",
+          "teks": "Mengerjakan keduanya sebisa mungkin walau hasilnya kurang baik",
+          "bobot": 2
+        },
+        {
+          "k": "C",
+          "teks": "Menyampaikan kondisi ini kepada kedua atasan dan meminta kesepakatan prioritas",
+          "bobot": 5
+        },
+        {
+          "k": "D",
+          "teks": "Meminta rekan mengerjakan salah satu tugas tanpa memberi tahu atasan",
+          "bobot": 1
+        },
+        {
+          "k": "E",
+          "teks": "Mengerjakan tugas yang menurut Anda paling mendesak lalu menjelaskan alasannya kemudian",
+          "bobot": 4
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Profesionalisme mencakup komunikasi yang terbuka tentang kapasitas kerja dan prioritas."
+        ],
+        "rumusCepat": null,
+        "trik": "Untuk tugas yang berbenturan, komunikasikan dan minta kesepakatan prioritas.",
+        "alasanBobot": {
+          "A": "Bobot 3: belum tentu sesuai prioritas organisasi.",
+          "B": "Bobot 2: mutu kerja dikorbankan.",
+          "C": "Bobot 5: transparan dan menghasilkan keputusan yang tepat.",
+          "D": "Bobot 1: tidak transparan.",
+          "E": "Bobot 4: bertanggung jawab, tetapi keputusan diambil sepihak."
+        }
+      },
+      "versiSederhana": "Beri tahu kedua atasan dan minta mereka menyepakati mana yang didahulukan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "catatan": "pemeriksa: terbaik C (bobot 5), terburuk D (bobot 1)",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-profesionalisme-20261218-a-05",
+      "subtes": "TKP",
+      "topik": "profesionalisme",
+      "kesulitan": "mudah",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Anda mendapat tugas melakukan pemeriksaan lapangan, tetapi hujan deras turun pada hari yang dijadwalkan. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Membatalkan pemeriksaan tanpa memberi kabar",
+          "bobot": 1
+        },
+        {
+          "k": "B",
+          "teks": "Melaporkan kendala kepada atasan",
+          "bobot": 4
+        },
+        {
+          "k": "C",
+          "teks": "Menunggu instruksi atasan",
+          "bobot": 3
+        },
+        {
+          "k": "D",
+          "teks": "Menyusun ulang jadwal pemeriksaan dan memberi tahu pihak terkait",
+          "bobot": 5
+        },
+        {
+          "k": "E",
+          "teks": "Menunda pemeriksaan sampai waktu yang belum ditentukan",
+          "bobot": 2
+        }
+      ],
+      "pembahasan": {
+        "langkah": ["Profesional berarti tetap bertanggung jawab atas tugas meskipun ada kendala."],
+        "rumusCepat": null,
+        "trik": "Solusi konkret + komunikasi berbobot tertinggi.",
+        "alasanBobot": {
+          "A": "Bobot 1: tidak bertanggung jawab.",
+          "B": "Bobot 4: komunikatif, tetapi belum memberi solusi.",
+          "C": "Bobot 3: pasif.",
+          "D": "Bobot 5: solutif dan komunikatif.",
+          "E": "Bobot 2: tidak ada kepastian."
+        }
+      },
+      "versiSederhana": "Atur jadwal baru dan kabari pihak terkait.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "catatan": "pemeriksa: terbaik D (bobot 5), terburuk A (bobot 1); D menyusun ulang jadwal tanpa menyebut melapor ke atasan; D vs B bisa diperdebatkan.",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-profesionalisme-20261218-a-06",
+      "subtes": "TKP",
+      "topik": "profesionalisme",
+      "kesulitan": "sedang",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Rekan Anda meminta Anda mengisi daftar hadir elektroniknya karena ia akan datang terlambat. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Mengisikan karena kasihan",
+          "bobot": 1
+        },
+        {
+          "k": "B",
+          "teks": "Menolak dan menyarankannya melapor kepada atasan tentang keterlambatannya",
+          "bobot": 5
+        },
+        {
+          "k": "C",
+          "teks": "Menolak tanpa penjelasan",
+          "bobot": 3
+        },
+        {
+          "k": "D",
+          "teks": "Mengisikan hanya kali ini saja",
+          "bobot": 2
+        },
+        {
+          "k": "E",
+          "teks": "Menolak dengan sopan",
+          "bobot": 4
+        }
+      ],
+      "pembahasan": {
+        "langkah": ["Integritas dan akuntabilitas adalah bagian dari profesionalisme ASN."],
+        "rumusCepat": null,
+        "trik": "Tolak pelanggaran dan arahkan ke tindakan yang benar.",
+        "alasanBobot": {
+          "A": "Bobot 1: melanggar aturan.",
+          "B": "Bobot 5: tegas, santun, dan solutif.",
+          "C": "Bobot 3: benar, tetapi kurang santun.",
+          "D": "Bobot 2: tetap melanggar aturan.",
+          "E": "Bobot 4: benar, tetapi belum mengarahkan solusi."
+        }
+      },
+      "versiSederhana": "Tolak dengan sopan dan sarankan ia memberi tahu atasan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "catatan": "pemeriksa: terbaik B (bobot 5), terburuk A (bobot 1)",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-profesionalisme-20261218-a-07",
+      "subtes": "TKP",
+      "topik": "profesionalisme",
+      "kesulitan": "sulit",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Anda menemukan cara kerja baru yang dapat mempersingkat proses pengolahan data di unit Anda, tetapi rekan-rekan sudah nyaman dengan cara lama. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Menerapkan cara baru untuk pekerjaan Anda sendiri saja",
+          "bobot": 3
+        },
+        {
+          "k": "B",
+          "teks": "Mengusulkan cara baru kepada atasan disertai data perbandingan dan menawarkan diri membantu uji coba",
+          "bobot": 5
+        },
+        {
+          "k": "C",
+          "teks": "Memaksa rekan-rekan menggunakan cara baru",
+          "bobot": 1
+        },
+        {
+          "k": "D",
+          "teks": "Mengikuti cara lama agar tidak terjadi gesekan",
+          "bobot": 2
+        },
+        {
+          "k": "E",
+          "teks": "Menjelaskan cara baru kepada rekan-rekan",
+          "bobot": 4
+        }
+      ],
+      "pembahasan": {
+        "langkah": ["Profesionalisme mencakup keahlian dan kontribusi pada perbaikan organisasi."],
+        "rumusCepat": null,
+        "trik": "Usulan yang berbasis data dan melalui jalur yang tepat berbobot tertinggi.",
+        "alasanBobot": {
+          "A": "Bobot 3: efisien untuk diri sendiri saja.",
+          "B": "Bobot 5: berbasis data, melalui jalur resmi, dan siap berkontribusi.",
+          "C": "Bobot 1: memaksa.",
+          "D": "Bobot 2: menghambat inovasi.",
+          "E": "Bobot 4: berbagi, tetapi belum melalui keputusan organisasi."
+        }
+      },
+      "versiSederhana": "Ajukan cara baru ke atasan dengan bukti datanya, lalu bantu uji coba.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "catatan": "pemeriksa: terbaik B (bobot 5), terburuk C (bobot 1)",
+        "tanggal": "2026-12-18"
+      }
+    }
+  ]
+}

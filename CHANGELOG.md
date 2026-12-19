@@ -6,6 +6,12 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 
 ### Ditambahkan
 
+- T-16: mode belajar `/belajar` dan `/belajar/[subtes]/[topik]` (ringkasan materi, "versi lebih sederhana", tautan ke latihan topik, label materi belum ditinjau), `/admin/materi` (setujui materi beserta kartunya, tercatat di `audit_log`), perintah `/buat-materi`, pengurai Markdown terbatas yang dirender tanpa HTML (`lib/tampilan/markdown`), validator menolak HTML mentah dan lokasi berkas materi yang salah; materi contoh TIU deret angka (10 kartu).
+
+- Konten putaran 1: 120 soal baru (TWK 40, TIU 40 non-figural, TKP 40), semua lolos `/periksa-soal`; status awal `perlu_ditinjau`. Topik silogisme, penalaran induktif, dan analitis kini terisi.
+
+- T-15: halaman 404/galat berbahasa Indonesia, `robots.txt` (hanya halaman publik) dan `sitemap.xml`, tes header keamanan; `docs/REVIEW-R1.md` dan panduan rilis `docs/RILIS.md`.
+
 - T-14: `/akun` (nama panggilan, zona waktu WIB/WITA/WIT, ubah sandi, unduh data JSON lewat `GET /api/akun/ekspor`, hapus akun dengan "HAPUS" + sandi), `/persetujuan` (persetujuan ulang saat versi kebijakan naik).
 
 - T-13: `/simulasi` (cek stok, durasi standar/diperpanjang, riwayat), layar CAT `/simulasi/[id]` (timer dari jam server dengan teks + ikon, panel nomor dijawab/ragu/kosong dengan ikon dan label, ragu-ragu, kosongkan, sebelumnya/berikutnya, autosave dengan antrean `localStorage` dan banner "belum tersimpan", lanjut setelah refresh, dialog konfirmasi selesai, kirim otomatis saat waktu habis), `/simulasi/[id]/hasil` (skor per subtes, tiga skema ambang batas dengan rincian syarat dan rujukan Lampiran II, pembahasan semua soal dengan saringan).
@@ -30,6 +36,16 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 - T-04: `pnpm content:import [--dry-run]` — impor idempoten (soal baru `perlu_ditinjau`, soal terverifikasi yang berubah kembali ditinjau, soal ditolak tidak ditimpa, bendera diperbarui), subtopik turunan, jabatan, materi & kartu, catatan `import_run`.
 
 ### Diubah
+
+- Hak tabel kini diberikan oleh `pnpm db:hak-akses` (sebagai `migrator`, pemilik tabel); `peran.sql` hanya mengatur schema dan dijalankan sebelum migrasi. Diuji di Neon staging: migrasi, seed, dan impor 150 soal berhasil dengan peran terbatas.
+
+- `pnpm db:migrate` memakai `scripts/migrasi.ts` (menampilkan sebab galat dan saran); `peran.sql` kini punya Bagian A (`GRANT CREATE ON SCHEMA public TO migrator`, sebelum migrasi pertama, wajib di Postgres 15+) dan Bagian B; panduan Neon di `docs/RILIS.md` diperjelas (auto-delete, pooling per peran).
+
+- `pnpm db:lokal` membuat folder `.data/` bila belum ada (sebelumnya gagal ENOENT); skrip CLI (seed, impor, bootstrap admin) menampilkan penyebab galat DB, mis. ECONNREFUSED, beserta saran.
+
+- Tes memakai batch percobaan tetap (`tests/bantuan/konten-uji.ts`) agar penambahan konten tidak mengubah angka uji.
+
+- Keamanan: soal di simulasi yang sedang berjalan tidak lagi muncul/dinilai di latihan (kunci tidak bocor sebelum sesi selesai); Origin tidak valid di API simulasi kini 403.
 
 - Kebijakan privasi versi 2026-12-18: menambahkan laporan soal ke daftar data dan menjelaskan catatan audit admin; pengguna lama diminta menyetujui ulang.
 

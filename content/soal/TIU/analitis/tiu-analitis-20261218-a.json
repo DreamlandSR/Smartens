@@ -1,0 +1,286 @@
+{
+  "batch": "tiu-analitis-20261218-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-18"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf b angka 1) huruf c)",
+  "soal": [
+    {
+      "id": "tiu-analitis-20261218-a-01",
+      "subtes": "TIU",
+      "topik": "analitis",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Lima pegawai, yaitu P, Q, R, S, dan T, duduk berjajar di kursi bernomor 1 sampai 5 dari kiri ke kanan.\n• T duduk di kursi nomor 3.\n• R duduk di kursi nomor 5.\n• Q duduk tepat di sebelah kanan P.\n\nPegawai yang duduk di kursi nomor 4 adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "P"
+        },
+        {
+          "k": "B",
+          "teks": "Q"
+        },
+        {
+          "k": "C",
+          "teks": "R"
+        },
+        {
+          "k": "D",
+          "teks": "S"
+        },
+        {
+          "k": "E",
+          "teks": "T"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Kursi 3 = T dan kursi 5 = R. Kursi kosong: 1, 2, 4.",
+          "P dan Q harus bersebelahan dengan Q di kanan P. Pasangan kursi kosong yang berurutan hanya 1–2, jadi P = 1 dan Q = 2.",
+          "Sisa kursi 4 ditempati S."
+        ],
+        "rumusCepat": null,
+        "trik": "Isi dulu posisi yang sudah pasti, lalu tempatkan pasangan yang harus berdampingan."
+      },
+      "versiSederhana": "Kursi 3 dan 5 sudah terisi. P dan Q harus berdampingan, jadi mereka di kursi 1–2. Kursi 4 tinggal untuk S.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-analitis-20261218-a-02",
+      "subtes": "TIU",
+      "topik": "analitis",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Empat petugas, yaitu Ani, Bayu, Cici, dan Dedi, mendapat giliran piket masing-masing satu hari dari Senin sampai Kamis.\n• Dedi piket hari Senin.\n• Ani tidak piket hari Senin maupun Kamis.\n• Bayu piket tepat sehari setelah Cici.\n\nPetugas yang piket hari Rabu adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Ani"
+        },
+        {
+          "k": "B",
+          "teks": "Cici"
+        },
+        {
+          "k": "C",
+          "teks": "Bayu"
+        },
+        {
+          "k": "D",
+          "teks": "Dedi"
+        },
+        {
+          "k": "E",
+          "teks": "Tidak dapat ditentukan"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Senin = Dedi. Ani hanya bisa Selasa atau Rabu.",
+          "Jika Ani Rabu, sisa hari Selasa dan Kamis tidak berurutan, sehingga Cici–Bayu tidak dapat ditempatkan. Jadi Ani Selasa.",
+          "Cici dan Bayu berurutan pada Rabu–Kamis: Cici Rabu, Bayu Kamis."
+        ],
+        "rumusCepat": null,
+        "trik": "Uji kemungkinan yang sedikit (Ani hanya punya 2 pilihan) untuk menemukan pertentangan."
+      },
+      "versiSederhana": "Dedi Senin, Ani Selasa, lalu Cici Rabu dan Bayu Kamis.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-analitis-20261218-a-03",
+      "subtes": "TIU",
+      "topik": "analitis",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Dalam sebuah tes, diketahui:\n• Nilai Fajar lebih tinggi daripada nilai Gita.\n• Nilai Hana lebih rendah daripada nilai Gita.\n• Nilai Indra lebih tinggi daripada nilai Fajar.\n• Nilai Joko lebih rendah daripada nilai Hana.\n\nPeserta dengan nilai tertinggi ketiga adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Indra"
+        },
+        {
+          "k": "B",
+          "teks": "Fajar"
+        },
+        {
+          "k": "C",
+          "teks": "Hana"
+        },
+        {
+          "k": "D",
+          "teks": "Joko"
+        },
+        {
+          "k": "E",
+          "teks": "Gita"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Susun dari informasi: Indra > Fajar > Gita > Hana > Joko.",
+          "Urutan ketiga dari atas adalah Gita."
+        ],
+        "rumusCepat": null,
+        "trik": "Tulis setiap informasi sebagai tanda '>' lalu gabungkan menjadi satu rantai."
+      },
+      "versiSederhana": "Urutannya Indra, Fajar, Gita, Hana, Joko. Yang ketiga Gita.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-analitis-20261218-a-04",
+      "subtes": "TIU",
+      "topik": "analitis",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Sebuah tim beranggotakan tepat 3 orang akan dipilih dari lima calon: K, L, M, N, dan O.\n• Jika K dipilih, L juga harus dipilih.\n• M dan N tidak boleh dipilih bersama.\n• O harus dipilih.\n\nJika K dipilih, dua anggota tim lainnya adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "L dan M"
+        },
+        {
+          "k": "B",
+          "teks": "M dan O"
+        },
+        {
+          "k": "C",
+          "teks": "L dan O"
+        },
+        {
+          "k": "D",
+          "teks": "N dan O"
+        },
+        {
+          "k": "E",
+          "teks": "L dan N"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "O wajib dipilih. Karena K dipilih, L juga wajib dipilih.",
+          "K, L, dan O sudah tiga orang, sehingga tim lengkap: K, L, O."
+        ],
+        "rumusCepat": null,
+        "trik": "Masukkan dulu anggota yang wajib, lalu periksa sisa kursi."
+      },
+      "versiSederhana": "O wajib ikut, K membawa L, jadi timnya K, L, dan O.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-analitis-20261218-a-05",
+      "subtes": "TIU",
+      "topik": "analitis",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Lima kantor cabang, yaitu Kenari, Lontar, Melati, Nusa, dan Pinang, diaudit satu per satu dalam lima hari berurutan (hari ke-1 sampai ke-5).\n• Kantor Nusa diaudit pada hari ke-3.\n• Kantor Pinang diaudit tepat sehari setelah kantor Lontar.\n• Kantor Melati diaudit sebelum kantor Kenari.\n• Kantor Kenari tidak diaudit pada hari terakhir.\n\nKantor yang diaudit pada hari ke-4 adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Kenari"
+        },
+        {
+          "k": "B",
+          "teks": "Melati"
+        },
+        {
+          "k": "C",
+          "teks": "Lontar"
+        },
+        {
+          "k": "D",
+          "teks": "Nusa"
+        },
+        {
+          "k": "E",
+          "teks": "Pinang"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Hari ke-3 = Nusa. Pasangan Lontar–Pinang harus berurutan: hari 1–2 atau hari 4–5.",
+          "Jika Lontar–Pinang di hari 1–2, maka Melati dan Kenari menempati hari 4–5 dengan Melati sebelum Kenari, sehingga Kenari di hari ke-5. Ini melanggar syarat terakhir.",
+          "Jadi Lontar–Pinang di hari 4–5, dan Melati–Kenari di hari 1–2. Urutan: Melati, Kenari, Nusa, Lontar, Pinang. Hari ke-4 = Lontar."
+        ],
+        "rumusCepat": null,
+        "trik": "Uji dua kemungkinan letak pasangan yang berurutan, lalu coret yang melanggar syarat."
+      },
+      "versiSederhana": "Urutan yang memenuhi semua syarat: Melati, Kenari, Nusa, Lontar, Pinang. Hari keempat kantor Lontar.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "catatan": "Jawaban kantor B (opsi C). Huruf opsi A-E sama dengan nama kantor A-E tetapi urutannya berbeda, sehingga mudah membingungkan; sebaiknya nama kantor diganti (mis. angka atau nama kota).",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-analitis-20261218-a-06",
+      "subtes": "TIU",
+      "topik": "analitis",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Sebanyak 12 peserta rapat dibagi ke tiga ruang: Merah, Biru, dan Hijau. Setiap peserta berada di tepat satu ruang.\n• Ruang Merah berisi lebih banyak peserta daripada ruang Biru.\n• Ruang Biru berisi lebih banyak peserta daripada ruang Hijau.\n• Ruang Hijau berisi 3 peserta.\n\nBanyak peserta di ruang Merah adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "4"
+        },
+        {
+          "k": "B",
+          "teks": "5"
+        },
+        {
+          "k": "C",
+          "teks": "6"
+        },
+        {
+          "k": "D",
+          "teks": "7"
+        },
+        {
+          "k": "E",
+          "teks": "8"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Merah + Biru = 12 − 3 = 9.",
+          "Biru > 3, jadi Biru ≥ 4. Merah > Biru.",
+          "Jika Biru = 4, Merah = 5 (memenuhi). Jika Biru = 5, Merah = 4 (melanggar Merah > Biru). Jadi Merah = 5."
+        ],
+        "rumusCepat": null,
+        "trik": "Hitung sisa total, lalu coba nilai terkecil yang memenuhi urutan."
+      },
+      "versiSederhana": "Merah dan Biru berjumlah 9, Merah harus lebih banyak dan Biru lebih dari 3, jadi Biru 4 dan Merah 5.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-18"
+      }
+    }
+  ]
+}

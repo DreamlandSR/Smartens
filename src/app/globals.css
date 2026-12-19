@@ -163,6 +163,26 @@ body {
 .prosa th {
   background: var(--permukaan-2);
 }
+.prosa h4 {
+  margin-top: 1rem;
+  font-weight: 650;
+}
+.prosa blockquote {
+  margin-top: 0.75rem;
+  border-left: 4px solid var(--utama);
+  background: var(--utama-lembut);
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+}
+.prosa code {
+  background: var(--permukaan-2);
+  border-radius: 0.25rem;
+  padding: 0.05rem 0.3rem;
+  font-size: 0.9em;
+}
+.prosa > :first-child {
+  margin-top: 0;
+}
 
 /* Layar CAT punya bilah timer sendiri yang menempel di atas; header situs tidak ikut menempel
    agar timer tidak tertutup. */

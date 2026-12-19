@@ -1,0 +1,401 @@
+{
+  "batch": "tkp-anti-radikalisme-20261218-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-18"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf c angka 6)",
+  "soal": [
+    {
+      "id": "tkp-anti-radikalisme-20261218-a-01",
+      "subtes": "TKP",
+      "topik": "anti-radikalisme",
+      "kesulitan": "mudah",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Seorang kenalan mengajak Anda bergabung dengan kelompok yang mengajarkan bahwa kelompok lain yang berbeda keyakinan harus dimusuhi. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Menolak dan menjelaskan bahwa perbedaan keyakinan harus dihormati",
+          "bobot": 5
+        },
+        {
+          "k": "B",
+          "teks": "Menolak tanpa penjelasan",
+          "bobot": 4
+        },
+        {
+          "k": "C",
+          "teks": "Ikut sekali untuk mengetahui ajarannya",
+          "bobot": 2
+        },
+        {
+          "k": "D",
+          "teks": "Bergabung karena kenalan itu orang baik",
+          "bobot": 1
+        },
+        {
+          "k": "E",
+          "teks": "Menghindari kenalan tersebut",
+          "bobot": 3
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Anti radikalisme berarti menolak ajakan permusuhan atas dasar keyakinan dan menghormati perbedaan."
+        ],
+        "rumusCepat": null,
+        "trik": "Tolak + luruskan dengan santun berbobot tertinggi.",
+        "alasanBobot": {
+          "A": "Bobot 5: tegas dan meluruskan.",
+          "B": "Bobot 4: tegas, tetapi tidak meluruskan.",
+          "C": "Bobot 2: berisiko terpapar.",
+          "D": "Bobot 1: terpapar paham radikal.",
+          "E": "Bobot 3: menghindar, tetapi tidak meluruskan."
+        }
+      },
+      "versiSederhana": "Tolak ajakannya dan jelaskan bahwa kita harus menghormati keyakinan orang lain.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "catatan": "pemeriksa: terbaik A (bobot 5), terburuk D (bobot 1)",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-anti-radikalisme-20261218-a-02",
+      "subtes": "TKP",
+      "topik": "anti-radikalisme",
+      "kesulitan": "sedang",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Di grup percakapan kantor, seorang rekan membagikan unggahan yang menyebut pemerintah sebagai musuh dan mengajak menolak dasar negara. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Membiarkan karena itu hak berpendapat",
+          "bobot": 1
+        },
+        {
+          "k": "B",
+          "teks": "Menegur rekan dengan santun secara pribadi dan melaporkan unggahan itu kepada pengelola grup atau atasan sesuai ketentuan",
+          "bobot": 5
+        },
+        {
+          "k": "C",
+          "teks": "Membalas dengan kata-kata kasar",
+          "bobot": 2
+        },
+        {
+          "k": "D",
+          "teks": "Menghapus diri dari grup",
+          "bobot": 3
+        },
+        {
+          "k": "E",
+          "teks": "Mengingatkan di grup bahwa unggahan itu tidak pantas",
+          "bobot": 4
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Menolak paham yang bertentangan dengan ideologi bangsa dilakukan dengan cara yang bijak dan sesuai prosedur."
+        ],
+        "rumusCepat": null,
+        "trik": "Tegur santun + lapor sesuai prosedur berbobot tertinggi.",
+        "alasanBobot": {
+          "A": "Bobot 1: membiarkan penyebaran.",
+          "B": "Bobot 5: bijak dan sesuai prosedur.",
+          "C": "Bobot 2: memperkeruh suasana.",
+          "D": "Bobot 3: menghindar.",
+          "E": "Bobot 4: berani, tetapi berpotensi menimbulkan polemik."
+        }
+      },
+      "versiSederhana": "Ingatkan rekannya secara pribadi dan laporkan unggahannya sesuai aturan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "catatan": "pemeriksa: terbaik B (bobot 5), terburuk A (bobot 1); A (membiarkan) vs C (membalas kasar) untuk posisi terbawah bisa diperdebatkan.",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-anti-radikalisme-20261218-a-03",
+      "subtes": "TKP",
+      "topik": "anti-radikalisme",
+      "kesulitan": "sedang",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Seorang tetangga menyampaikan pandangan politik yang sangat berbeda dengan Anda, tetapi tidak bertentangan dengan Pancasila. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Menghormati pandangannya dan berdiskusi dengan santun bila diperlukan",
+          "bobot": 5
+        },
+        {
+          "k": "B",
+          "teks": "Mendengarkan tanpa menanggapi",
+          "bobot": 4
+        },
+        {
+          "k": "C",
+          "teks": "Menghindari tetangga itu",
+          "bobot": 2
+        },
+        {
+          "k": "D",
+          "teks": "Mencoba meyakinkannya agar berpindah pandangan",
+          "bobot": 3
+        },
+        {
+          "k": "E",
+          "teks": "Menyebarkan pandangannya ke tetangga lain agar ia dijauhi",
+          "bobot": 1
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Anti radikalisme mencakup kemampuan menerima perbedaan pandangan yang tidak bertentangan dengan ideologi bangsa."
+        ],
+        "rumusCepat": null,
+        "trik": "Hormati perbedaan dan berdialog santun.",
+        "alasanBobot": {
+          "A": "Bobot 5: menghargai perbedaan dan terbuka berdialog.",
+          "B": "Bobot 4: menghargai, tetapi pasif.",
+          "C": "Bobot 2: menjauhi perbedaan.",
+          "D": "Bobot 3: kurang menghargai.",
+          "E": "Bobot 1: memecah belah."
+        }
+      },
+      "versiSederhana": "Pandangan beda itu wajar; hormati dan diskusikan dengan sopan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "catatan": "pemeriksa: terbaik A (bobot 5), terburuk E (bobot 1)",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-anti-radikalisme-20261218-a-04",
+      "subtes": "TKP",
+      "topik": "anti-radikalisme",
+      "kesulitan": "sulit",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Anda mendapati seorang remaja di lingkungan Anda mulai menarik diri, sering mengakses konten yang membenarkan kekerasan, dan mengatakan bahwa orang yang berbeda keyakinan layak dihukum. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Langsung melaporkannya ke polisi",
+          "bobot": 3
+        },
+        {
+          "k": "B",
+          "teks": "Membiarkan karena itu urusan keluarganya",
+          "bobot": 1
+        },
+        {
+          "k": "C",
+          "teks": "Mengajaknya berbicara dengan empati, melibatkan keluarga, dan berkonsultasi dengan tokoh masyarakat atau pihak berwenang bila diperlukan",
+          "bobot": 5
+        },
+        {
+          "k": "D",
+          "teks": "Memberi tahu orang tuanya",
+          "bobot": 4
+        },
+        {
+          "k": "E",
+          "teks": "Menjauhkan anak-anak lain dari remaja itu",
+          "bobot": 2
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Pencegahan radikalisme dilakukan secara bijak: pendekatan persuasif, melibatkan keluarga, dan pihak berwenang bila diperlukan."
+        ],
+        "rumusCepat": null,
+        "trik": "Pendekatan bertahap dan persuasif berbobot tertinggi.",
+        "alasanBobot": {
+          "A": "Bobot 3: tindakan tegas, tetapi melewatkan pendekatan persuasif.",
+          "B": "Bobot 1: membiarkan.",
+          "C": "Bobot 5: bijak, persuasif, dan melibatkan pihak tepat.",
+          "D": "Bobot 4: tepat, tetapi belum ada pendekatan langsung.",
+          "E": "Bobot 2: mengucilkan sehingga bisa memperburuk keadaan."
+        }
+      },
+      "versiSederhana": "Ajak remaja itu bicara baik-baik, libatkan keluarga, dan minta bantuan tokoh atau pihak berwenang bila perlu.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "catatan": "pemeriksa: terbaik C (bobot 5), terburuk B (bobot 1); D (beri tahu orang tua) vs A (langsung lapor polisi) sulit dibedakan.",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-anti-radikalisme-20261218-a-05",
+      "subtes": "TKP",
+      "topik": "anti-radikalisme",
+      "kesulitan": "mudah",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Sebuah unggahan di media sosial mengajak warga merusak rumah ibadah kelompok tertentu. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Melaporkan melalui fitur pelaporan platform",
+          "bobot": 4
+        },
+        {
+          "k": "B",
+          "teks": "Mengabaikan unggahan itu",
+          "bobot": 2
+        },
+        {
+          "k": "C",
+          "teks": "Membagikan unggahan itu disertai kecaman",
+          "bobot": 3
+        },
+        {
+          "k": "D",
+          "teks": "Ikut berkomentar mendukung",
+          "bobot": 1
+        },
+        {
+          "k": "E",
+          "teks": "Melaporkan unggahan tersebut melalui fitur pelaporan platform dan kanal aduan resmi pemerintah",
+          "bobot": 5
+        }
+      ],
+      "pembahasan": {
+        "langkah": ["Ajakan kekerasan harus dicegah penyebarannya dan dilaporkan."],
+        "rumusCepat": null,
+        "trik": "Laporkan lewat platform dan kanal resmi; jangan ikut menyebarkan.",
+        "alasanBobot": {
+          "A": "Bobot 4: tepat, tetapi kurang lengkap.",
+          "B": "Bobot 2: membiarkan.",
+          "C": "Bobot 3: berniat baik, tetapi ikut menyebarkan.",
+          "D": "Bobot 1: mendukung kekerasan.",
+          "E": "Bobot 5: paling efektif mencegah."
+        }
+      },
+      "versiSederhana": "Jangan disebarkan; laporkan ke platform dan kanal aduan resmi.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "catatan": "pemeriksa: terbaik E (bobot 5), terburuk D (bobot 1); C (membagikan dengan kecaman) ikut menyebarkan konten, dinilai lebih buruk dari B (mengabaikan); bisa diperdebatkan.",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-anti-radikalisme-20261218-a-06",
+      "subtes": "TKP",
+      "topik": "anti-radikalisme",
+      "kesulitan": "sedang",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Dalam sebuah diskusi, peserta lain memaksakan pendapatnya dan menyebut pendapat yang berbeda sebagai sesat. Anda menjadi moderator. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Membiarkan diskusi berjalan apa adanya",
+          "bobot": 1
+        },
+        {
+          "k": "B",
+          "teks": "Menghentikan diskusi",
+          "bobot": 2
+        },
+        {
+          "k": "C",
+          "teks": "Mengingatkan aturan diskusi untuk saling menghormati dan memberi kesempatan yang sama kepada setiap pendapat",
+          "bobot": 5
+        },
+        {
+          "k": "D",
+          "teks": "Mengingatkan peserta tersebut agar lebih tenang",
+          "bobot": 4
+        },
+        {
+          "k": "E",
+          "teks": "Meminta peserta tersebut keluar dari ruangan",
+          "bobot": 3
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Menolak pemaksaan kehendak dilakukan dengan menegakkan aturan yang adil bagi semua pihak."
+        ],
+        "rumusCepat": null,
+        "trik": "Moderator yang baik menegakkan aturan saling menghormati.",
+        "alasanBobot": {
+          "A": "Bobot 1: membiarkan pemaksaan kehendak.",
+          "B": "Bobot 2: menghindari masalah.",
+          "C": "Bobot 5: adil dan menjaga ruang dialog.",
+          "D": "Bobot 4: meredakan, tetapi belum menegakkan aturan.",
+          "E": "Bobot 3: terlalu keras sebelum ada teguran."
+        }
+      },
+      "versiSederhana": "Ingatkan semua peserta untuk saling menghormati dan beri kesempatan bicara yang sama.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "catatan": "pemeriksa: terbaik C (bobot 5), terburuk A (bobot 1); B (menghentikan diskusi) vs E (mengeluarkan peserta) sulit dibedakan.",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-anti-radikalisme-20261218-a-07",
+      "subtes": "TKP",
+      "topik": "anti-radikalisme",
+      "kesulitan": "sulit",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Seorang rekan kerja yang Anda kenal baik mulai sering menyatakan bahwa kekerasan dibenarkan untuk memperjuangkan keyakinannya. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Menjauhinya",
+          "bobot": 2
+        },
+        {
+          "k": "B",
+          "teks": "Mengajaknya berdialog secara pribadi untuk meluruskan pandangannya dan melaporkan kepada atasan atau pihak berwenang sesuai ketentuan bila mengarah ke tindakan",
+          "bobot": 5
+        },
+        {
+          "k": "C",
+          "teks": "Menegurnya di depan rekan lain",
+          "bobot": 3
+        },
+        {
+          "k": "D",
+          "teks": "Membiarkan karena hanya ucapan",
+          "bobot": 1
+        },
+        {
+          "k": "E",
+          "teks": "Mengajaknya berdialog secara pribadi",
+          "bobot": 4
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Mencegah radikalisme membutuhkan kepedulian, dialog, dan pelaporan bila ada indikasi tindakan."
+        ],
+        "rumusCepat": null,
+        "trik": "Dialog + kesiapan melapor sesuai ketentuan berbobot tertinggi.",
+        "alasanBobot": {
+          "A": "Bobot 2: menghindar dan tidak mencegah.",
+          "B": "Bobot 5: persuasif dan antisipatif.",
+          "C": "Bobot 3: berani, tetapi bisa mempermalukan.",
+          "D": "Bobot 1: membiarkan.",
+          "E": "Bobot 4: persuasif, tetapi tanpa langkah antisipasi."
+        }
+      },
+      "versiSederhana": "Ajak ia bicara secara pribadi, dan laporkan bila mulai mengarah ke tindakan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "catatan": "pemeriksa: terbaik B (bobot 5), terburuk D (bobot 1)",
+        "tanggal": "2026-12-18"
+      }
+    }
+  ]
+}

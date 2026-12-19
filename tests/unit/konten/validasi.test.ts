@@ -123,3 +123,45 @@ describe("validasiKonten", () => {
     expect(aturan(dengan, "galat")).toEqual([]);
   });
 });
+
+describe("validasi materi", () => {
+  const materi = (
+    o: Record<string, unknown> = {},
+    path = "content/materi/TIU/deret-angka.json",
+  ) => ({
+    path,
+    data: {
+      subtes: "TIU",
+      topik: "deret-angka",
+      dibuat: { alat: "claude-code", model: "uji", tanggal: "2026-12-19" },
+      ringkasan: "## Konsep\n\nCari **selisih**.",
+      versiSederhana: "Lihat jaraknya.",
+      kartu: [{ id: "kartu-tiu-deret-angka-01", depan: "Aritmetika?", belakang: "Selisih tetap." }],
+      ...o,
+    },
+  });
+  const galatMateri = (m: ReturnType<typeof materi>) =>
+    jalankan([], { materi: [m] }).temuan.map((t) => t.aturan);
+
+  it("materi valid lolos", () => {
+    const lap = jalankan([], { materi: [materi()] });
+    expect(lap.temuan).toEqual([]);
+    expect(lap.materi).toHaveLength(1);
+  });
+  it("HTML mentah di ringkasan, versi sederhana, atau kartu ditolak", () => {
+    expect(galatMateri(materi({ ringkasan: "a<br>b" }))).toEqual(["html-mentah"]);
+    expect(galatMateri(materi({ versiSederhana: "<script>x</script>" }))).toEqual(["html-mentah"]);
+    expect(
+      galatMateri(materi({ kartu: [{ id: "kartu-x-01", depan: "<b>a</b>", belakang: "b" }] })),
+    ).toEqual(["html-mentah"]);
+    expect(jalankan([], { materi: [materi({ ringkasan: "<i>x</i>" })] }).materi).toEqual([]);
+  });
+  it("berkas harus di content/materi/<subtes>/<topik>.json", () => {
+    expect(galatMateri(materi({}, "content/materi/TIU/lain.json"))).toEqual(["lokasi"]);
+  });
+  it("topik tidak ada di kisi-kisi ditolak", () => {
+    expect(
+      galatMateri(materi({ topik: "tidak-ada" }, "content/materi/TIU/tidak-ada.json")),
+    ).toEqual(["topik-tidak-ada"]);
+  });
+});
