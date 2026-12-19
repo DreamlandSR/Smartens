@@ -189,10 +189,11 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-17: Kartu hafalan (Leitner)
 
-- Status: todo · User story: US-11
+- Status: review · User story: US-11
 - Kriteria penerimaan:
-  - [ ] Kotak 1–5 dengan jeda 1/2/4/8/16 hari; tombol "sudah hafal"/"ulangi"; jumlah kartu jatuh tempo di dasbor
-  - [ ] Tes unit Leitner
+  - [x] Kotak 1–5 dengan jeda 1/2/4/8/16 hari; tombol "sudah hafal"/"ulangi"; jumlah kartu jatuh tempo di dasbor
+  - [x] Tes unit Leitner
+- Catatan: "sudah hafal" naik satu kotak (kartu baru → kotak 1) dan jatuh tempo pada 00.00 waktu lokal pengguna setelah jedanya; "ulangi" kembali ke kotak 1 dan muncul lagi di akhir sesi yang sama. Antrean: kartu jatuh tempo terlama dulu, lalu kartu baru, maksimal 20 per muatan. Jumlah jatuh tempo tampil di `/beranda` (dasbor sementara sampai T-19) dan `/belajar`. Ulasan kartu belum dihitung ke `aktivitas_harian`; diputuskan bersama aturan streak di T-19.
 
 ## T-18: Analisis hasil
 
