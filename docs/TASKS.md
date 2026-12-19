@@ -169,7 +169,8 @@ Target R1: ≥ 500 soal terverifikasi.
 - Status: doing
 - User story: semua R1
 - Kriteria penerimaan:
-  - [ ] Repo GitHub + Vercel + Neon `staging`/`main` + peran DB; variabel env diset di Vercel
+  - [x] Repo GitHub + Vercel + Neon `staging` + peran DB; env Preview diset di Vercel (staging jalan dan dicek admin, 19 Des)
+  - [ ] Neon `main` (produksi): `peran.sql`, migrasi, hak akses, seed; env Production di Vercel
   - [x] Skill `review-standar-website` dijalankan; temuan kritis diperbaiki (`docs/REVIEW-R1.md`)
   - [ ] UAT admin di staging (ponsel + laptop); ≥ 500 soal terverifikasi
   - [ ] Checklist Fase 6 (HTTPS, header, privasi, backup, rollback); deploy produksi setelah persetujuan eksplisit

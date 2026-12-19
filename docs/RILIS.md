@@ -94,9 +94,10 @@ commit. Simpan hanya di `.env.local` (komputer Anda) dan pengaturan Vercel.
 - [x] `robots.txt` (hanya halaman publik) dan `sitemap.xml`
 - [x] Halaman 404 dan galat berbahasa Indonesia, tanpa detail teknis
 - [x] README, CHANGELOG, panduan ini
-- [ ] Neon `staging`/`main` + peran DB; env Vercel diset (admin)
+- [x] Neon `staging` + peran DB; env Preview Vercel diset; staging berjalan (19 Des)
+- [ ] Neon `main` + peran DB; env Production Vercel diset (admin)
 - [ ] Cadangan (PITR aktif + branch cadangan pra-rilis) dan rencana rollback dicoba di staging
-- [ ] Migrasi diuji di staging
+- [x] Migrasi diuji di staging
 - [ ] UAT ponsel + laptop lulus; ≥ 500 soal terverifikasi
 - [ ] Pemantauan: Vercel → Logs (galat server ditandai kode rujukan `digest` di halaman galat).
       Opsional: Vercel Web Analytics (tanpa cookie) — bila diaktifkan, tambahkan ke kebijakan privasi.
