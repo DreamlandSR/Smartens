@@ -28,6 +28,17 @@ export type SubtesLatihan = (typeof SUBTES_LATIHAN)[number];
 
 const tampilDiLatihan = and(ne(soal.status, "ditolak"), ne(soal.tipe, "figural"));
 
+/**
+ * Soal yang sedang dipakai di simulasi BERJALAN milik pengguna tidak boleh muncul/dinilai di
+ * latihan, karena latihan membuka kunci dan pembahasan (aturan: kunci simulasi tidak dikirim
+ * sebelum sesi selesai).
+ */
+const bukanSoalSimulasiBerjalan = (userId: string) =>
+  sql`not exists (
+    select 1 from sesi_simulasi ss
+    where ss.user_id = ${userId} and ss.status = 'berjalan' and "soal"."id" = any(ss.soal_ids)
+  )`;
+
 /** Daftar topik resmi per subtes beserta jumlah soal tersedia dan yang sudah pernah dijawab. */
 export async function daftarTopikLatihan(db: Db, aktor: Aktor) {
   const daftar = await db
@@ -83,7 +94,11 @@ export async function soalLatihanBerikutnya(
   input: z.input<typeof permintaanSoal>,
 ) {
   const p = permintaanSoal.parse(input);
-  const syarat = [tampilDiLatihan, eq(soal.topikId, p.topikId)];
+  const syarat = [
+    tampilDiLatihan,
+    eq(soal.topikId, p.topikId),
+    bukanSoalSimulasiBerjalan(aktor.id),
+  ];
   if (p.kesulitan) syarat.push(eq(soal.kesulitan, p.kesulitan));
   const kandidat = await db
     .select({
@@ -137,7 +152,7 @@ export async function jawabLatihan(
       versiSederhana: soal.versiSederhana,
     })
     .from(soal)
-    .where(and(eq(soal.id, soalId), tampilDiLatihan));
+    .where(and(eq(soal.id, soalId), tampilDiLatihan, bukanSoalSimulasiBerjalan(aktor.id)));
   if (!s) throw new Error("Soal tidak tersedia");
   const skor = skorJawaban(s, pilihan);
   const [u] = await db.select({ zona: user.timezone }).from(user).where(eq(user.id, aktor.id));

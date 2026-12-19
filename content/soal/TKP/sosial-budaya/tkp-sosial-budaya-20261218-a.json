@@ -1,0 +1,345 @@
+{
+  "batch": "tkp-sosial-budaya-20261218-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-18"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf c angka 3)",
+  "soal": [
+    {
+      "id": "tkp-sosial-budaya-20261218-a-01",
+      "subtes": "TKP",
+      "topik": "sosial-budaya",
+      "kesulitan": "mudah",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Di kantor Anda ada rekan yang menjalankan ibadah dengan tata cara yang berbeda dari Anda. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Menghormati dan tidak mengganggu waktu ibadahnya",
+          "bobot": 4
+        },
+        {
+          "k": "B",
+          "teks": "Menghormati, serta ikut membantu menyesuaikan jadwal rapat agar ia dapat beribadah dengan nyaman",
+          "bobot": 5
+        },
+        {
+          "k": "C",
+          "teks": "Tidak peduli selama pekerjaan tetap selesai",
+          "bobot": 3
+        },
+        {
+          "k": "D",
+          "teks": "Menanyakan alasan tata cara ibadahnya berbeda di depan rekan lain",
+          "bobot": 2
+        },
+        {
+          "k": "E",
+          "teks": "Mengajaknya mengikuti tata cara ibadah Anda",
+          "bobot": 1
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Sosial budaya menilai penghargaan terhadap keragaman dan upaya membangun hubungan yang harmonis."
+        ],
+        "rumusCepat": null,
+        "trik": "Bobot tertinggi: menghormati + memberi dukungan nyata.",
+        "alasanBobot": {
+          "A": "Bobot 4: menghormati.",
+          "B": "Bobot 5: menghormati dan aktif mendukung.",
+          "C": "Bobot 3: netral, tetapi kurang peduli.",
+          "D": "Bobot 2: berpotensi membuat rekan tidak nyaman.",
+          "E": "Bobot 1: memaksakan keyakinan."
+        }
+      },
+      "versiSederhana": "Hormati cara ibadah rekan dan bantu supaya ia nyaman beribadah.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "catatan": "pemeriksa: terbaik B (bobot 5), terburuk E (bobot 1)",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-sosial-budaya-20261218-a-02",
+      "subtes": "TKP",
+      "topik": "sosial-budaya",
+      "kesulitan": "sedang",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Dalam acara kantor, beberapa rekan membuat lelucon yang menyinggung kebiasaan suku tertentu. Salah satu rekan dari suku tersebut terlihat tidak nyaman. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Ikut tertawa agar suasana tetap cair",
+          "bobot": 1
+        },
+        {
+          "k": "B",
+          "teks": "Diam saja karena hanya lelucon",
+          "bobot": 2
+        },
+        {
+          "k": "C",
+          "teks": "Mengalihkan pembicaraan ke topik lain",
+          "bobot": 3
+        },
+        {
+          "k": "D",
+          "teks": "Menegur dengan sopan bahwa lelucon itu bisa menyinggung, lalu menemui rekan yang tersinggung",
+          "bobot": 5
+        },
+        {
+          "k": "E",
+          "teks": "Menegur rekan yang membuat lelucon secara pribadi setelah acara",
+          "bobot": 4
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Menghargai keragaman berarti tidak membiarkan perilaku yang merendahkan kelompok lain."
+        ],
+        "rumusCepat": null,
+        "trik": "Opsi terbaik bertindak segera dengan cara santun dan memperhatikan pihak yang dirugikan.",
+        "alasanBobot": {
+          "A": "Bobot 1: ikut merendahkan.",
+          "B": "Bobot 2: membiarkan.",
+          "C": "Bobot 3: meredakan, tetapi tidak menegur.",
+          "D": "Bobot 5: tegas, santun, dan peduli pada korban.",
+          "E": "Bobot 4: tepat, tetapi terlambat dan mengabaikan rekan yang tersinggung."
+        }
+      },
+      "versiSederhana": "Ingatkan dengan sopan bahwa leluconnya menyinggung, dan temani rekan yang merasa tidak nyaman.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "catatan": "pemeriksa: terbaik D (bobot 5), terburuk A (bobot 1)",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-sosial-budaya-20261218-a-03",
+      "subtes": "TKP",
+      "topik": "sosial-budaya",
+      "kesulitan": "sedang",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Anda ditempatkan di daerah yang bahasa daerahnya tidak Anda pahami. Banyak warga lebih nyaman berbicara dalam bahasa daerah. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Meminta warga selalu menggunakan bahasa Indonesia",
+          "bobot": 2
+        },
+        {
+          "k": "B",
+          "teks": "Mempelajari ungkapan sehari-hari bahasa setempat dan meminta bantuan rekan lokal saat diperlukan",
+          "bobot": 5
+        },
+        {
+          "k": "C",
+          "teks": "Meminta rekan lokal melayani warga yang berbahasa daerah",
+          "bobot": 3
+        },
+        {
+          "k": "D",
+          "teks": "Menghindari berinteraksi dengan warga di luar urusan kantor",
+          "bobot": 1
+        },
+        {
+          "k": "E",
+          "teks": "Meminta bantuan rekan lokal untuk menerjemahkan bila perlu",
+          "bobot": 4
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Adaptasi terhadap budaya setempat menunjukkan penghargaan terhadap keragaman dan membangun hubungan positif."
+        ],
+        "rumusCepat": null,
+        "trik": "Kemauan belajar budaya setempat bernilai tinggi.",
+        "alasanBobot": {
+          "A": "Bobot 2: kaku dan kurang menghargai budaya setempat.",
+          "B": "Bobot 5: beradaptasi aktif dan membangun kedekatan.",
+          "C": "Bobot 3: melempar tugas.",
+          "D": "Bobot 1: menutup diri.",
+          "E": "Bobot 4: solutif, tetapi belum beradaptasi."
+        }
+      },
+      "versiSederhana": "Belajar sedikit-sedikit bahasa daerahnya dan minta bantuan rekan lokal bila perlu.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "catatan": "pemeriksa: terbaik B (bobot 5), terburuk D (bobot 1)",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-sosial-budaya-20261218-a-04",
+      "subtes": "TKP",
+      "topik": "sosial-budaya",
+      "kesulitan": "sulit",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Anda memimpin sebuah tim yang anggotanya berasal dari berbagai latar belakang. Dua anggota sering berselisih karena perbedaan cara berkomunikasi yang dipengaruhi budaya masing-masing. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Memisahkan keduanya dalam tugas yang berbeda",
+          "bobot": 3
+        },
+        {
+          "k": "B",
+          "teks": "Membiarkan karena perbedaan budaya memang sulit diubah",
+          "bobot": 1
+        },
+        {
+          "k": "C",
+          "teks": "Menegur keduanya agar lebih profesional",
+          "bobot": 2
+        },
+        {
+          "k": "D",
+          "teks": "Mengajak keduanya berdiskusi untuk saling memahami gaya komunikasi masing-masing dan menyepakati cara kerja bersama",
+          "bobot": 5
+        },
+        {
+          "k": "E",
+          "teks": "Memberikan pemahaman kepada tim tentang pentingnya menghargai perbedaan",
+          "bobot": 4
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Pemimpin yang baik membangun saling pengertian di tengah keragaman, bukan menghindari perbedaan."
+        ],
+        "rumusCepat": null,
+        "trik": "Pilih opsi yang menjembatani perbedaan dan menghasilkan kesepakatan konkret.",
+        "alasanBobot": {
+          "A": "Bobot 3: menghindari masalah, bukan menyelesaikannya.",
+          "B": "Bobot 1: membiarkan konflik.",
+          "C": "Bobot 2: tidak menyentuh akar masalah.",
+          "D": "Bobot 5: membangun saling pengertian dan kesepakatan kerja.",
+          "E": "Bobot 4: baik, tetapi umum dan tidak langsung menyelesaikan konflik."
+        }
+      },
+      "versiSederhana": "Ajak keduanya bicara supaya saling paham cara komunikasi masing-masing.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "catatan": "pemeriksa: terbaik D (bobot 5), terburuk B (bobot 1)",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-sosial-budaya-20261218-a-05",
+      "subtes": "TKP",
+      "topik": "sosial-budaya",
+      "kesulitan": "mudah",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Warga desa tempat Anda bertugas mengadakan gotong royong membersihkan lingkungan pada hari libur. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Ikut serta dan membantu sesuai kemampuan",
+          "bobot": 5
+        },
+        {
+          "k": "B",
+          "teks": "Ikut serta bila tidak ada acara lain",
+          "bobot": 4
+        },
+        {
+          "k": "C",
+          "teks": "Menyumbang makanan tanpa ikut bekerja",
+          "bobot": 3
+        },
+        {
+          "k": "D",
+          "teks": "Tidak ikut karena hari libur adalah waktu pribadi",
+          "bobot": 2
+        },
+        {
+          "k": "E",
+          "teks": "Menganggap kegiatan itu tidak berkaitan dengan tugas Anda",
+          "bobot": 1
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Ikut dalam kegiatan masyarakat setempat membangun hubungan sosial yang positif."
+        ],
+        "rumusCepat": null,
+        "trik": "Keterlibatan langsung dalam kegiatan masyarakat berbobot tertinggi.",
+        "alasanBobot": {
+          "A": "Bobot 5: terlibat langsung dan membaur.",
+          "B": "Bobot 4: positif, tetapi bersyarat.",
+          "C": "Bobot 3: peduli, tetapi tidak membaur.",
+          "D": "Bobot 2: kurang peduli pada lingkungan sosial.",
+          "E": "Bobot 1: menutup diri dari masyarakat."
+        }
+      },
+      "versiSederhana": "Ikut gotong royong bersama warga.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "catatan": "pemeriksa: terbaik A (bobot 5), terburuk E (bobot 1); D dan E hampir setara.",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-sosial-budaya-20261218-a-06",
+      "subtes": "TKP",
+      "topik": "sosial-budaya",
+      "kesulitan": "sedang",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Rekan kerja Anda berasal dari daerah dengan kebiasaan makan yang berbeda, sehingga ia tidak dapat menyantap sebagian hidangan dalam acara kantor. Sikap Anda sebagai panitia ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Menyediakan pilihan hidangan yang dapat dinikmati semua peserta setelah menanyakan kebutuhan mereka",
+          "bobot": 5
+        },
+        {
+          "k": "B",
+          "teks": "Membiarkannya membawa makanan sendiri",
+          "bobot": 2
+        },
+        {
+          "k": "C",
+          "teks": "Menyediakan hidangan seperti biasa karena sudah tradisi kantor",
+          "bobot": 1
+        },
+        {
+          "k": "D",
+          "teks": "Meminta maaf karena hidangan tidak sesuai",
+          "bobot": 3
+        },
+        {
+          "k": "E",
+          "teks": "Menyediakan satu menu tambahan khusus untuknya",
+          "bobot": 4
+        }
+      ],
+      "pembahasan": {
+        "langkah": ["Menghargai keragaman tampak dari upaya membuat semua orang merasa diterima."],
+        "rumusCepat": null,
+        "trik": "Bobot tertinggi: inklusif dan berbasis kebutuhan semua peserta.",
+        "alasanBobot": {
+          "A": "Bobot 5: inklusif dan menghargai keragaman.",
+          "B": "Bobot 2: kurang peduli.",
+          "C": "Bobot 1: mengabaikan keragaman.",
+          "D": "Bobot 3: sopan, tetapi tanpa solusi.",
+          "E": "Bobot 4: peduli, tetapi berpotensi membuatnya merasa dibedakan."
+        }
+      },
+      "versiSederhana": "Tanyakan kebutuhan semua orang supaya hidangannya bisa dinikmati bersama.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "catatan": "pemeriksa: terbaik A (bobot 5), terburuk C (bobot 1)",
+        "tanggal": "2026-12-18"
+      }
+    }
+  ]
+}

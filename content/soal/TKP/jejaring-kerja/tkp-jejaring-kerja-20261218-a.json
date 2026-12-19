@@ -1,0 +1,399 @@
+{
+  "batch": "tkp-jejaring-kerja-20261218-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-18"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf c angka 2)",
+  "soal": [
+    {
+      "id": "tkp-jejaring-kerja-20261218-a-01",
+      "subtes": "TKP",
+      "topik": "jejaring-kerja",
+      "kesulitan": "mudah",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Anda baru dipindahkan ke unit kerja baru dan belum mengenal rekan-rekan di sana. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Menunggu rekan-rekan menyapa Anda lebih dulu",
+          "bobot": 2
+        },
+        {
+          "k": "B",
+          "teks": "Fokus bekerja dan berinteraksi seperlunya saja",
+          "bobot": 3
+        },
+        {
+          "k": "C",
+          "teks": "Memperkenalkan diri, mempelajari peran setiap rekan, dan menawarkan bantuan bila diperlukan",
+          "bobot": 5
+        },
+        {
+          "k": "D",
+          "teks": "Memperkenalkan diri kepada atasan dan rekan satu ruangan",
+          "bobot": 4
+        },
+        {
+          "k": "E",
+          "teks": "Hanya berinteraksi dengan rekan yang berasal dari unit lama",
+          "bobot": 1
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Jejaring kerja dimulai dengan inisiatif membangun hubungan dan memahami peran orang lain."
+        ],
+        "rumusCepat": null,
+        "trik": "Bobot tertinggi: inisiatif + memahami peran orang lain + siap berkontribusi.",
+        "alasanBobot": {
+          "A": "Bobot 2: pasif.",
+          "B": "Bobot 3: kurang membangun jejaring.",
+          "C": "Bobot 5: proaktif membangun hubungan kerja yang produktif.",
+          "D": "Bobot 4: baik, tetapi masih terbatas.",
+          "E": "Bobot 1: menutup diri dari lingkungan baru."
+        }
+      },
+      "versiSederhana": "Perkenalkan diri dan kenali tugas tiap rekan supaya mudah bekerja sama.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "catatan": "pemeriksa: terbaik C (bobot 5), terburuk E (bobot 1)",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-jejaring-kerja-20261218-a-02",
+      "subtes": "TKP",
+      "topik": "jejaring-kerja",
+      "kesulitan": "sedang",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Unit Anda memerlukan data dari instansi lain untuk menyusun laporan, tetapi Anda tidak mengenal pegawai di instansi tersebut. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Meminta atasan yang mengurus seluruh permintaan data",
+          "bobot": 2
+        },
+        {
+          "k": "B",
+          "teks": "Mengirim surat resmi permintaan data lalu menunggu balasan",
+          "bobot": 4
+        },
+        {
+          "k": "C",
+          "teks": "Mengirim surat resmi, kemudian menghubungi kontak yang tepat di instansi itu untuk menjelaskan kebutuhan data dan menyepakati waktu",
+          "bobot": 5
+        },
+        {
+          "k": "D",
+          "teks": "Menyusun laporan dengan data yang ada saja",
+          "bobot": 1
+        },
+        {
+          "k": "E",
+          "teks": "Menanyakan kepada rekan siapa yang mungkin mengenal pegawai di instansi itu",
+          "bobot": 3
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Jejaring kerja eksternal dibangun melalui jalur resmi yang dilengkapi komunikasi langsung yang baik."
+        ],
+        "rumusCepat": null,
+        "trik": "Gabungan jalur resmi + komunikasi aktif biasanya berbobot tertinggi.",
+        "alasanBobot": {
+          "A": "Bobot 2: menyerahkan tanggung jawab ke atasan.",
+          "B": "Bobot 4: benar secara prosedur, tetapi pasif.",
+          "C": "Bobot 5: resmi sekaligus membangun hubungan kerja langsung.",
+          "D": "Bobot 1: kualitas laporan dikorbankan.",
+          "E": "Bobot 3: berusaha mencari jalur, tetapi belum bertindak."
+        }
+      },
+      "versiSederhana": "Kirim surat resmi, lalu hubungi orangnya langsung untuk menjelaskan kebutuhan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "catatan": "pemeriksa: terbaik C (bobot 5), terburuk D (bobot 1); B (surat resmi lalu menunggu) vs E (mencari kenalan lewat rekan) sulit dibedakan untuk aspek jejaring.",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-jejaring-kerja-20261218-a-03",
+      "subtes": "TKP",
+      "topik": "jejaring-kerja",
+      "kesulitan": "sedang",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Dalam rapat tim, usulan Anda ditolak dan tim memilih usulan rekan lain. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Mengerjakan usulan Anda sendiri secara terpisah",
+          "bobot": 1
+        },
+        {
+          "k": "B",
+          "teks": "Menerima keputusan, tetapi tidak terlalu terlibat",
+          "bobot": 2
+        },
+        {
+          "k": "C",
+          "teks": "Meminta rapat diulang agar usulan Anda dipertimbangkan kembali",
+          "bobot": 3
+        },
+        {
+          "k": "D",
+          "teks": "Menjalankan keputusan sambil mencatat kekurangan untuk dibahas pada evaluasi",
+          "bobot": 4
+        },
+        {
+          "k": "E",
+          "teks": "Mendukung keputusan tim dan bekerja sungguh-sungguh menjalankan usulan rekan tersebut",
+          "bobot": 5
+        }
+      ],
+      "pembahasan": {
+        "langkah": ["Kolaborasi menuntut kesediaan mendukung keputusan bersama."],
+        "rumusCepat": null,
+        "trik": "Setelah keputusan bersama diambil, opsi terbaik adalah berkomitmen penuh menjalankannya.",
+        "alasanBobot": {
+          "A": "Bobot 1: merusak kerja tim.",
+          "B": "Bobot 2: tidak berkontribusi optimal.",
+          "C": "Bobot 3: kurang menghargai keputusan bersama.",
+          "D": "Bobot 4: mendukung, tetapi kurang sepenuh hati.",
+          "E": "Bobot 5: mendukung kerja sama sepenuhnya."
+        }
+      },
+      "versiSederhana": "Usulan kita ditolak tidak apa-apa; dukung keputusan tim dengan sungguh-sungguh.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "catatan": "pemeriksa: terbaik E (bobot 5), terburuk A (bobot 1); D (jalankan sambil catat kekurangan untuk evaluasi) bisa dianggap setara atau lebih baik dari E.",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-jejaring-kerja-20261218-a-04",
+      "subtes": "TKP",
+      "topik": "jejaring-kerja",
+      "kesulitan": "sedang",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Seorang rekan dari bidang lain meminta bantuan Anda memahami aplikasi yang biasa Anda gunakan, padahal pekerjaan Anda sendiri cukup banyak. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Menolak karena pekerjaan Anda sedang banyak",
+          "bobot": 1
+        },
+        {
+          "k": "B",
+          "teks": "Memberikan buku petunjuk aplikasi agar ia belajar sendiri",
+          "bobot": 3
+        },
+        {
+          "k": "C",
+          "teks": "Membantu sebentar lalu memintanya bertanya kepada orang lain",
+          "bobot": 2
+        },
+        {
+          "k": "D",
+          "teks": "Menyepakati waktu yang sesuai untuk membantunya dan memberikan bahan panduan",
+          "bobot": 5
+        },
+        {
+          "k": "E",
+          "teks": "Membantunya saat itu juga meskipun pekerjaan Anda tertunda",
+          "bobot": 4
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Jejaring kerja tumbuh dari kesediaan berbagi pengetahuan tanpa mengabaikan tanggung jawab sendiri."
+        ],
+        "rumusCepat": null,
+        "trik": "Cari opsi yang membantu orang lain sekaligus tetap mengelola tanggung jawab sendiri.",
+        "alasanBobot": {
+          "A": "Bobot 1: menutup peluang kerja sama.",
+          "B": "Bobot 3: membantu, tetapi minim.",
+          "C": "Bobot 2: membantu setengah hati.",
+          "D": "Bobot 5: seimbang antara membantu dan menjaga pekerjaan sendiri.",
+          "E": "Bobot 4: sangat membantu, tetapi mengorbankan tugas utama."
+        }
+      },
+      "versiSederhana": "Bantu rekan di waktu yang disepakati supaya pekerjaan sendiri tetap beres.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "catatan": "pemeriksa: terbaik D (bobot 5), terburuk A (bobot 1); E (bantu saat itu, tugas sendiri tertunda) vs C sulit dibedakan.",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-jejaring-kerja-20261218-a-05",
+      "subtes": "TKP",
+      "topik": "jejaring-kerja",
+      "kesulitan": "sulit",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Dua unit yang Anda koordinasikan dalam sebuah program saling menyalahkan karena kegiatan terlambat. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Melaporkan kedua unit kepada pimpinan",
+          "bobot": 2
+        },
+        {
+          "k": "B",
+          "teks": "Mempertemukan kedua unit untuk memetakan hambatan, menyepakati pembagian tugas, dan jadwal yang baru",
+          "bobot": 5
+        },
+        {
+          "k": "C",
+          "teks": "Menentukan unit yang salah lalu memintanya memperbaiki",
+          "bobot": 3
+        },
+        {
+          "k": "D",
+          "teks": "Mengambil alih sebagian tugas agar kegiatan cepat selesai",
+          "bobot": 4
+        },
+        {
+          "k": "E",
+          "teks": "Membiarkan mereka menyelesaikan masalahnya sendiri",
+          "bobot": 1
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Sebagai koordinator, Anda perlu menjaga kolaborasi dan mendorong peran aktif semua pihak."
+        ],
+        "rumusCepat": null,
+        "trik": "Untuk konflik antarpihak, opsi terbaik mempertemukan dan membuat kesepakatan bersama.",
+        "alasanBobot": {
+          "A": "Bobot 2: menghindari peran koordinasi.",
+          "B": "Bobot 5: memulihkan kolaborasi dan menyelesaikan akar masalah.",
+          "C": "Bobot 3: cenderung menyalahkan, tidak membangun kerja sama.",
+          "D": "Bobot 4: mempercepat kegiatan, tetapi masalah koordinasi tidak selesai.",
+          "E": "Bobot 1: mengabaikan tanggung jawab koordinasi."
+        }
+      },
+      "versiSederhana": "Ajak kedua unit duduk bersama, cari hambatannya, lalu sepakati tugas dan jadwal baru.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "catatan": "pemeriksa: terbaik B (bobot 5), terburuk E (bobot 1); Urutan tengah D/A/C sulit dibedakan.",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-jejaring-kerja-20261218-a-06",
+      "subtes": "TKP",
+      "topik": "jejaring-kerja",
+      "kesulitan": "sulit",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Instansi Anda diajak bermitra dengan komunitas warga untuk program kebersihan sungai, tetapi sebagian anggota komunitas skeptis terhadap pemerintah. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Menjalankan program tanpa melibatkan komunitas yang skeptis",
+          "bobot": 1
+        },
+        {
+          "k": "B",
+          "teks": "Meminta tokoh masyarakat meyakinkan komunitas",
+          "bobot": 4
+        },
+        {
+          "k": "C",
+          "teks": "Menunda program sampai semua anggota komunitas setuju",
+          "bobot": 2
+        },
+        {
+          "k": "D",
+          "teks": "Menjelaskan manfaat program melalui sosialisasi resmi",
+          "bobot": 3
+        },
+        {
+          "k": "E",
+          "teks": "Mendengarkan kekhawatiran komunitas, melibatkan mereka dalam perencanaan, dan menyepakati peran masing-masing",
+          "bobot": 5
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Kolaborasi eksternal yang baik mendorong peran aktif semua pihak, termasuk yang awalnya ragu."
+        ],
+        "rumusCepat": null,
+        "trik": "Melibatkan sejak perencanaan biasanya lebih kuat daripada sekadar sosialisasi satu arah.",
+        "alasanBobot": {
+          "A": "Bobot 1: kehilangan mitra penting.",
+          "B": "Bobot 4: efektif, tetapi belum membangun hubungan langsung.",
+          "C": "Bobot 2: terlalu pasif.",
+          "D": "Bobot 3: komunikasi satu arah.",
+          "E": "Bobot 5: membangun kepercayaan dan rasa memiliki."
+        }
+      },
+      "versiSederhana": "Dengarkan dulu kekhawatiran warga, lalu ajak mereka ikut merencanakan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "catatan": "pemeriksa: terbaik E (bobot 5), terburuk A (bobot 1)",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-jejaring-kerja-20261218-a-07",
+      "subtes": "TKP",
+      "topik": "jejaring-kerja",
+      "kesulitan": "mudah",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Anda menemukan bahwa unit lain sedang mengerjakan program yang mirip dengan program unit Anda. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Mempercepat program unit Anda agar lebih dulu selesai",
+          "bobot": 1
+        },
+        {
+          "k": "B",
+          "teks": "Menghubungi unit tersebut untuk berbagi informasi dan menjajaki kerja sama agar tidak terjadi tumpang tindih",
+          "bobot": 5
+        },
+        {
+          "k": "C",
+          "teks": "Melaporkan kepada atasan bahwa ada program yang mirip",
+          "bobot": 4
+        },
+        {
+          "k": "D",
+          "teks": "Tetap menjalankan program masing-masing",
+          "bobot": 2
+        },
+        {
+          "k": "E",
+          "teks": "Meminta bahan dari unit tersebut untuk dipakai di program Anda",
+          "bobot": 3
+        }
+      ],
+      "pembahasan": {
+        "langkah": ["Jejaring kerja internal mencegah duplikasi dan menghemat sumber daya."],
+        "rumusCepat": null,
+        "trik": "Kolaborasi lebih baik daripada persaingan antarunit.",
+        "alasanBobot": {
+          "A": "Bobot 1: bersaing, bukan bekerja sama.",
+          "B": "Bobot 5: kolaboratif dan efisien.",
+          "C": "Bobot 4: tepat, tetapi belum berinisiatif menjalin kerja sama.",
+          "D": "Bobot 2: berpotensi memboroskan sumber daya.",
+          "E": "Bobot 3: sepihak dan kurang setara."
+        }
+      },
+      "versiSederhana": "Hubungi unit itu supaya bisa bekerja sama, bukan mengerjakan hal yang sama dua kali.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "catatan": "pemeriksa: terbaik B (bobot 5), terburuk A (bobot 1)",
+        "tanggal": "2026-12-18"
+      }
+    }
+  ]
+}

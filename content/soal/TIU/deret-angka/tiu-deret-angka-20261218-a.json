@@ -1,0 +1,302 @@
+{
+  "batch": "tiu-deret-angka-20261218-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-18"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf b angka 2) huruf b)",
+  "soal": [
+    {
+      "id": "tiu-deret-angka-20261218-a-01",
+      "subtes": "TIU",
+      "topik": "deret-angka",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "2, 5, 8, 11, 14, ...\nBilangan berikutnya adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "17"
+        },
+        {
+          "k": "B",
+          "teks": "16"
+        },
+        {
+          "k": "C",
+          "teks": "18"
+        },
+        {
+          "k": "D",
+          "teks": "19"
+        },
+        {
+          "k": "E",
+          "teks": "20"
+        }
+      ],
+      "kunci": "A",
+      "hitung": {
+        "jenis": "deret",
+        "suku": [2, 5, 8, 11, 14],
+        "aturan": "x+3"
+      },
+      "pembahasan": {
+        "langkah": ["Selisih setiap suku tetap +3.", "14 + 3 = 17."],
+        "rumusCepat": "uₙ = uₙ₋₁ + 3.",
+        "trik": "Hitung selisih antarsuku terlebih dahulu."
+      },
+      "versiSederhana": "Setiap angka bertambah 3, jadi setelah 14 adalah 17.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-deret-angka-20261218-a-02",
+      "subtes": "TIU",
+      "topik": "deret-angka",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "2, 3, 5, 9, 17, ...\nBilangan berikutnya adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "25"
+        },
+        {
+          "k": "B",
+          "teks": "31"
+        },
+        {
+          "k": "C",
+          "teks": "32"
+        },
+        {
+          "k": "D",
+          "teks": "33"
+        },
+        {
+          "k": "E",
+          "teks": "34"
+        }
+      ],
+      "kunci": "D",
+      "hitung": {
+        "jenis": "deret",
+        "suku": [2, 3, 5, 9, 17],
+        "aturan": "2*x-1"
+      },
+      "pembahasan": {
+        "langkah": [
+          "Selisih: 1, 2, 4, 8 → berlipat dua, selisih berikutnya 16.",
+          "17 + 16 = 33. Pola setara: suku berikutnya = 2 × suku sebelumnya − 1."
+        ],
+        "rumusCepat": "uₙ = 2uₙ₋₁ − 1.",
+        "trik": "Selisih yang berlipat dua menandakan pola ×2 dengan koreksi konstanta."
+      },
+      "versiSederhana": "Selisihnya dobel terus (1, 2, 4, 8, 16), jadi 17 + 16 = 33.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-deret-angka-20261218-a-03",
+      "subtes": "TIU",
+      "topik": "deret-angka",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "10, 15, 13, 18, 16, 21, ...\nBilangan berikutnya adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "19"
+        },
+        {
+          "k": "B",
+          "teks": "23"
+        },
+        {
+          "k": "C",
+          "teks": "24"
+        },
+        {
+          "k": "D",
+          "teks": "26"
+        },
+        {
+          "k": "E",
+          "teks": "18"
+        }
+      ],
+      "kunci": "A",
+      "hitung": {
+        "jenis": "deret",
+        "suku": [10, 15, 13, 18, 16, 21],
+        "aturan": ["x+5", "x-2"]
+      },
+      "pembahasan": {
+        "langkah": [
+          "Pola bergantian: +5, −2, +5, −2, +5, ...",
+          "Setelah 21 giliran −2: 21 − 2 = 19."
+        ],
+        "rumusCepat": "Dua aturan bergantian: +5 lalu −2.",
+        "trik": "Jika deret naik-turun, periksa apakah ada dua aturan yang bergantian."
+      },
+      "versiSederhana": "Polanya tambah 5, kurang 2, terus berulang. Setelah 21 dikurang 2 = 19.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-deret-angka-20261218-a-04",
+      "subtes": "TIU",
+      "topik": "deret-angka",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "2, 6, 12, 20, 30, ...\nBilangan berikutnya adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "42"
+        },
+        {
+          "k": "B",
+          "teks": "40"
+        },
+        {
+          "k": "C",
+          "teks": "44"
+        },
+        {
+          "k": "D",
+          "teks": "36"
+        },
+        {
+          "k": "E",
+          "teks": "48"
+        }
+      ],
+      "kunci": "A",
+      "hitung": {
+        "jenis": "deret",
+        "suku": [2, 6, 12, 20, 30],
+        "aturan": "n*(n+1)"
+      },
+      "pembahasan": {
+        "langkah": [
+          "Selisih: 4, 6, 8, 10 → selisih berikutnya 12. 30 + 12 = 42.",
+          "Pola setara: suku ke-n = n × (n + 1): 1×2, 2×3, 3×4, 4×5, 5×6, lalu 6×7 = 42."
+        ],
+        "rumusCepat": "uₙ = n(n + 1).",
+        "trik": "Selisih yang naik tetap (+2) menandakan pola kuadrat; coba bentuk n × (n + 1)."
+      },
+      "versiSederhana": "Selisihnya naik 2 terus (4, 6, 8, 10, 12), jadi 30 + 12 = 42.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-deret-angka-20261218-a-05",
+      "subtes": "TIU",
+      "topik": "deret-angka",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "1, 2, 6, 24, 120, ...\nBilangan berikutnya adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "240"
+        },
+        {
+          "k": "B",
+          "teks": "360"
+        },
+        {
+          "k": "C",
+          "teks": "600"
+        },
+        {
+          "k": "D",
+          "teks": "720"
+        },
+        {
+          "k": "E",
+          "teks": "840"
+        }
+      ],
+      "kunci": "D",
+      "hitung": {
+        "jenis": "deret",
+        "suku": [1, 2, 6, 24, 120],
+        "aturan": "x*n"
+      },
+      "pembahasan": {
+        "langkah": ["Rasio antarsuku: ×2, ×3, ×4, ×5 → pengali bertambah 1.", "120 × 6 = 720."],
+        "rumusCepat": "uₙ = uₙ₋₁ × n (faktorial).",
+        "trik": "Jika suku naik sangat cepat, periksa rasio (bagi suku dengan suku sebelumnya)."
+      },
+      "versiSederhana": "Dikali 2, dikali 3, dikali 4, dikali 5, jadi berikutnya dikali 6: 720.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tiu-deret-angka-20261218-a-06",
+      "subtes": "TIU",
+      "topik": "deret-angka",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "100, 95, 85, 70, 50, ...\nBilangan berikutnya adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "20"
+        },
+        {
+          "k": "B",
+          "teks": "25"
+        },
+        {
+          "k": "C",
+          "teks": "30"
+        },
+        {
+          "k": "D",
+          "teks": "35"
+        },
+        {
+          "k": "E",
+          "teks": "40"
+        }
+      ],
+      "kunci": "B",
+      "hitung": {
+        "jenis": "deret",
+        "suku": [100, 95, 85, 70, 50],
+        "aturan": "x-5*(n-1)"
+      },
+      "pembahasan": {
+        "langkah": ["Selisih: −5, −10, −15, −20 → pengurang bertambah 5.", "50 − 25 = 25."],
+        "rumusCepat": "uₙ = uₙ₋₁ − 5(n − 1).",
+        "trik": "Tuliskan selisih di bawah deret; pola sering muncul pada baris selisih."
+      },
+      "versiSederhana": "Pengurangnya makin besar 5 setiap langkah, jadi 50 − 25 = 25.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-18"
+      }
+    }
+  ]
+}

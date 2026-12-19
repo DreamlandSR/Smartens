@@ -2,6 +2,7 @@ import "server-only";
 import { ZodError } from "zod";
 import { getDb } from "@/db/client";
 import { hostLokal } from "@/db/sambung";
+import { asalSama } from "@/lib/keamanan/asal";
 import type { Pengguna } from "./akses";
 import { ambilPengguna } from "./sesi";
 import { GalatSimulasi, type OpsiUji } from "./simulasi";
@@ -19,8 +20,7 @@ export async function tanganiApi(
   status = 200,
 ) {
   if (req.method !== "GET") {
-    const asal = req.headers.get("origin");
-    if (!asal || new URL(asal).host !== new URL(req.url).host)
+    if (!asalSama(req.headers.get("origin"), req.url))
       return json(403, { galat: "asal-tidak-sah", pesan: "Permintaan ditolak" });
   }
   const p = await ambilPengguna();

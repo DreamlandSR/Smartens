@@ -1,0 +1,401 @@
+{
+  "batch": "tkp-pelayanan-publik-20261218-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-18"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf c angka 1)",
+  "soal": [
+    {
+      "id": "tkp-pelayanan-publik-20261218-a-01",
+      "subtes": "TKP",
+      "topik": "pelayanan-publik",
+      "kesulitan": "mudah",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Seorang pemohon datang ke loket Anda lima menit sebelum jam layanan berakhir dengan berkas yang hampir lengkap. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Memintanya datang lagi besok karena jam layanan hampir habis",
+          "bobot": 2
+        },
+        {
+          "k": "B",
+          "teks": "Melayaninya sambil mengingatkan agar lain kali datang lebih awal",
+          "bobot": 4
+        },
+        {
+          "k": "C",
+          "teks": "Menerima berkas tanpa memeriksanya agar cepat selesai",
+          "bobot": 3
+        },
+        {
+          "k": "D",
+          "teks": "Menutup loket lebih awal karena antrean sudah sepi",
+          "bobot": 1
+        },
+        {
+          "k": "E",
+          "teks": "Melayaninya dengan ramah, memeriksa berkas, dan menjelaskan kekurangan yang perlu dilengkapi",
+          "bobot": 5
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Pelayanan publik menuntut sikap ramah, cekatan, dan tuntas selama jam layanan masih berlaku."
+        ],
+        "rumusCepat": null,
+        "trik": "Selama masih dalam jam layanan, opsi terbaik adalah melayani secara tuntas dan informatif.",
+        "alasanBobot": {
+          "A": "Bobot 2: menolak padahal jam layanan masih berlaku.",
+          "B": "Bobot 4: tetap melayani, tetapi kurang empatik dan tidak menjelaskan kekurangan berkas.",
+          "C": "Bobot 3: cepat, tetapi tidak teliti dan bisa merugikan pemohon.",
+          "D": "Bobot 1: melanggar jam layanan dan merugikan warga.",
+          "E": "Bobot 5: ramah, cekatan, dan membantu pemohon menyelesaikan urusannya."
+        }
+      },
+      "versiSederhana": "Selama loket masih buka, layani dengan ramah dan bantu sampai jelas.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "catatan": "pemeriksa: terbaik E (bobot 5), terburuk D (bobot 1); C (terima tanpa periksa) vs A (minta datang besok) sulit dibedakan.",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-pelayanan-publik-20261218-a-02",
+      "subtes": "TKP",
+      "topik": "pelayanan-publik",
+      "kesulitan": "sedang",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Anda menerima keluhan bahwa informasi persyaratan layanan di situs web instansi berbeda dengan yang diminta petugas loket. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Meminta pelapor mengikuti saja persyaratan dari petugas loket",
+          "bobot": 2
+        },
+        {
+          "k": "B",
+          "teks": "Menyampaikan bahwa pengelolaan situs web bukan tugas Anda",
+          "bobot": 1
+        },
+        {
+          "k": "C",
+          "teks": "Melaporkan perbedaan itu kepada pengelola situs dan atasan agar informasi diseragamkan, sambil membantu pelapor dengan persyaratan yang berlaku",
+          "bobot": 5
+        },
+        {
+          "k": "D",
+          "teks": "Mencatat keluhan dan menunggu ada keluhan serupa sebelum melapor",
+          "bobot": 3
+        },
+        {
+          "k": "E",
+          "teks": "Menjelaskan persyaratan yang benar kepada pelapor",
+          "bobot": 4
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Pelayanan publik bukan hanya menyelesaikan kasus saat ini, tetapi juga memperbaiki kualitas layanan secara berkelanjutan."
+        ],
+        "rumusCepat": null,
+        "trik": "Bobot tertinggi biasanya menyelesaikan masalah pelapor DAN memperbaiki akar masalah layanan.",
+        "alasanBobot": {
+          "A": "Bobot 2: pelapor dibiarkan bingung dan akar masalah tidak diperbaiki.",
+          "B": "Bobot 1: melempar tanggung jawab.",
+          "C": "Bobot 5: menolong pelapor sekaligus memperbaiki sumber masalah.",
+          "D": "Bobot 3: ada niat mencatat, tetapi menunda perbaikan.",
+          "E": "Bobot 4: membantu pelapor, tetapi informasi yang salah tetap beredar."
+        }
+      },
+      "versiSederhana": "Bantu warga yang mengeluh, lalu laporkan supaya informasinya diperbaiki.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "catatan": "pemeriksa: terbaik C (bobot 5), terburuk B (bobot 1); A vs D sulit dibedakan.",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-pelayanan-publik-20261218-a-03",
+      "subtes": "TKP",
+      "topik": "pelayanan-publik",
+      "kesulitan": "sedang",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Seorang warga yang sedang emosi membentak Anda karena berkasnya belum selesai melewati waktu yang dijanjikan. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Mendengarkan dengan tenang, meminta maaf atas keterlambatan, lalu mengecek status berkas dan memberi kepastian waktu",
+          "bobot": 5
+        },
+        {
+          "k": "B",
+          "teks": "Membalas dengan nada tinggi agar warga itu sadar sikapnya salah",
+          "bobot": 1
+        },
+        {
+          "k": "C",
+          "teks": "Meminta petugas keamanan menemaninya keluar",
+          "bobot": 2
+        },
+        {
+          "k": "D",
+          "teks": "Menjelaskan bahwa keterlambatan terjadi karena banyaknya berkas",
+          "bobot": 3
+        },
+        {
+          "k": "E",
+          "teks": "Menenangkannya lalu mencatat keluhannya untuk disampaikan ke atasan",
+          "bobot": 4
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Pelayan publik tetap ramah dan tenang meski menghadapi warga yang emosi, lalu memberi solusi nyata."
+        ],
+        "rumusCepat": null,
+        "trik": "Untuk warga yang marah: dengarkan, akui masalah, beri solusi konkret.",
+        "alasanBobot": {
+          "A": "Bobot 5: tenang, empatik, dan memberi kepastian penyelesaian.",
+          "B": "Bobot 1: memperburuk situasi dan tidak profesional.",
+          "C": "Bobot 2: berlebihan untuk warga yang hanya emosi, tanpa solusi.",
+          "D": "Bobot 3: memberi alasan tanpa solusi.",
+          "E": "Bobot 4: sudah menenangkan, tetapi belum memberi kepastian penyelesaian."
+        }
+      },
+      "versiSederhana": "Tetap tenang, minta maaf, cek berkasnya, lalu beri kepastian kapan selesai.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "catatan": "pemeriksa: terbaik A (bobot 5), terburuk B (bobot 1)",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-pelayanan-publik-20261218-a-04",
+      "subtes": "TKP",
+      "topik": "pelayanan-publik",
+      "kesulitan": "mudah",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Seorang pemohon menawarkan uang tambahan agar berkasnya diproses lebih dulu daripada antrean. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Menerima uang itu karena tidak ada yang dirugikan",
+          "bobot": 1
+        },
+        {
+          "k": "B",
+          "teks": "Menolak lalu mengarahkannya ke layanan percepatan resmi bila memang tersedia",
+          "bobot": 4
+        },
+        {
+          "k": "C",
+          "teks": "Menolak uangnya, tetapi tetap mendahulukan berkasnya",
+          "bobot": 2
+        },
+        {
+          "k": "D",
+          "teks": "Menolak dan langsung menegurnya dengan keras di depan pemohon lain",
+          "bobot": 3
+        },
+        {
+          "k": "E",
+          "teks": "Menolak dengan sopan dan menjelaskan bahwa semua berkas diproses sesuai urutan dan standar waktu layanan",
+          "bobot": 5
+        }
+      ],
+      "pembahasan": {
+        "langkah": ["Pelayanan publik harus adil, tanpa pamrih, dan bebas pungutan liar."],
+        "rumusCepat": null,
+        "trik": "Tolak pemberian, layani setara, dan jelaskan prosedur resmi.",
+        "alasanBobot": {
+          "A": "Bobot 1: termasuk pungutan liar.",
+          "B": "Bobot 4: benar, tetapi kurang menjelaskan prinsip antrean yang adil.",
+          "C": "Bobot 2: tetap tidak adil bagi pemohon lain.",
+          "D": "Bobot 3: tegas, tetapi mempermalukan pemohon.",
+          "E": "Bobot 5: adil, tegas, dan informatif."
+        }
+      },
+      "versiSederhana": "Tolak uangnya dengan sopan; semua warga dilayani sesuai urutan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "catatan": "pemeriksa: terbaik E (bobot 5), terburuk A (bobot 1); B dan E sangat mirip; B menambah arahan ke layanan resmi sehingga bisa dianggap terbaik.",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-pelayanan-publik-20261218-a-05",
+      "subtes": "TKP",
+      "topik": "pelayanan-publik",
+      "kesulitan": "sedang",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Anda melihat banyak warga lanjut usia kesulitan menggunakan mesin antrean digital di kantor Anda. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Membiarkan karena petunjuk penggunaan sudah ditempel di mesin",
+          "bobot": 1
+        },
+        {
+          "k": "B",
+          "teks": "Membantu warga yang meminta tolong saja",
+          "bobot": 3
+        },
+        {
+          "k": "C",
+          "teks": "Membantu mereka dan mengusulkan kepada atasan agar disediakan petugas pendamping atau jalur khusus",
+          "bobot": 5
+        },
+        {
+          "k": "D",
+          "teks": "Meminta warga lanjut usia datang bersama keluarga",
+          "bobot": 2
+        },
+        {
+          "k": "E",
+          "teks": "Membantu setiap warga lanjut usia yang terlihat kesulitan",
+          "bobot": 4
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Pelayanan publik yang baik memperhatikan kelompok rentan dan berupaya memperbaiki layanan."
+        ],
+        "rumusCepat": null,
+        "trik": "Opsi terbaik: menolong sekarang + mengusulkan perbaikan sistem.",
+        "alasanBobot": {
+          "A": "Bobot 1: mengabaikan kebutuhan kelompok rentan.",
+          "B": "Bobot 3: reaktif; hanya menolong bila diminta.",
+          "C": "Bobot 5: proaktif menolong dan memperbaiki layanan untuk jangka panjang.",
+          "D": "Bobot 2: membebani warga.",
+          "E": "Bobot 4: proaktif menolong, tetapi belum memperbaiki sistem."
+        }
+      },
+      "versiSederhana": "Bantu orang tua yang kesulitan, lalu usulkan pendamping supaya ke depan lebih mudah.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "catatan": "pemeriksa: terbaik C (bobot 5), terburuk A (bobot 1)",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-pelayanan-publik-20261218-a-06",
+      "subtes": "TKP",
+      "topik": "pelayanan-publik",
+      "kesulitan": "sulit",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Anda bertugas di loket informasi. Seorang warga menanyakan layanan yang ternyata menjadi kewenangan instansi lain. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Menyampaikan bahwa layanan itu bukan urusan kantor Anda",
+          "bobot": 1
+        },
+        {
+          "k": "B",
+          "teks": "Menyarankannya mencari informasi di internet",
+          "bobot": 2
+        },
+        {
+          "k": "C",
+          "teks": "Memberi tahu nama instansi yang berwenang",
+          "bobot": 3
+        },
+        {
+          "k": "D",
+          "teks": "Memberi tahu instansi yang berwenang beserta alamat, kontak, dan persyaratan umum yang Anda ketahui",
+          "bobot": 5
+        },
+        {
+          "k": "E",
+          "teks": "Memberi tahu instansi yang berwenang dan alamatnya",
+          "bobot": 4
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Meski bukan kewenangan, pelayan publik tetap membantu warga mendapatkan informasi yang tepat dan lengkap."
+        ],
+        "rumusCepat": null,
+        "trik": "Semakin lengkap dan bermanfaat informasi yang diberikan, semakin tinggi bobotnya.",
+        "alasanBobot": {
+          "A": "Bobot 1: tidak membantu sama sekali.",
+          "B": "Bobot 2: membantu sangat minim.",
+          "C": "Bobot 3: membantu sebagian.",
+          "D": "Bobot 5: paling lengkap dan memudahkan warga.",
+          "E": "Bobot 4: cukup membantu, tetapi kurang lengkap."
+        }
+      },
+      "versiSederhana": "Bukan urusan kantor kita pun, tetap bantu tunjukkan ke mana harus pergi selengkap mungkin.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "catatan": "pemeriksa: terbaik D (bobot 5), terburuk A (bobot 1)",
+        "tanggal": "2026-12-18"
+      }
+    },
+    {
+      "id": "tkp-pelayanan-publik-20261218-a-07",
+      "subtes": "TKP",
+      "topik": "pelayanan-publik",
+      "kesulitan": "sulit",
+      "tipe": "tkp_berbobot",
+      "pertanyaan": "Survei kepuasan menunjukkan nilai layanan unit Anda turun karena waktu tunggu yang lama. Anda bukan pimpinan unit. Sikap Anda ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Menunggu pimpinan menentukan langkah perbaikan",
+          "bobot": 3
+        },
+        {
+          "k": "B",
+          "teks": "Mempercepat penyelesaian tugas Anda sendiri dengan tetap teliti",
+          "bobot": 4
+        },
+        {
+          "k": "C",
+          "teks": "Bekerja lebih cepat dari biasanya tanpa memperhatikan ketelitian",
+          "bobot": 1
+        },
+        {
+          "k": "D",
+          "teks": "Menganggap hasil survei tidak mewakili kenyataan",
+          "bobot": 2
+        },
+        {
+          "k": "E",
+          "teks": "Menganalisis penyebab antrean pada bagian tugas Anda, lalu mengusulkan perbaikan konkret kepada pimpinan",
+          "bobot": 5
+        }
+      ],
+      "pembahasan": {
+        "langkah": [
+          "Upaya memperbaiki kualitas pelayanan secara berkelanjutan dapat dilakukan oleh setiap pegawai sesuai perannya."
+        ],
+        "rumusCepat": null,
+        "trik": "Pilih opsi yang proaktif, berbasis data, dan dalam kewenangan Anda.",
+        "alasanBobot": {
+          "A": "Bobot 3: pasif.",
+          "B": "Bobot 4: positif, tetapi belum menyentuh perbaikan sistem.",
+          "C": "Bobot 1: niat baik, tetapi berisiko menurunkan mutu layanan.",
+          "D": "Bobot 2: menyangkal masalah.",
+          "E": "Bobot 5: proaktif, berbasis analisis, dan tetap menghormati kewenangan pimpinan."
+        }
+      },
+      "versiSederhana": "Cari tahu kenapa antrean lama di bagian Anda, lalu usulkan perbaikannya ke atasan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "catatan": "pemeriksa: terbaik E (bobot 5), terburuk C (bobot 1); Posisi bawah A/D/C sulit dibedakan.",
+        "tanggal": "2026-12-18"
+      }
+    }
+  ]
+}
