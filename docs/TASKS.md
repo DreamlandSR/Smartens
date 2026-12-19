@@ -180,11 +180,12 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-16: Materi — `/buat-materi`, impor, halaman belajar
 
-- Status: todo · User story: US-11, US-12
+- Status: review · User story: US-11, US-12
 - Kriteria penerimaan:
-  - [ ] Perintah `/buat-materi`; skema + impor materi dan kartu
-  - [ ] `/belajar/[subtes]/[topik]`: ringkasan, versi sederhana, tautan ke latihan topik
-  - [ ] Markdown dirender tanpa HTML mentah
+  - [x] Perintah `/buat-materi`; skema + impor materi dan kartu
+  - [x] `/belajar/[subtes]/[topik]`: ringkasan, versi sederhana, tautan ke latihan topik
+  - [x] Markdown dirender tanpa HTML mentah
+- Catatan: pengurai Markdown sendiri (subset: judul, paragraf, daftar, kutipan, tabel, tebal/miring/kode) menghasilkan pohon data yang dirender sebagai elemen React, jadi tidak ada `dangerouslySetInnerHTML`; `content:validate` juga menolak tag HTML. Materi `draf` tetap tampil berlabel; admin menyetujuinya di `/admin/materi` (kartu ikut disetujui). Tampilan kartu hafalan menyusul di T-17. Satu materi contoh: TIU deret angka.
 
 ## T-17: Kartu hafalan (Leitner)
 

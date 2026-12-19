@@ -6,6 +6,8 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 
 ### Ditambahkan
 
+- T-16: mode belajar `/belajar` dan `/belajar/[subtes]/[topik]` (ringkasan materi, "versi lebih sederhana", tautan ke latihan topik, label materi belum ditinjau), `/admin/materi` (setujui materi beserta kartunya, tercatat di `audit_log`), perintah `/buat-materi`, pengurai Markdown terbatas yang dirender tanpa HTML (`lib/tampilan/markdown`), validator menolak HTML mentah dan lokasi berkas materi yang salah; materi contoh TIU deret angka (10 kartu).
+
 - Konten putaran 1: 120 soal baru (TWK 40, TIU 40 non-figural, TKP 40), semua lolos `/periksa-soal`; status awal `perlu_ditinjau`. Topik silogisme, penalaran induktif, dan analitis kini terisi.
 
 - T-15: halaman 404/galat berbahasa Indonesia, `robots.txt` (hanya halaman publik) dan `sitemap.xml`, tes header keamanan; `docs/REVIEW-R1.md` dan panduan rilis `docs/RILIS.md`.

@@ -63,6 +63,8 @@ Website tidak memanggil AI. Soal dibuat dengan Claude Code memakai langganan adm
 
 Aturan isi (orisinal, acuan Kepmen 674/2026, tanpa menyalin soal buku/bimbel/ujian) ada di `.claude/commands/buat-soal.md`.
 
+Materi belajar: `/buat-materi <TWK|TIU|TKP> <slug-topik> [jumlah-kartu]` menulis `content/materi/<subtes>/<topik>.json` (ringkasan, versi sederhana, kartu hafalan; Markdown tanpa HTML). Setelah `pnpm content:import`, materi berstatus **draf** sampai disetujui di `/admin/materi`.
+
 ## Struktur
 
 ```

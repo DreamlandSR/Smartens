@@ -4,6 +4,7 @@
  */
 import type { z } from "zod";
 import { periksaHitung } from "./hitung";
+import { adaHtmlMentah } from "@/lib/tampilan/markdown";
 import { AMBANG_TOLAK, cariMirip } from "./kemiripan";
 import {
   batchSoalSchema,
@@ -196,6 +197,25 @@ export function validasiKonten(input: {
       continue;
     }
     topikMateri.add(k);
+    const lokasi = `content/materi/${r.data.subtes}/${r.data.topik}.json`;
+    if (b.path.replaceAll("\\", "/") !== lokasi)
+      galat(b.path, "lokasi", `berkas materi harus berada di ${lokasi}`);
+    const teksMd: [string, string][] = [
+      ["ringkasan", r.data.ringkasan],
+      ["versiSederhana", r.data.versiSederhana],
+      ...r.data.kartu.flatMap((c): [string, string][] => [
+        [`kartu ${c.id} (depan)`, c.depan],
+        [`kartu ${c.id} (belakang)`, c.belakang],
+      ]),
+    ];
+    let html = false;
+    for (const [medan, teks] of teksMd) {
+      if (adaHtmlMentah(teks)) {
+        galat(b.path, "html-mentah", `${medan} memuat tag HTML; pakai Markdown saja`);
+        html = true;
+      }
+    }
+    if (html) continue;
     for (const kartu of r.data.kartu) {
       if (idTerpakai.has(kartu.id))
         galat(b.path, "id-ganda", "ID kartu bentrok dengan ID lain", kartu.id);

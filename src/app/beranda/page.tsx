@@ -24,6 +24,12 @@ export default async function HalamanBeranda() {
           Mulai latihan
         </Link>
         <Link
+          href="/belajar"
+          className="border-garis hover:bg-permukaan-2 inline-flex min-h-11 items-center rounded-lg border px-4 font-medium"
+        >
+          Baca materi
+        </Link>
+        <Link
           href="/ganti-sandi"
           className="border-garis hover:bg-permukaan-2 inline-flex min-h-11 items-center rounded-lg border px-4 font-medium"
         >
