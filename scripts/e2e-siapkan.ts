@@ -70,7 +70,20 @@ async function main() {
         .update(user)
         .set({ role: "admin", consentVersion: VERSI_PERSETUJUAN, consentAt: new Date() })
         .where(eq(user.id, r.user.id));
-      await db.insert(inviteCode).values({ code: E2E.undangan, maxUses: 50, createdBy: r.user.id });
+      await db
+        .insert(inviteCode)
+        .values({ code: E2E.undangan, maxUses: 100, createdBy: r.user.id });
+      const adminKonten = await auth.api.signUpEmail({
+        body: {
+          name: E2E.adminKonten.nama,
+          email: E2E.adminKonten.email,
+          password: E2E.adminKonten.sandi,
+        },
+      });
+      await db
+        .update(user)
+        .set({ role: "admin", consentVersion: VERSI_PERSETUJUAN, consentAt: new Date() })
+        .where(eq(user.id, adminKonten.user.id));
       // Peserta dengan persetujuan versi lama (uji persetujuan ulang).
       const lama = await auth.api.signUpEmail({
         body: { name: "Peserta Lama", email: E2E.lama.email, password: E2E.lama.sandi },
