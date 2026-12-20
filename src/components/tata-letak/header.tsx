@@ -7,7 +7,10 @@ import { PilihTema } from "./pilih-tema";
 
 type Tautan = { href: string; label: string };
 
-/** Menu bertambah seiring fitur selesai (latihan, belajar, simulasi, hasil, SKB). */
+/**
+ * Menu bertambah seiring fitur selesai. "Tentang" untuk pengguna yang masuk cukup di footer agar
+ * menu desktop muat satu baris (lg ke atas; di bawahnya memakai menu lipat).
+ */
 function daftarTautan(p: Pengguna | null): Tautan[] {
   if (!p) return [{ href: "/tentang", label: "Tentang" }];
   const t: Tautan[] = [
@@ -15,8 +18,8 @@ function daftarTautan(p: Pengguna | null): Tautan[] {
     { href: "/belajar", label: "Belajar" },
     { href: "/latihan", label: "Latihan" },
     { href: "/simulasi", label: "Simulasi" },
+    { href: "/analisis", label: "Analisis" },
     { href: "/akun", label: "Akun" },
-    { href: "/tentang", label: "Tentang" },
   ];
   if (p.role === "admin") t.push({ href: "/admin", label: "Admin" });
   return t;
@@ -68,20 +71,20 @@ export function Header({ pengguna, tema }: { pengguna: Pengguna | null; tema: Te
         <Logo />
 
         {/* Desktop */}
-        <nav aria-label="Utama" className="hidden items-center gap-1 md:flex">
+        <nav aria-label="Utama" className="hidden items-center gap-1 lg:flex">
           {tautan.map((t) => (
             <Link key={t.href} href={t.href} className={kelasTautan}>
               {t.label}
             </Link>
           ))}
         </nav>
-        <div className="hidden items-center gap-2 md:flex">
+        <div className="hidden items-center gap-2 lg:flex">
           <PilihTema tema={tema} />
           <TombolAkun pengguna={pengguna} />
         </div>
 
         {/* Seluler (360 px): menu lipat tanpa JavaScript */}
-        <details className="group md:hidden">
+        <details className="group lg:hidden">
           <summary className="border-garis inline-flex min-h-11 cursor-pointer list-none items-center gap-2 rounded-lg border px-3 font-medium [&::-webkit-details-marker]:hidden">
             <svg
               viewBox="0 0 24 24"

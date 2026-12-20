@@ -40,7 +40,7 @@ Versi diperiksa di npm pada 17-12-2026; dikunci di `pnpm-lock.yaml` pada T-01.
 | Tailwind CSS                      | 4.3          | Tema terang/gelap memakai variabel CSS                                                                           |
 | shadcn/ui (Radix)                 | terbaru      | Komponen aksesibel; kodenya disalin ke repo                                                                      |
 | next-themes                       | terbaru      | Mode terang/gelap tanpa kedipan                                                                                  |
-| Recharts                          | 3.11         | Grafik perkembangan                                                                                              |
+| (tanpa pustaka grafik)            | —            | Grafik SVG dirender di server (`components/grafik`); Recharts tidak dipakai karena CSP melarang `style` inline   |
 | Drizzle ORM / drizzle-kit         | 0.45 / 0.31  | Skema bertipe, migrasi SQL yang di-commit                                                                        |
 | @neondatabase/serverless          | 1.2          | Driver Neon untuk serverless                                                                                     |
 | Better Auth (+ plugin admin)      | 1.7          | Email + kata sandi (hash scrypt), sesi DB, batasan laju DB, peran, setel kata sandi oleh admin                   |

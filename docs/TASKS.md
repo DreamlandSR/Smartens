@@ -197,10 +197,11 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-18: Analisis hasil
 
-- Status: todo · User story: US-13
+- Status: review · User story: US-13
 - Kriteria penerimaan:
-  - [ ] Grafik skor per subtes per simulasi (dengan garis ambang batas umum), aksesibel (tabel alternatif)
-  - [ ] 5 topik terlemah (minimal 5 jawaban, 30 hari terakhir) + tombol latihan
+  - [x] Grafik skor per subtes per simulasi (dengan garis ambang batas umum), aksesibel (tabel alternatif)
+  - [x] 5 topik terlemah (minimal 5 jawaban, 30 hari terakhir) + tombol latihan
+- Catatan: grafik SVG buatan sendiri yang dirender di server (bukan Recharts), karena CSP produksi melarang atribut `style` inline yang dipakai pustaka grafik. Tiga grafik kecil (TWK/TIU/TKP) dengan sumbu-y masing-masing; ambang batas umum diambil dari skor tersimpan tiap sesi (snapshot), digambar putus-putus dan berlabel; teks alternatif ringkas + tabel. Kelemahan dihitung per **topik** (bukan subtopik, karena kebanyakan soal belum bersubtopik dan latihan berjalan per topik) dari jawaban latihan + simulasi selesai; persentase skor (TKP: bobot/5); jawaban kosong di simulasi tidak dihitung.
 
 ## T-19: Dasbor, streak, lencana
 
