@@ -5,10 +5,11 @@
  */
 import { and, asc, eq, isNull, lte, or, sql, type SQL } from "drizzle-orm";
 import { z } from "zod";
-import { kartu, topik, ulasanKartu, user } from "@/db/schema";
+import { kartu, topik, ulasanKartu } from "@/db/schema";
 import type { Db } from "@/db/types";
 import { jadwalUlas } from "@/lib/belajar/leitner";
 import type { Pengguna } from "./akses";
+import { catatAktivitas, zonaPengguna } from "./aktivitas";
 
 type Aktor = Pick<Pengguna, "id">;
 export const BATAS_ANTREAN = 20;
@@ -83,15 +84,18 @@ export async function ulasKartu(
   const { kartuId, hasil } = inputUlas.parse(input);
   const [k] = await db.select({ id: kartu.id }).from(kartu).where(eq(kartu.id, kartuId));
   if (!k) throw new Error("Kartu tidak ditemukan");
-  const [u] = await db.select({ zona: user.timezone }).from(user).where(eq(user.id, aktor.id));
+  const zona = await zonaPengguna(db, aktor.id);
   const [lama] = await db
     .select({ kotak: ulasanKartu.kotak })
     .from(ulasanKartu)
     .where(and(eq(ulasanKartu.userId, aktor.id), eq(ulasanKartu.kartuId, kartuId)));
-  const jadwal = jadwalUlas(lama?.kotak ?? null, hasil, sekarang, u?.zona ?? "Asia/Jakarta");
-  await db
-    .insert(ulasanKartu)
-    .values({ userId: aktor.id, kartuId, ...jadwal })
-    .onConflictDoUpdate({ target: [ulasanKartu.userId, ulasanKartu.kartuId], set: jadwal });
+  const jadwal = jadwalUlas(lama?.kotak ?? null, hasil, sekarang, zona);
+  await db.transaction(async (tx) => {
+    await tx
+      .insert(ulasanKartu)
+      .values({ userId: aktor.id, kartuId, ...jadwal })
+      .onConflictDoUpdate({ target: [ulasanKartu.userId, ulasanKartu.kartuId], set: jadwal });
+    await catatAktivitas(tx, aktor.id, sekarang, 1, zona);
+  });
   return jadwal;
 }
