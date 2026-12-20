@@ -21,6 +21,7 @@ export const RUTE_TERLINDUNG = [
   "/latihan",
   "/belajar",
   "/simulasi",
+  "/analisis",
   "/hasil",
   "/skb",
   "/akun",
