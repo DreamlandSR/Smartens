@@ -30,6 +30,7 @@ import type { SnapshotSeleksi } from "@/lib/penilaian/snapshot";
 import { buatAcak } from "@/lib/simulasi/acak";
 import { pilihSoalSimulasi, type HasilPemilihan } from "@/lib/simulasi/pilih-soal";
 import type { Pengguna } from "./akses";
+import { catatAktivitas } from "./aktivitas";
 import { ambilSnapshotSeleksi } from "./pengaturan";
 
 type Aktor = Pick<Pengguna, "id">;
@@ -408,6 +409,8 @@ export async function selesaikanSimulasi(db: Db, aktor: Aktor, id: string, sekar
       .update(sesiSimulasi)
       .set({ status: "selesai", selesaiPada, skor })
       .where(eq(sesiSimulasi.id, s.id));
+    // Streak: jumlah soal yang dijawab, pada tanggal sesi selesai (bukan saat hasil dibuka).
+    await catatAktivitas(tx, aktor.id, selesaiPada, dinilai.filter((d) => d.pilihan).length);
     return { skor, sudahSelesai: false };
   });
 }

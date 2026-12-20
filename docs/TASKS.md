@@ -205,10 +205,11 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-19: Dasbor, streak, lencana
 
-- Status: todo · User story: US-14
+- Status: review · User story: US-14
 - Kriteria penerimaan:
-  - [ ] Progres per subtes, streak sesuai zona waktu pengguna, minimal 8 lencana (simulasi pertama, lolos ambang batas umum, streak 7/30 hari, 100/500 soal, semua topik dicoba, …)
-  - [ ] Tes unit streak lintas zona waktu
+  - [x] Progres per subtes, streak sesuai zona waktu pengguna, minimal 8 lencana (simulasi pertama, lolos ambang batas umum, streak 7/30 hari, 100/500 soal, semua topik dicoba, …)
+  - [x] Tes unit streak lintas zona waktu
+- Catatan: dasbor memakai rute `/beranda` yang sudah ada (tujuan setelah masuk), bukan `/dasbor`. Hari aktif = menjawab soal latihan, menyelesaikan simulasi (dicatat pada tanggal sesi selesai), atau mengulas kartu (keputusan pemilik, 20 Des). Streak belum putus selama hari ini atau kemarin aktif. 10 lencana di `lib/belajar/lencana.ts`; disimpan saat dasbor dibuka dan tidak dicabut. "Semua topik" = semua topik SKD yang sudah punya soal.
 
 ## T-20: TIU figural
 

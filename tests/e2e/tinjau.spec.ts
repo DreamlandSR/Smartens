@@ -12,6 +12,11 @@ async function masukAdmin(page: Page) {
   await expect(page).toHaveURL(/\/beranda$/);
 }
 
+/** Pintasan keyboard baru aktif setelah hidrasi; tunggu penandanya sebelum menekan tombol. */
+async function pintasanSiap(page: Page) {
+  await expect(page.locator("html")).toHaveAttribute("data-pintasan-tinjau", "siap");
+}
+
 async function axe(page: Page) {
   const h = await new AxeBuilder({ page })
     .withTags(["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"])
@@ -39,6 +44,7 @@ test("tinjauan: filter, pintasan keyboard, setujui, tolak, edit", async ({ page,
 
   // J/K navigasi
   const pertama = await aktif(page).textContent();
+  await pintasanSiap(page);
   await page.keyboard.press("j");
   await expect(aktif(page)).not.toHaveText(pertama!);
   await page.keyboard.press("k");
@@ -70,6 +76,7 @@ test("tinjauan: filter, pintasan keyboard, setujui, tolak, edit", async ({ page,
 
   // E → edit; isian tidak hilang saat validasi gagal; simpan & setujui
   await page.goto("/admin/tinjau?subtes=TWK");
+  await pintasanSiap(page);
   await page.keyboard.press("e");
   await expect(page).toHaveURL(/\/admin\/soal\//);
   await axe(page);

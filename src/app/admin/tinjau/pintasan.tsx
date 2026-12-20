@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useEffect } from "react";
+import { useLayoutEffect } from "react";
 
 /**
  * Pintasan keyboard tinjauan: S setujui, T tolak (fokus ke alasan), E edit, J berikutnya, K sebelumnya.
@@ -17,7 +17,9 @@ export function PintasanTinjau({
   edit?: string;
 }) {
   const router = useRouter();
-  useEffect(() => {
+  // useLayoutEffect: listener diperbarui bersamaan dengan DOM, sehingga tombol yang ditekan
+  // tepat setelah pindah soal tidak memakai tautan soal sebelumnya.
+  useLayoutEffect(() => {
     function tekan(e: KeyboardEvent) {
       if (e.ctrlKey || e.metaKey || e.altKey) return;
       const t = e.target as HTMLElement | null;
@@ -38,7 +40,12 @@ export function PintasanTinjau({
       }
     }
     window.addEventListener("keydown", tekan);
-    return () => window.removeEventListener("keydown", tekan);
+    // Penanda bahwa pintasan sudah aktif (dipakai e2e agar tidak menekan tombol sebelum hidrasi).
+    document.documentElement.dataset.pintasanTinjau = "siap";
+    return () => {
+      window.removeEventListener("keydown", tekan);
+      delete document.documentElement.dataset.pintasanTinjau;
+    };
   }, [router, berikutnya, sebelumnya, edit]);
   return null;
 }

@@ -6,20 +6,12 @@
  */
 import { and, asc, eq, inArray, isNull, ne, sql } from "drizzle-orm";
 import { z } from "zod";
-import {
-  aktivitasHarian,
-  jawabanLatihan,
-  laporanSoal,
-  soal,
-  subtes,
-  topik,
-  user,
-} from "@/db/schema";
+import { jawabanLatihan, laporanSoal, soal, subtes, topik } from "@/db/schema";
 import type { Db } from "@/db/types";
 import { pilihSoalLatihan } from "@/lib/latihan/pilih";
 import { skorJawaban } from "@/lib/penilaian/skor";
-import { tanggalLokal } from "@/lib/latihan/tanggal";
 import type { Pengguna } from "./akses";
+import { catatAktivitas, zonaPengguna } from "./aktivitas";
 
 type Aktor = Pick<Pengguna, "id">;
 const HURUF = ["A", "B", "C", "D", "E"] as const;
@@ -155,19 +147,12 @@ export async function jawabLatihan(
     .where(and(eq(soal.id, soalId), tampilDiLatihan, bukanSoalSimulasiBerjalan(aktor.id)));
   if (!s) throw new Error("Soal tidak tersedia");
   const skor = skorJawaban(s, pilihan);
-  const [u] = await db.select({ zona: user.timezone }).from(user).where(eq(user.id, aktor.id));
-  const tanggal = tanggalLokal(sekarang, u?.zona ?? "Asia/Jakarta");
+  const zona = await zonaPengguna(db, aktor.id);
   await db.transaction(async (tx) => {
     await tx
       .insert(jawabanLatihan)
       .values({ userId: aktor.id, soalId, pilihan, skor, dijawabPada: sekarang });
-    await tx
-      .insert(aktivitasHarian)
-      .values({ userId: aktor.id, tanggal, jumlahJawaban: 1 })
-      .onConflictDoUpdate({
-        target: [aktivitasHarian.userId, aktivitasHarian.tanggal],
-        set: { jumlahJawaban: sql`${aktivitasHarian.jumlahJawaban} + 1` },
-      });
+    await catatAktivitas(tx, aktor.id, sekarang, 1, zona);
   });
   return {
     soalId,

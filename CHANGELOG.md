@@ -6,6 +6,8 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 
 ### Ditambahkan
 
+- T-19: dasbor di `/beranda` — streak harian menurut zona waktu pengguna (latihan, simulasi, dan ulasan kartu dihitung), simulasi terakhir, saran berikutnya (kartu jatuh tempo, topik terlemah), progres latihan per subtes, dan 10 lencana pencapaian dengan progres; aktivitas kartu dan simulasi kini dicatat di `aktivitas_harian`.
+
 - T-18: `/analisis` dengan grafik skor simulasi per subtes (SVG dari server, garis ambang batas umum berlabel, teks alternatif, tabel alternatif bertaut ke hasil) dan 5 topik terlemah 30 hari terakhir (minimal 5 jawaban, latihan + simulasi) dengan tombol latihan; menu Analisis.
 
 - T-17: kartu hafalan Leitner (`lib/belajar/leitner`, kotak 1–5, jeda 1/2/4/8/16 hari menurut zona waktu pengguna), `/belajar/kartu` dan `/belajar/[subtes]/[topik]/kartu` (lihat jawaban, "Ulangi"/"Sudah hafal"), jumlah kartu jatuh tempo dan kartu baru di beranda, daftar belajar, dan halaman materi.
