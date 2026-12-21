@@ -3,6 +3,8 @@
  * Teks soal ditampilkan sebagai teks biasa (tanpa HTML), baris baru dipertahankan.
  */
 import type { OpsiSoal } from "@/db/schema";
+import type { TampilanFigural } from "@/lib/figural/model";
+import { PanelFigural, SoalFigural } from "./gambar-figural";
 
 export type DataTampilanSoal = {
   id: string;
@@ -12,6 +14,8 @@ export type DataTampilanSoal = {
   status: "perlu_ditinjau" | "terverifikasi" | "ditolak";
   pertanyaan: string;
   opsi: Pick<OpsiSoal, "k" | "teks">[];
+  /** Gambar soal figural (tanpa seed/kunci). */
+  figur?: TampilanFigural | null;
 };
 
 const LABEL_KESULITAN = { mudah: "Mudah", sedang: "Sedang", sulit: "Sulit" } as const;
@@ -66,6 +70,7 @@ export function TampilanSoal({
         {nomor !== undefined && <span className="sr-only">Soal {nomor}. </span>}
         {soal.pertanyaan}
       </h2>
+      {soal.figur && <SoalFigural figur={soal.figur} />}
       <fieldset disabled={nonaktif} className="flex flex-col gap-2">
         <legend className="sr-only">Pilihan jawaban</legend>
         {soal.opsi.map((o) => (
@@ -83,7 +88,15 @@ export function TampilanSoal({
               className="mt-1 size-5 shrink-0 accent-[var(--utama)]"
             />
             <span className="font-semibold">{o.k}.</span>
-            <span className="whitespace-pre-line">{o.teks}</span>
+            {soal.figur ? (
+              <PanelFigural
+                keadaan={soal.figur.opsi["ABCDE".indexOf(o.k)]}
+                label={o.teks}
+                className="w-16 sm:w-20"
+              />
+            ) : (
+              <span className="whitespace-pre-line">{o.teks}</span>
+            )}
           </label>
         ))}
       </fieldset>

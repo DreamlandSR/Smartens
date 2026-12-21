@@ -137,7 +137,8 @@ Aturan validasi (`pnpm content:validate`, juga dijalankan di CI):
 Tambahan format (diputuskan di T-03, lihat `src/lib/content/schema.ts`):
 
 - `hitung.jenis`: `deret` (`aturan` dengan variabel `x` = suku sebelumnya, `y` = dua suku sebelumnya, `n` = urutan suku; daftar aturan dipakai bergiliran; `mulaiDari` bawaan 2), `ekspresi`, atau `perbandingan` (`x`, `y` → opsi kunci "X > Y"/"X < Y"/"X = Y"). Ekspresi dihitung evaluator aman tanpa `eval`.
-- `periksa` (opsional): hasil `/periksa-soal` (`cocok`/`beda`/`ragu`). Soal tanpa `periksa` diberi bendera `belum-diperiksa`.
+- `periksa` (opsional): hasil `/periksa-soal` (`cocok`/`beda`/`ragu`). Soal tanpa `periksa` diberi bendera `belum-diperiksa` (kecuali figural).
+- Figural (T-20): `tipe: "figural"`, `topik` = nama generator (`serial`/`analogi`/`penalaran-matriks`), dan `figur: { generator, versi: 1, seed, tampilan }`. `tampilan` = `{ tata: deret|analogi|matriks, panel: (Keadaan|null)[], opsi: Keadaan[5] }`, dengan `Keadaan = { bentuk, isi: kosong|terisi, rotasi (derajat searah jarum jam), jumlah 1–6, titik 0–7|null }`. Teks opsi = teks alternatif gambar. Validator membangkitkan ulang dari `seed` + `kesulitan`; `tampilan`, `kunci`, dan teks opsi harus sama persis (hanya pembahasan dan versi sederhana yang boleh disunting). Kemiripan teks tidak dipakai untuk figural; gambar soal harus unik. Peserta hanya menerima `tampilan` (tanpa seed). Mengubah perilaku generator = versi baru; versi 1 harus tetap menghasilkan soal yang sama.
 - Subtopik turunan didaftarkan di `kisi-kisi/*.json` → `subtopik[]` (status `draf`/`disetujui`). Subtopik tak terdaftar = galat; `draf` = bendera.
 - Kode bendera: `belum-diperiksa`, `periksa-beda`, `periksa-ragu`, `subtopik-draf`, `mirip`.
 

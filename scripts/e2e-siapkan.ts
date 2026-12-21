@@ -25,8 +25,8 @@ async function main() {
     await migrate(db as never, { migrationsFolder: path.join(process.cwd(), "src/db/migrations") });
     const { kisiKisi, seleksi } = await muatKontenDasar();
     await seedDasar(db, kisiKisi, seleksi);
-    // Batch percobaan dari content/ sebagai data tinjauan.
-    const berkas = await bacaKontenUji();
+    // Batch percobaan dari content/ sebagai data tinjauan (+ batch figural, lihat di bawah).
+    const berkas = await bacaKontenUji({ figural: true });
     const laporan = validasiKonten({ kisiKisi, ...berkas });
     await imporKonten(db, {
       kisiKisi,
@@ -54,6 +54,13 @@ async function main() {
           topikSim.map((t) => t.id),
         ),
       );
+
+    // Soal figural langsung terverifikasi: tidak menambah antrean tinjauan yang diuji, dan ikut
+    // terpilih di simulasi sesuai kuota topik.
+    await db
+      .update(soal)
+      .set({ status: "terverifikasi", ditinjauPada: new Date() })
+      .where(eq(soal.tipe, "figural"));
 
     const ada = await db.select().from(user).where(eq(user.email, E2E.admin.email));
     if (!ada.length) {

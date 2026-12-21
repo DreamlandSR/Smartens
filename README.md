@@ -41,6 +41,7 @@ pnpm dev                     # http://localhost:3000
 | `pnpm content:import [--dry-run]`                    | Validasi lalu impor `content/` ke DB (peran `content_import`); soal bermasalah dilewati                                  |
 | `pnpm content:tanpa-kunci <berkas/folder> [--semua]` | Mencetak soal tanpa kunci/bobot/pembahasan (dipakai `/periksa-soal`)                                                     |
 | `pnpm content:tulis-periksa <jawaban.json>`          | Membandingkan jawaban pemeriksa dengan kunci (oleh kode) dan menulis `periksa`                                           |
+| `pnpm figural:generate <topik> <jumlah> [--seed N]`  | Membuat batch soal TIU figural dari generator kode ke `content/figural/<topik>/` (kunci dihitung kode)                   |
 
 Hak akses peran DB: `scripts/sql/peran.sql`.
 
@@ -62,6 +63,8 @@ Website tidak memanggil AI. Soal dibuat dengan Claude Code memakai langganan adm
 4. `pnpm content:import --dry-run`, lalu `pnpm content:import`. Soal baru berstatus **perlu ditinjau** sampai admin memverifikasinya di halaman admin.
 
 Aturan isi (orisinal, acuan Kepmen 674/2026, tanpa menyalin soal buku/bimbel/ujian) ada di `.claude/commands/buat-soal.md`.
+
+Soal TIU figural (serial, analogi, penalaran matriks) tidak ditulis AI: `pnpm figural:generate <topik> <jumlah>` membangkitkan gambar, opsi, kunci, dan pembahasan dasar dari seed. `/bahas-figural <berkas>` boleh memperhalus pembahasannya; validator membangkitkan ulang setiap soal dari seed dan menolak berkas bila gambar, opsi, atau kuncinya berubah. Lalu impor seperti soal lain.
 
 Materi belajar: `/buat-materi <TWK|TIU|TKP> <slug-topik> [jumlah-kartu]` menulis `content/materi/<subtes>/<topik>.json` (ringkasan, versi sederhana, kartu hafalan; Markdown tanpa HTML). Setelah `pnpm content:import`, materi berstatus **draf** sampai disetujui di `/admin/materi`.
 

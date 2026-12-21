@@ -3,6 +3,7 @@
  * (dipakai validator, impor, dan seed). Skema soal/materi/jabatan ditambahkan di T-03.
  */
 import { z } from "zod";
+import { BENTUK, GENERATOR_FIGURAL } from "@/lib/figural/model";
 
 export const kodeSubtes = z.enum(["TWK", "TIU", "TKP", "SKB"]);
 export type KodeSubtes = z.infer<typeof kodeSubtes>;
@@ -285,6 +286,35 @@ export const isiSoalSchema = z
   );
 export type IsiSoal = z.infer<typeof isiSoalSchema>;
 
+// ─── Figural ────────────────────────────────────────────────────────────────
+const keadaanFigural = z.object({
+  bentuk: z.enum(BENTUK),
+  isi: z.enum(["kosong", "terisi"]),
+  rotasi: z.number().int().min(0).max(359),
+  jumlah: z.number().int().min(1).max(6),
+  titik: z.number().int().min(0).max(7).nullable(),
+});
+export const tampilanFiguralSchema = z.object({
+  tata: z.enum(["deret", "analogi", "matriks"]),
+  panel: z.array(keadaanFigural.nullable()).min(4).max(9),
+  opsi: z.array(keadaanFigural).length(5),
+});
+/**
+ * Soal figural: parameter generator (`generator`, `versi`, `seed`) + hasilnya (`tampilan`).
+ * Validator membangkitkan ulang dari seed; tampilan, kunci, dan teks opsi harus sama persis.
+ */
+export const figurSchema = z.object({
+  generator: z.enum(GENERATOR_FIGURAL),
+  versi: z.literal(1),
+  seed: z
+    .number()
+    .int()
+    .min(0)
+    .max(2 ** 32 - 1),
+  tampilan: tampilanFiguralSchema,
+});
+export type FigurKonten = z.infer<typeof figurSchema>;
+
 export const soalSchema = z
   .object({
     id: idKonten,
@@ -295,7 +325,7 @@ export const soalSchema = z
     kesulitan: z.enum(["mudah", "sedang", "sulit"]),
     tipe: z.enum(["pilihan_tunggal", "tkp_berbobot", "figural"]),
     pertanyaan: z.string().trim().min(1),
-    figur: z.record(z.string(), z.unknown()).optional(),
+    figur: figurSchema.optional(),
     opsi: z.array(opsiSchema).length(5, "opsi harus tepat 5 (A–E)"),
     kunci: kunciOpsi.optional(),
     hitung: hitungSchema.optional(),
@@ -323,6 +353,12 @@ export const soalSchema = z
       if (s.jabatan) masalah(["jabatan"], "hanya soal SKB yang punya jabatan");
     }
     if (s.tipe === "figural" && !s.figur) masalah(["figur"], "soal figural wajib punya figur");
+    if (s.tipe !== "figural" && s.figur) masalah(["figur"], "hanya soal figural yang punya figur");
+    if (s.figur && s.topik !== s.figur.generator)
+      masalah(
+        ["figur", "generator"],
+        `generator ${s.figur.generator} tidak cocok dengan topik ${s.topik}`,
+      );
     if (s.tipe === "tkp_berbobot" && s.hitung) masalah(["hitung"], "soal TKP tidak memakai hitung");
 
     periksaIsiSoal(s, masalah);

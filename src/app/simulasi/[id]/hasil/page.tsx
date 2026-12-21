@@ -188,6 +188,7 @@ export default async function HalamanHasil({
                         status: "terverifikasi",
                         pertanyaan: s.pertanyaan,
                         opsi: s.opsi,
+                        figur: s.figur,
                       }}
                       nama={`hasil-${s.posisi}`}
                       terpilih={s.pilihan}

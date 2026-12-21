@@ -1,0 +1,3281 @@
+{
+  "batch": "tiu-analogi-20261221-a",
+  "dibuat": {
+    "alat": "figural-generate",
+    "model": "generator-figural-v1",
+    "tanggal": "2026-12-21"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf b angka 3) huruf b)",
+  "soal": [
+    {
+      "id": "tiu-analogi-20261221-a-01",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219406,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "2 panah kosong, menunjuk ke kiri"
+        },
+        {
+          "k": "B",
+          "teks": "lingkaran kosong"
+        },
+        {
+          "k": "C",
+          "teks": "2 lingkaran kosong"
+        },
+        {
+          "k": "D",
+          "teks": "3 lingkaran kosong"
+        },
+        {
+          "k": "E",
+          "teks": "2 lingkaran terisi"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar jumlahnya bertambah 1.",
+          "Terapkan perubahan yang sama pada gambar 3: 2 lingkaran kosong. Jawaban: C."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar jumlahnya bertambah 1. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-02",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219407,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 135,
+              "jumlah": 3,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 225,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 90,
+              "jumlah": 4,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 135,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 315,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 3,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "3 panah terisi, menunjuk ke kiri bawah"
+        },
+        {
+          "k": "B",
+          "teks": "4 panah terisi, menunjuk ke kanan"
+        },
+        {
+          "k": "C",
+          "teks": "3 panah terisi, menunjuk ke kanan bawah"
+        },
+        {
+          "k": "D",
+          "teks": "3 panah terisi, menunjuk ke kiri atas"
+        },
+        {
+          "k": "E",
+          "teks": "3 panah kosong, menunjuk ke bawah"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar diputar 180°.",
+          "Terapkan perubahan yang sama pada gambar 3: 3 panah terisi, menunjuk ke kiri atas. Jawaban: D."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar diputar 180°. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-03",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219408,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 6,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "6 lingkaran terisi"
+        },
+        {
+          "k": "B",
+          "teks": "4 lingkaran kosong"
+        },
+        {
+          "k": "C",
+          "teks": "2 lingkaran kosong"
+        },
+        {
+          "k": "D",
+          "teks": "2 bintang terisi"
+        },
+        {
+          "k": "E",
+          "teks": "3 lingkaran kosong"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar isinya dibalik (kosong ↔ terisi).",
+          "Terapkan perubahan yang sama pada gambar 3: 3 lingkaran kosong. Jawaban: E."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar isinya dibalik (kosong ↔ terisi). Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-04",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219409,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "3 bentuk siku (L) kosong, sudut di kiri bawah"
+        },
+        {
+          "k": "B",
+          "teks": "segitiga kosong, lancip ke kanan"
+        },
+        {
+          "k": "C",
+          "teks": "2 segitiga terisi, lancip ke atas"
+        },
+        {
+          "k": "D",
+          "teks": "2 segitiga kosong, lancip ke atas"
+        },
+        {
+          "k": "E",
+          "teks": "segitiga terisi, lancip ke bawah"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar jumlahnya bertambah 1.",
+          "Terapkan perubahan yang sama pada gambar 3: 2 segitiga kosong, lancip ke atas. Jawaban: D."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar jumlahnya bertambah 1. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-05",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219410,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "4 persegi kosong"
+        },
+        {
+          "k": "B",
+          "teks": "3 persegi terisi"
+        },
+        {
+          "k": "C",
+          "teks": "3 persegi kosong"
+        },
+        {
+          "k": "D",
+          "teks": "2 panah terisi, menunjuk ke bawah"
+        },
+        {
+          "k": "E",
+          "teks": "2 persegi kosong"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar isinya dibalik (kosong ↔ terisi).",
+          "Terapkan perubahan yang sama pada gambar 3: 3 persegi terisi. Jawaban: B."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar isinya dibalik (kosong ↔ terisi). Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-06",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219411,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "lingkaran kosong"
+        },
+        {
+          "k": "B",
+          "teks": "3 persegi terisi"
+        },
+        {
+          "k": "C",
+          "teks": "segilima terisi"
+        },
+        {
+          "k": "D",
+          "teks": "persegi terisi"
+        },
+        {
+          "k": "E",
+          "teks": "persegi kosong"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar isinya dibalik (kosong ↔ terisi).",
+          "Terapkan perubahan yang sama pada gambar 3: persegi kosong. Jawaban: E."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar isinya dibalik (kosong ↔ terisi). Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-07",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219412,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 270,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 90,
+              "jumlah": 3,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 315,
+              "jumlah": 5,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 5,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 90,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 270,
+              "jumlah": 4,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 3,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "5 panah terisi, menunjuk ke kiri atas"
+        },
+        {
+          "k": "B",
+          "teks": "5 panah terisi, menunjuk ke atas"
+        },
+        {
+          "k": "C",
+          "teks": "3 panah terisi, menunjuk ke kanan"
+        },
+        {
+          "k": "D",
+          "teks": "4 panah terisi, menunjuk ke kiri"
+        },
+        {
+          "k": "E",
+          "teks": "3 panah kosong, menunjuk ke kanan"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar isinya dibalik (kosong ↔ terisi).",
+          "Terapkan perubahan yang sama pada gambar 3: 3 panah kosong, menunjuk ke kanan. Jawaban: E."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar isinya dibalik (kosong ↔ terisi). Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-08",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219413,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "siku",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 225,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "3 panah kosong, menunjuk ke atas"
+        },
+        {
+          "k": "B",
+          "teks": "panah kosong, menunjuk ke kiri"
+        },
+        {
+          "k": "C",
+          "teks": "panah kosong, menunjuk ke kanan"
+        },
+        {
+          "k": "D",
+          "teks": "2 panah kosong, menunjuk ke kiri bawah"
+        },
+        {
+          "k": "E",
+          "teks": "panah kosong, menunjuk ke bawah"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar diputar 180°.",
+          "Terapkan perubahan yang sama pada gambar 3: panah kosong, menunjuk ke kiri. Jawaban: B."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar diputar 180°. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-09",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219414,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "2 bintang terisi"
+        },
+        {
+          "k": "B",
+          "teks": "segilima terisi"
+        },
+        {
+          "k": "C",
+          "teks": "segilima kosong"
+        },
+        {
+          "k": "D",
+          "teks": "2 segilima kosong"
+        },
+        {
+          "k": "E",
+          "teks": "3 segilima kosong"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar jumlahnya bertambah 1.",
+          "Terapkan perubahan yang sama pada gambar 3: 2 segilima kosong. Jawaban: D."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar jumlahnya bertambah 1. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-10",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219415,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 315,
+              "jumlah": 1,
+              "titik": 1
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 315,
+              "jumlah": 1,
+              "titik": 3
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 5
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 3,
+              "titik": 1
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": 5
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 7
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 5
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": 6
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "3 segitiga terisi, lancip ke bawah; titik di tengah atas"
+        },
+        {
+          "k": "B",
+          "teks": "segitiga terisi, lancip ke kanan; titik di tengah bawah"
+        },
+        {
+          "k": "C",
+          "teks": "segitiga terisi, lancip ke atas; titik di tengah kiri"
+        },
+        {
+          "k": "D",
+          "teks": "segitiga terisi, lancip ke atas; titik di tengah bawah"
+        },
+        {
+          "k": "E",
+          "teks": "2 segitiga terisi, lancip ke atas; titik di pojok kiri bawah"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar titiknya bergeser 2 posisi searah jarum jam.",
+          "Terapkan perubahan yang sama pada gambar 3: segitiga terisi, lancip ke atas; titik di tengah kiri. Jawaban: C."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar titiknya bergeser 2 posisi searah jarum jam. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-11",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219416,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": 5
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": 4
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": 2
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": 2
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": 0
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": 4
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": 1
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": 3
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "2 lingkaran terisi; titik di pojok kanan atas"
+        },
+        {
+          "k": "B",
+          "teks": "3 lingkaran terisi; titik di pojok kiri atas"
+        },
+        {
+          "k": "C",
+          "teks": "panah terisi, menunjuk ke kiri; titik di pojok kanan bawah"
+        },
+        {
+          "k": "D",
+          "teks": "2 lingkaran terisi; titik di tengah atas"
+        },
+        {
+          "k": "E",
+          "teks": "4 lingkaran terisi; titik di tengah kanan"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar titiknya bergeser 1 posisi berlawanan arah jarum jam.",
+          "Terapkan perubahan yang sama pada gambar 3: 2 lingkaran terisi; titik di tengah atas. Jawaban: D."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar titiknya bergeser 1 posisi berlawanan arah jarum jam. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-12",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219417,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "3 panah terisi, menunjuk ke atas"
+        },
+        {
+          "k": "B",
+          "teks": "2 lingkaran kosong"
+        },
+        {
+          "k": "C",
+          "teks": "3 lingkaran kosong"
+        },
+        {
+          "k": "D",
+          "teks": "3 lingkaran terisi"
+        },
+        {
+          "k": "E",
+          "teks": "lingkaran kosong"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar jumlahnya bertambah 2.",
+          "Terapkan perubahan yang sama pada gambar 3: 3 lingkaran kosong. Jawaban: C."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar jumlahnya bertambah 2. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-13",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219418,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "4 panah terisi, menunjuk ke atas"
+        },
+        {
+          "k": "B",
+          "teks": "4 bintang terisi"
+        },
+        {
+          "k": "C",
+          "teks": "4 bintang kosong"
+        },
+        {
+          "k": "D",
+          "teks": "2 bintang kosong"
+        },
+        {
+          "k": "E",
+          "teks": "3 bintang terisi"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar jumlahnya menjadi dua kali lipat.",
+          "Terapkan perubahan yang sama pada gambar 3: 4 bintang terisi. Jawaban: B."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar jumlahnya menjadi dua kali lipat. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-14",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219419,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 3,
+              "titik": 3
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 3,
+              "titik": 2
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 7
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": 3
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": 7
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 6
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": 0
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 3,
+              "titik": 2
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "3 bentuk siku (L) kosong, sudut di kiri bawah; titik di tengah kanan"
+        },
+        {
+          "k": "B",
+          "teks": "bentuk siku (L) kosong, sudut di kanan bawah; titik di tengah kiri"
+        },
+        {
+          "k": "C",
+          "teks": "bentuk siku (L) kosong, sudut di kiri bawah; titik di pojok kiri bawah"
+        },
+        {
+          "k": "D",
+          "teks": "bentuk siku (L) kosong, sudut di kanan atas; titik di pojok kiri atas"
+        },
+        {
+          "k": "E",
+          "teks": "3 panah kosong, menunjuk ke kiri; titik di pojok kanan atas"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar titiknya bergeser 1 posisi berlawanan arah jarum jam.",
+          "Terapkan perubahan yang sama pada gambar 3: bentuk siku (L) kosong, sudut di kiri bawah; titik di pojok kiri bawah. Jawaban: C."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar titiknya bergeser 1 posisi berlawanan arah jarum jam. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-15",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219420,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "siku",
+              "isi": "terisi",
+              "rotasi": 270,
+              "jumlah": 2,
+              "titik": 7
+            },
+            {
+              "bentuk": "siku",
+              "isi": "terisi",
+              "rotasi": 270,
+              "jumlah": 2,
+              "titik": 6
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": 5
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": 4
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": 4
+            },
+            {
+              "bentuk": "siku",
+              "isi": "terisi",
+              "rotasi": 270,
+              "jumlah": 2,
+              "titik": 6
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": 5
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 6,
+              "titik": 5
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "3 persegi terisi; titik di pojok kanan bawah"
+        },
+        {
+          "k": "B",
+          "teks": "4 persegi terisi; titik di pojok kanan bawah"
+        },
+        {
+          "k": "C",
+          "teks": "2 bentuk siku (L) terisi, sudut di kanan bawah; titik di pojok kiri bawah"
+        },
+        {
+          "k": "D",
+          "teks": "3 persegi terisi; titik di tengah bawah"
+        },
+        {
+          "k": "E",
+          "teks": "6 persegi terisi; titik di tengah bawah"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar titiknya bergeser 1 posisi berlawanan arah jarum jam.",
+          "Terapkan perubahan yang sama pada gambar 3: 3 persegi terisi; titik di pojok kanan bawah. Jawaban: A."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar titiknya bergeser 1 posisi berlawanan arah jarum jam. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-16",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219421,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": 0
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": 7
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 1
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 1
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 0
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": 7
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": 0
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 1
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "belah ketupat kosong; titik di tengah atas"
+        },
+        {
+          "k": "B",
+          "teks": "belah ketupat kosong; titik di pojok kiri atas"
+        },
+        {
+          "k": "C",
+          "teks": "3 segitiga kosong, lancip ke atas; titik di tengah kiri"
+        },
+        {
+          "k": "D",
+          "teks": "2 belah ketupat kosong; titik di pojok kiri atas"
+        },
+        {
+          "k": "E",
+          "teks": "belah ketupat terisi; titik di tengah atas"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar titiknya bergeser 1 posisi berlawanan arah jarum jam.",
+          "Terapkan perubahan yang sama pada gambar 3: belah ketupat kosong; titik di pojok kiri atas. Jawaban: B."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar titiknya bergeser 1 posisi berlawanan arah jarum jam. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-17",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219422,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": 4
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": 3
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": 3
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": 3
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": 5
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": 5
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": 4
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": 2
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "2 bintang kosong; titik di tengah kanan"
+        },
+        {
+          "k": "B",
+          "teks": "3 belah ketupat terisi; titik di tengah bawah"
+        },
+        {
+          "k": "C",
+          "teks": "4 belah ketupat terisi; titik di tengah bawah"
+        },
+        {
+          "k": "D",
+          "teks": "3 belah ketupat terisi; titik di pojok kanan bawah"
+        },
+        {
+          "k": "E",
+          "teks": "2 belah ketupat terisi; titik di pojok kanan atas"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar titiknya bergeser 1 posisi berlawanan arah jarum jam.",
+          "Terapkan perubahan yang sama pada gambar 3: 2 belah ketupat terisi; titik di pojok kanan atas. Jawaban: E."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar titiknya bergeser 1 posisi berlawanan arah jarum jam. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-18",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219423,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 6,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 6,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 2,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "6 belah ketupat terisi"
+        },
+        {
+          "k": "B",
+          "teks": "segitiga terisi, lancip ke bawah"
+        },
+        {
+          "k": "C",
+          "teks": "3 segitiga terisi, lancip ke atas"
+        },
+        {
+          "k": "D",
+          "teks": "segitiga kosong, lancip ke kiri"
+        },
+        {
+          "k": "E",
+          "teks": "2 segitiga terisi, lancip ke bawah"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar jumlahnya menjadi dua kali lipat.",
+          "Terapkan perubahan yang sama pada gambar 3: 2 segitiga terisi, lancip ke bawah. Jawaban: E."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar jumlahnya menjadi dua kali lipat. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-19",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219424,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "lingkaran terisi"
+        },
+        {
+          "k": "B",
+          "teks": "2 lingkaran terisi"
+        },
+        {
+          "k": "C",
+          "teks": "lingkaran kosong"
+        },
+        {
+          "k": "D",
+          "teks": "3 segilima terisi"
+        },
+        {
+          "k": "E",
+          "teks": "4 lingkaran kosong"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar jumlahnya bertambah 2.",
+          "Terapkan perubahan yang sama pada gambar 3: 4 lingkaran kosong. Jawaban: E."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar jumlahnya bertambah 2. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-20",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219425,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": 7
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": 6
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 4
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 4
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": 6
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 3
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": 6
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 4
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "segilima terisi; titik di pojok kanan bawah"
+        },
+        {
+          "k": "B",
+          "teks": "3 lingkaran terisi; titik di pojok kiri bawah"
+        },
+        {
+          "k": "C",
+          "teks": "segilima terisi; titik di tengah kanan"
+        },
+        {
+          "k": "D",
+          "teks": "3 segilima terisi; titik di pojok kiri bawah"
+        },
+        {
+          "k": "E",
+          "teks": "segilima kosong; titik di pojok kanan bawah"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar titiknya bergeser 1 posisi berlawanan arah jarum jam.",
+          "Terapkan perubahan yang sama pada gambar 3: segilima terisi; titik di tengah kanan. Jawaban: C."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar titiknya bergeser 1 posisi berlawanan arah jarum jam. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-21",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219426,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": 3
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": 2
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": 6
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 6,
+              "titik": 7
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": 5
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 6,
+              "titik": 5
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": 6
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": 7
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "6 belah ketupat kosong; titik di tengah kiri"
+        },
+        {
+          "k": "B",
+          "teks": "3 belah ketupat kosong; titik di tengah bawah"
+        },
+        {
+          "k": "C",
+          "teks": "6 belah ketupat kosong; titik di tengah bawah"
+        },
+        {
+          "k": "D",
+          "teks": "3 belah ketupat kosong; titik di pojok kiri bawah"
+        },
+        {
+          "k": "E",
+          "teks": "2 belah ketupat kosong; titik di tengah kiri"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar titiknya bergeser 1 posisi berlawanan arah jarum jam.",
+          "Terapkan perubahan yang sama pada gambar 3: 3 belah ketupat kosong; titik di tengah bawah. Jawaban: B."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar titiknya bergeser 1 posisi berlawanan arah jarum jam. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-22",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219427,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 225,
+              "jumlah": 2,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 135,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 135,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "panah kosong, menunjuk ke kanan bawah"
+        },
+        {
+          "k": "B",
+          "teks": "2 panah kosong, menunjuk ke kanan bawah"
+        },
+        {
+          "k": "C",
+          "teks": "3 bentuk siku (L) kosong, sudut di kanan atas"
+        },
+        {
+          "k": "D",
+          "teks": "2 panah kosong, menunjuk ke kanan"
+        },
+        {
+          "k": "E",
+          "teks": "2 panah terisi, menunjuk ke atas"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar diputar 90° berlawanan arah jarum jam.",
+          "Terapkan perubahan yang sama pada gambar 3: 2 panah kosong, menunjuk ke kanan bawah. Jawaban: B."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar diputar 90° berlawanan arah jarum jam. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-23",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219428,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "siku",
+              "isi": "terisi",
+              "rotasi": 270,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 270,
+              "jumlah": 3,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 270,
+              "jumlah": 4,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 270,
+              "jumlah": 3,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "2 segitiga terisi, lancip ke atas"
+        },
+        {
+          "k": "B",
+          "teks": "3 segitiga kosong, lancip ke kanan"
+        },
+        {
+          "k": "C",
+          "teks": "3 segitiga terisi, lancip ke bawah"
+        },
+        {
+          "k": "D",
+          "teks": "4 segitiga terisi, lancip ke kiri"
+        },
+        {
+          "k": "E",
+          "teks": "3 segitiga terisi, lancip ke kiri"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar diputar 90° berlawanan arah jarum jam.",
+          "Terapkan perubahan yang sama pada gambar 3: 3 segitiga terisi, lancip ke bawah. Jawaban: C."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar diputar 90° berlawanan arah jarum jam. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-24",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219429,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 3,
+              "titik": 2
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 3,
+              "titik": 4
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 315,
+              "jumlah": 1,
+              "titik": 1
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 315,
+              "jumlah": 1,
+              "titik": 3
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 315,
+              "jumlah": 2,
+              "titik": 1
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 3,
+              "titik": 4
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 315,
+              "jumlah": 1,
+              "titik": 1
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 225,
+              "jumlah": 1,
+              "titik": 4
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "panah kosong, menunjuk ke kiri atas; titik di tengah kanan"
+        },
+        {
+          "k": "B",
+          "teks": "2 panah kosong, menunjuk ke kiri atas; titik di tengah atas"
+        },
+        {
+          "k": "C",
+          "teks": "3 segitiga kosong, lancip ke kiri; titik di pojok kanan bawah"
+        },
+        {
+          "k": "D",
+          "teks": "panah kosong, menunjuk ke kiri atas; titik di tengah atas"
+        },
+        {
+          "k": "E",
+          "teks": "panah kosong, menunjuk ke kiri bawah; titik di pojok kanan bawah"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar titiknya bergeser 2 posisi searah jarum jam.",
+          "Terapkan perubahan yang sama pada gambar 3: panah kosong, menunjuk ke kiri atas; titik di tengah kanan. Jawaban: A."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar titiknya bergeser 2 posisi searah jarum jam. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-25",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "sulit",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219430,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 135,
+              "jumlah": 2,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "3 segitiga terisi, lancip ke atas"
+        },
+        {
+          "k": "B",
+          "teks": "2 panah kosong, menunjuk ke atas"
+        },
+        {
+          "k": "C",
+          "teks": "2 panah kosong, menunjuk ke kanan"
+        },
+        {
+          "k": "D",
+          "teks": "2 panah terisi, menunjuk ke atas"
+        },
+        {
+          "k": "E",
+          "teks": "2 panah terisi, menunjuk ke kanan bawah"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar isinya dibalik (kosong ↔ terisi), lalu diputar 90° searah jarum jam.",
+          "Terapkan perubahan yang sama pada gambar 3: 2 panah kosong, menunjuk ke kanan. Jawaban: C."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar isinya dibalik (kosong ↔ terisi), lalu diputar 90° searah jarum jam. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-26",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "sulit",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219431,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "siku",
+              "isi": "terisi",
+              "rotasi": 270,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 4,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 3,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "3 bentuk siku (L) kosong, sudut di kiri atas"
+        },
+        {
+          "k": "B",
+          "teks": "2 segitiga terisi, lancip ke bawah"
+        },
+        {
+          "k": "C",
+          "teks": "4 segitiga kosong, lancip ke bawah"
+        },
+        {
+          "k": "D",
+          "teks": "2 segitiga kosong, lancip ke atas"
+        },
+        {
+          "k": "E",
+          "teks": "3 segitiga kosong, lancip ke bawah"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar isinya dibalik (kosong ↔ terisi), lalu diputar 180°.",
+          "Terapkan perubahan yang sama pada gambar 3: 2 segitiga terisi, lancip ke bawah. Jawaban: B."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar isinya dibalik (kosong ↔ terisi), lalu diputar 180°. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-27",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "sulit",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219432,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 4,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 4,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 2,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "segitiga terisi, lancip ke bawah"
+        },
+        {
+          "k": "B",
+          "teks": "segitiga kosong, lancip ke bawah"
+        },
+        {
+          "k": "C",
+          "teks": "4 bentuk siku (L) kosong, sudut di kanan atas"
+        },
+        {
+          "k": "D",
+          "teks": "segitiga kosong, lancip ke kiri"
+        },
+        {
+          "k": "E",
+          "teks": "2 segitiga kosong, lancip ke bawah"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar jumlahnya bertambah 1, lalu diputar 90° berlawanan arah jarum jam.",
+          "Terapkan perubahan yang sama pada gambar 3: 2 segitiga kosong, lancip ke bawah. Jawaban: E."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar jumlahnya bertambah 1, lalu diputar 90° berlawanan arah jarum jam. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-28",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "sulit",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219433,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "siku",
+              "isi": "terisi",
+              "rotasi": 90,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 5,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "3 bentuk siku (L) kosong, sudut di kiri atas"
+        },
+        {
+          "k": "B",
+          "teks": "3 persegi terisi"
+        },
+        {
+          "k": "C",
+          "teks": "3 persegi kosong"
+        },
+        {
+          "k": "D",
+          "teks": "5 persegi kosong"
+        },
+        {
+          "k": "E",
+          "teks": "4 persegi kosong"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar isinya dibalik (kosong ↔ terisi), lalu jumlahnya bertambah 1.",
+          "Terapkan perubahan yang sama pada gambar 3: 4 persegi kosong. Jawaban: E."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar isinya dibalik (kosong ↔ terisi), lalu jumlahnya bertambah 1. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-29",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "sulit",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219434,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 3,
+              "titik": 3
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 4,
+              "titik": 5
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 5
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": 7
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 4,
+              "titik": 5
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": 5
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": 1
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": 5
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "2 persegi terisi; titik di tengah kiri"
+        },
+        {
+          "k": "B",
+          "teks": "4 segitiga terisi, lancip ke bawah; titik di tengah bawah"
+        },
+        {
+          "k": "C",
+          "teks": "3 persegi kosong; titik di tengah bawah"
+        },
+        {
+          "k": "D",
+          "teks": "2 persegi terisi; titik di tengah atas"
+        },
+        {
+          "k": "E",
+          "teks": "2 persegi terisi; titik di tengah bawah"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar jumlahnya bertambah 1, lalu titiknya bergeser 2 posisi searah jarum jam.",
+          "Terapkan perubahan yang sama pada gambar 3: 2 persegi terisi; titik di tengah kiri. Jawaban: A."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar jumlahnya bertambah 1, lalu titiknya bergeser 2 posisi searah jarum jam. Jadi, lakukan perubahan yang sama pada gambar 3."
+    },
+    {
+      "id": "tiu-analogi-20261221-a-30",
+      "subtes": "TIU",
+      "topik": "analogi",
+      "kesulitan": "sulit",
+      "tipe": "figural",
+      "pertanyaan": "Gambar 1 berhubungan dengan gambar 2. Dengan hubungan yang sama, gambar 3 berhubungan dengan gambar manakah?",
+      "figur": {
+        "generator": "analogi",
+        "versi": 1,
+        "seed": 1031219435,
+        "tampilan": {
+          "tata": "analogi",
+          "panel": [
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "lingkaran kosong"
+        },
+        {
+          "k": "B",
+          "teks": "2 lingkaran terisi"
+        },
+        {
+          "k": "C",
+          "teks": "3 lingkaran kosong"
+        },
+        {
+          "k": "D",
+          "teks": "2 lingkaran kosong"
+        },
+        {
+          "k": "E",
+          "teks": "lingkaran terisi"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Cari perubahan yang mengubah gambar 1 menjadi gambar 2.",
+          "Dari gambar 1 ke gambar 2, gambar isinya dibalik (kosong ↔ terisi), lalu jumlahnya bertambah 1.",
+          "Terapkan perubahan yang sama pada gambar 3: 2 lingkaran terisi. Jawaban: B."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: dari gambar 1 ke gambar 2, gambar isinya dibalik (kosong ↔ terisi), lalu jumlahnya bertambah 1. Jadi, lakukan perubahan yang sama pada gambar 3."
+    }
+  ]
+}

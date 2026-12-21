@@ -28,7 +28,9 @@ async function main() {
   for (const t of target) {
     for (const f of await kumpulkan(t)) {
       const batch = batchSoalSchema.parse(JSON.parse(await readFile(f, "utf8")));
-      for (const s of batch.soal) if (semua || !s.periksa) keluaran.push(tanpaKunci(s));
+      // Soal figural tidak diperiksa AI: kuncinya dihitung generator dan diverifikasi validator.
+      for (const s of batch.soal)
+        if (s.tipe !== "figural" && (semua || !s.periksa)) keluaran.push(tanpaKunci(s));
     }
   }
   console.log(JSON.stringify(keluaran, null, 2));
