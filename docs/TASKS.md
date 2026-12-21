@@ -222,10 +222,11 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-21: Admin — kisi-kisi turunan & pengaturan
 
-- Status: todo · User story: US-04, US-10
+- Status: review · User story: US-04, US-10
 - Kriteria penerimaan:
-  - [ ] Setujui/ubah subtopik turunan; ubah pengaturan seleksi beserta rujukan (tercatat di audit)
-  - [ ] Laporan "konten belum lengkap" (tanpa versi sederhana/materi)
+  - [x] Setujui/ubah subtopik turunan; ubah pengaturan seleksi beserta rujukan (tercatat di audit)
+  - [x] Laporan "konten belum lengkap" (tanpa versi sederhana/materi)
+- Catatan: `/admin/kisi-kisi` (kelengkapan per topik resmi: soal terverifikasi, versi sederhana, materi disetujui, kartu; soal tanpa versi sederhana; subtopik turunan setujui/ubah nama) dan `/admin/pengaturan` (form terstruktur; nilai maksimum dihitung dari komposisi × bobot; ambang batas ≤ nilai maksimum; audit `pengaturan.ubah` sebelum/sesudah + catatan). Sesi simulasi memakai snapshot, jadi tidak terpengaruh. Perubahan di DB tidak menulis balik ke `content/`; nama subtopik tertimpa bila berkas kisi-kisi diimpor dengan nama berbeda (status tidak pernah turun).
 
 ## T-22: QA & rilis R2
 
