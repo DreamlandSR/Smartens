@@ -1,0 +1,3501 @@
+{
+  "batch": "tiu-serial-20261221-a",
+  "dibuat": {
+    "alat": "figural-generate",
+    "model": "generator-figural-v1",
+    "tanggal": "2026-12-21"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf b angka 3) huruf a)",
+  "soal": [
+    {
+      "id": "tiu-serial-20261221-a-01",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154930,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "terisi",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "segitiga terisi, lancip ke bawah"
+        },
+        {
+          "k": "B",
+          "teks": "segitiga terisi, lancip ke kanan"
+        },
+        {
+          "k": "C",
+          "teks": "segitiga terisi, lancip ke kiri"
+        },
+        {
+          "k": "D",
+          "teks": "segitiga terisi, lancip ke atas"
+        },
+        {
+          "k": "E",
+          "teks": "bentuk siku (L) terisi, sudut di kanan bawah"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "segitiga berputar 90° searah jarum jam pada setiap langkah.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: segitiga terisi, lancip ke kiri. Jawaban: C."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: segitiga berputar 90° searah jarum jam pada setiap langkah. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-02",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154931,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 225,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "panah kosong, menunjuk ke kiri bawah"
+        },
+        {
+          "k": "B",
+          "teks": "2 panah kosong, menunjuk ke kiri"
+        },
+        {
+          "k": "C",
+          "teks": "panah kosong, menunjuk ke bawah"
+        },
+        {
+          "k": "D",
+          "teks": "panah kosong, menunjuk ke atas"
+        },
+        {
+          "k": "E",
+          "teks": "panah kosong, menunjuk ke kiri"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "panah berputar 90° berlawanan arah jarum jam pada setiap langkah.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: panah kosong, menunjuk ke kiri. Jawaban: E."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: panah berputar 90° berlawanan arah jarum jam pada setiap langkah. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-03",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154932,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "siku",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "terisi",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "terisi",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "siku",
+              "isi": "terisi",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "terisi",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "bentuk siku (L) terisi, sudut di kanan bawah"
+        },
+        {
+          "k": "B",
+          "teks": "bentuk siku (L) terisi, sudut di kiri bawah"
+        },
+        {
+          "k": "C",
+          "teks": "bentuk siku (L) terisi, sudut di kiri atas"
+        },
+        {
+          "k": "D",
+          "teks": "bentuk siku (L) terisi, sudut di kanan atas"
+        },
+        {
+          "k": "E",
+          "teks": "panah terisi, menunjuk ke atas"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "bentuk siku (L) berputar 90° berlawanan arah jarum jam pada setiap langkah.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: bentuk siku (L) terisi, sudut di kiri bawah. Jawaban: B."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: bentuk siku (L) berputar 90° berlawanan arah jarum jam pada setiap langkah. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-04",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154933,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 5,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 6,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 6,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 5,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 6,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 6,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "6 belah ketupat terisi"
+        },
+        {
+          "k": "B",
+          "teks": "6 bintang kosong"
+        },
+        {
+          "k": "C",
+          "teks": "5 belah ketupat kosong"
+        },
+        {
+          "k": "D",
+          "teks": "6 belah ketupat kosong"
+        },
+        {
+          "k": "E",
+          "teks": "6 lingkaran kosong"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "Jumlah belah ketupat bertambah satu pada setiap langkah.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: 6 belah ketupat kosong. Jawaban: D."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: jumlah belah ketupat bertambah satu pada setiap langkah. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-05",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154934,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "siku",
+              "isi": "terisi",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "bentuk siku (L) terisi, sudut di kanan bawah"
+        },
+        {
+          "k": "B",
+          "teks": "bentuk siku (L) kosong, sudut di kanan bawah"
+        },
+        {
+          "k": "C",
+          "teks": "bentuk siku (L) kosong, sudut di kanan atas"
+        },
+        {
+          "k": "D",
+          "teks": "bentuk siku (L) kosong, sudut di kiri atas"
+        },
+        {
+          "k": "E",
+          "teks": "bentuk siku (L) kosong, sudut di kiri bawah"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "bentuk siku (L) berputar 90° berlawanan arah jarum jam pada setiap langkah.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: bentuk siku (L) kosong, sudut di kanan bawah. Jawaban: B."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: bentuk siku (L) berputar 90° berlawanan arah jarum jam pada setiap langkah. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-06",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154935,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 2,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "segitiga kosong, lancip ke kiri"
+        },
+        {
+          "k": "B",
+          "teks": "segitiga kosong, lancip ke atas"
+        },
+        {
+          "k": "C",
+          "teks": "segitiga kosong, lancip ke kanan"
+        },
+        {
+          "k": "D",
+          "teks": "segitiga kosong, lancip ke bawah"
+        },
+        {
+          "k": "E",
+          "teks": "2 segitiga kosong, lancip ke bawah"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "segitiga berputar 90° searah jarum jam pada setiap langkah.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: segitiga kosong, lancip ke bawah. Jawaban: D."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: segitiga berputar 90° searah jarum jam pada setiap langkah. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-07",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154936,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 5,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "persegi terisi"
+        },
+        {
+          "k": "B",
+          "teks": "lingkaran kosong"
+        },
+        {
+          "k": "C",
+          "teks": "segilima kosong"
+        },
+        {
+          "k": "D",
+          "teks": "persegi kosong"
+        },
+        {
+          "k": "E",
+          "teks": "2 persegi kosong"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "Jumlah persegi berkurang satu pada setiap langkah.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: persegi kosong. Jawaban: D."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: jumlah persegi berkurang satu pada setiap langkah. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-08",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154937,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 5,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 5,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 6,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 5,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "5 segilima kosong"
+        },
+        {
+          "k": "B",
+          "teks": "4 lingkaran kosong"
+        },
+        {
+          "k": "C",
+          "teks": "5 lingkaran terisi"
+        },
+        {
+          "k": "D",
+          "teks": "6 lingkaran kosong"
+        },
+        {
+          "k": "E",
+          "teks": "5 lingkaran kosong"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "Jumlah lingkaran bertambah satu pada setiap langkah.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: 5 lingkaran kosong. Jawaban: E."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: jumlah lingkaran bertambah satu pada setiap langkah. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-09",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154938,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "bentuk siku (L) kosong, sudut di kiri atas"
+        },
+        {
+          "k": "B",
+          "teks": "segitiga kosong, lancip ke atas"
+        },
+        {
+          "k": "C",
+          "teks": "bentuk siku (L) kosong, sudut di kanan bawah"
+        },
+        {
+          "k": "D",
+          "teks": "bentuk siku (L) terisi, sudut di kiri bawah"
+        },
+        {
+          "k": "E",
+          "teks": "bentuk siku (L) kosong, sudut di kiri bawah"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "bentuk siku (L) berputar 90° berlawanan arah jarum jam pada setiap langkah.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: bentuk siku (L) kosong, sudut di kiri bawah. Jawaban: E."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: bentuk siku (L) berputar 90° berlawanan arah jarum jam pada setiap langkah. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-10",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154939,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 135,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 225,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 315,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 225,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "panah kosong, menunjuk ke kanan"
+        },
+        {
+          "k": "B",
+          "teks": "panah terisi, menunjuk ke kiri"
+        },
+        {
+          "k": "C",
+          "teks": "panah kosong, menunjuk ke kiri atas"
+        },
+        {
+          "k": "D",
+          "teks": "panah kosong, menunjuk ke kiri bawah"
+        },
+        {
+          "k": "E",
+          "teks": "panah kosong, menunjuk ke kiri"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "Panah berputar 45° searah jarum jam pada setiap langkah.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: panah kosong, menunjuk ke kiri. Jawaban: E."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: panah berputar 45° searah jarum jam pada setiap langkah. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-11",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154940,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 6,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 5,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "2 segilima kosong"
+        },
+        {
+          "k": "B",
+          "teks": "3 segilima kosong"
+        },
+        {
+          "k": "C",
+          "teks": "2 bintang terisi"
+        },
+        {
+          "k": "D",
+          "teks": "2 segilima terisi"
+        },
+        {
+          "k": "E",
+          "teks": "segilima kosong"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "Jumlah segilima berkurang satu pada setiap langkah.",
+          "Isinya bergantian: kosong dan terisi.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: 2 segilima terisi. Jawaban: D."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: jumlah segilima berkurang satu pada setiap langkah; isinya bergantian: kosong dan terisi. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-12",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154941,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 1
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 3
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 5
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 7
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 1
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 1
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 3
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 7
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 5
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "segilima kosong; titik di tengah atas"
+        },
+        {
+          "k": "B",
+          "teks": "segilima terisi; titik di tengah atas"
+        },
+        {
+          "k": "C",
+          "teks": "segilima kosong; titik di tengah kanan"
+        },
+        {
+          "k": "D",
+          "teks": "segilima kosong; titik di tengah kiri"
+        },
+        {
+          "k": "E",
+          "teks": "segilima kosong; titik di tengah bawah"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "Titik pada bingkai bergeser 2 posisi searah jarum jam pada setiap langkah.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: segilima kosong; titik di tengah atas. Jawaban: A."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: titik pada bingkai bergeser 2 posisi searah jarum jam pada setiap langkah. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-13",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154942,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 225,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 135,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 45,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 45,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "terisi",
+              "rotasi": 45,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "panah terisi, menunjuk ke atas"
+        },
+        {
+          "k": "B",
+          "teks": "2 panah terisi, menunjuk ke kanan atas"
+        },
+        {
+          "k": "C",
+          "teks": "panah terisi, menunjuk ke kanan atas"
+        },
+        {
+          "k": "D",
+          "teks": "panah terisi, menunjuk ke kanan"
+        },
+        {
+          "k": "E",
+          "teks": "bentuk siku (L) terisi, sudut di kiri atas"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "Panah berputar 45° berlawanan arah jarum jam pada setiap langkah.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: panah terisi, menunjuk ke kanan atas. Jawaban: C."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: panah berputar 45° berlawanan arah jarum jam pada setiap langkah. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-14",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154943,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 0
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 1
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 2
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 3
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 3
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": 4
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 5
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 0
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 4
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "lingkaran terisi; titik di tengah kanan"
+        },
+        {
+          "k": "B",
+          "teks": "2 lingkaran terisi; titik di pojok kanan bawah"
+        },
+        {
+          "k": "C",
+          "teks": "lingkaran terisi; titik di tengah bawah"
+        },
+        {
+          "k": "D",
+          "teks": "lingkaran terisi; titik di pojok kiri atas"
+        },
+        {
+          "k": "E",
+          "teks": "lingkaran terisi; titik di pojok kanan bawah"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "Titik pada bingkai bergeser 1 posisi searah jarum jam pada setiap langkah.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: lingkaran terisi; titik di pojok kanan bawah. Jawaban: E."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: titik pada bingkai bergeser 1 posisi searah jarum jam pada setiap langkah. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-15",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154944,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 135,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 45,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 45,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 315,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "panah terisi, menunjuk ke atas"
+        },
+        {
+          "k": "B",
+          "teks": "panah kosong, menunjuk ke bawah"
+        },
+        {
+          "k": "C",
+          "teks": "panah kosong, menunjuk ke kanan atas"
+        },
+        {
+          "k": "D",
+          "teks": "panah kosong, menunjuk ke kiri atas"
+        },
+        {
+          "k": "E",
+          "teks": "panah kosong, menunjuk ke atas"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "Panah berputar 45° berlawanan arah jarum jam pada setiap langkah.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: panah kosong, menunjuk ke atas. Jawaban: E."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: panah berputar 45° berlawanan arah jarum jam pada setiap langkah. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-16",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154945,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 135,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 45,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 315,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 45,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "panah kosong, menunjuk ke atas"
+        },
+        {
+          "k": "B",
+          "teks": "panah terisi, menunjuk ke kiri atas"
+        },
+        {
+          "k": "C",
+          "teks": "panah terisi, menunjuk ke kanan atas"
+        },
+        {
+          "k": "D",
+          "teks": "panah terisi, menunjuk ke bawah"
+        },
+        {
+          "k": "E",
+          "teks": "panah terisi, menunjuk ke atas"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "Panah berputar 45° berlawanan arah jarum jam pada setiap langkah.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: panah terisi, menunjuk ke atas. Jawaban: E."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: panah berputar 45° berlawanan arah jarum jam pada setiap langkah. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-17",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154946,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 5,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 6,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 6,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 6,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 5,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 5,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "6 persegi kosong"
+        },
+        {
+          "k": "B",
+          "teks": "6 belah ketupat kosong"
+        },
+        {
+          "k": "C",
+          "teks": "6 belah ketupat terisi"
+        },
+        {
+          "k": "D",
+          "teks": "5 belah ketupat kosong"
+        },
+        {
+          "k": "E",
+          "teks": "5 belah ketupat terisi"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "Jumlah belah ketupat bertambah satu pada setiap langkah.",
+          "Isinya bergantian: kosong dan terisi.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: 6 belah ketupat kosong. Jawaban: B."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: jumlah belah ketupat bertambah satu pada setiap langkah; isinya bergantian: kosong dan terisi. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-18",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154947,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 5
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 7
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 1
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 3
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 6
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 7
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 3
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 5
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 1
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "lingkaran terisi; titik di pojok kiri bawah"
+        },
+        {
+          "k": "B",
+          "teks": "lingkaran terisi; titik di tengah kiri"
+        },
+        {
+          "k": "C",
+          "teks": "lingkaran terisi; titik di tengah kanan"
+        },
+        {
+          "k": "D",
+          "teks": "lingkaran terisi; titik di tengah bawah"
+        },
+        {
+          "k": "E",
+          "teks": "lingkaran terisi; titik di tengah atas"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "Titik pada bingkai bergeser 2 posisi searah jarum jam pada setiap langkah.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: lingkaran terisi; titik di tengah bawah. Jawaban: D."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: titik pada bingkai bergeser 2 posisi searah jarum jam pada setiap langkah. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-19",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154948,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 45,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 315,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "siku",
+              "isi": "terisi",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 225,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 315,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "bentuk siku (L) terisi, sudut di kanan bawah"
+        },
+        {
+          "k": "B",
+          "teks": "panah terisi, menunjuk ke kiri bawah"
+        },
+        {
+          "k": "C",
+          "teks": "panah terisi, menunjuk ke kiri atas"
+        },
+        {
+          "k": "D",
+          "teks": "panah terisi, menunjuk ke kiri"
+        },
+        {
+          "k": "E",
+          "teks": "panah terisi, menunjuk ke kanan"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "Panah berputar 45° berlawanan arah jarum jam pada setiap langkah.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: panah terisi, menunjuk ke kiri. Jawaban: D."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: panah berputar 45° berlawanan arah jarum jam pada setiap langkah. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-20",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154949,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 315,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 225,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 135,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 135,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 135,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "bentuk siku (L) kosong, sudut di kanan atas"
+        },
+        {
+          "k": "B",
+          "teks": "panah kosong, menunjuk ke kanan"
+        },
+        {
+          "k": "C",
+          "teks": "panah kosong, menunjuk ke kanan bawah"
+        },
+        {
+          "k": "D",
+          "teks": "panah kosong, menunjuk ke bawah"
+        },
+        {
+          "k": "E",
+          "teks": "panah terisi, menunjuk ke kanan bawah"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "Panah berputar 45° berlawanan arah jarum jam pada setiap langkah.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: panah kosong, menunjuk ke kanan bawah. Jawaban: C."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: panah berputar 45° berlawanan arah jarum jam pada setiap langkah. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-21",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154950,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 225,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 315,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 45,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 45,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "siku",
+              "isi": "kosong",
+              "rotasi": 45,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "panah terisi, menunjuk ke kanan atas"
+        },
+        {
+          "k": "B",
+          "teks": "panah kosong, menunjuk ke kanan"
+        },
+        {
+          "k": "C",
+          "teks": "panah kosong, menunjuk ke atas"
+        },
+        {
+          "k": "D",
+          "teks": "panah kosong, menunjuk ke kanan atas"
+        },
+        {
+          "k": "E",
+          "teks": "bentuk siku (L) kosong, sudut di kiri atas"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "Panah berputar 45° searah jarum jam pada setiap langkah.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: panah kosong, menunjuk ke kanan atas. Jawaban: D."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: panah berputar 45° searah jarum jam pada setiap langkah. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-22",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154952,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 315,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 45,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "siku",
+              "isi": "terisi",
+              "rotasi": 135,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 135,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 135,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "bentuk siku (L) terisi, sudut di kanan atas"
+        },
+        {
+          "k": "B",
+          "teks": "panah terisi, menunjuk ke kanan"
+        },
+        {
+          "k": "C",
+          "teks": "panah kosong, menunjuk ke kanan bawah"
+        },
+        {
+          "k": "D",
+          "teks": "panah terisi, menunjuk ke bawah"
+        },
+        {
+          "k": "E",
+          "teks": "panah terisi, menunjuk ke kanan bawah"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "Panah berputar 45° searah jarum jam pada setiap langkah.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: panah terisi, menunjuk ke kanan bawah. Jawaban: E."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: panah berputar 45° searah jarum jam pada setiap langkah. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-23",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154953,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 5,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 6,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 5,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 6,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "5 persegi terisi"
+        },
+        {
+          "k": "B",
+          "teks": "6 persegi terisi"
+        },
+        {
+          "k": "C",
+          "teks": "4 persegi kosong"
+        },
+        {
+          "k": "D",
+          "teks": "5 belah ketupat terisi"
+        },
+        {
+          "k": "E",
+          "teks": "6 persegi kosong"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "Jumlah persegi bertambah satu pada setiap langkah.",
+          "Isinya bergantian: kosong dan terisi.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: 5 persegi terisi. Jawaban: A."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: jumlah persegi bertambah satu pada setiap langkah; isinya bergantian: kosong dan terisi. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-24",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154954,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 5,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 6,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 5,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 5,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 6,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 6,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "6 belah ketupat kosong"
+        },
+        {
+          "k": "B",
+          "teks": "5 belah ketupat terisi"
+        },
+        {
+          "k": "C",
+          "teks": "5 belah ketupat kosong"
+        },
+        {
+          "k": "D",
+          "teks": "6 belah ketupat terisi"
+        },
+        {
+          "k": "E",
+          "teks": "6 segilima terisi"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "Jumlah belah ketupat bertambah satu pada setiap langkah.",
+          "Isinya bergantian: kosong dan terisi.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: 6 belah ketupat terisi. Jawaban: D."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: jumlah belah ketupat bertambah satu pada setiap langkah; isinya bergantian: kosong dan terisi. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-25",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "sulit",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154955,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 3
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": 4
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": 5
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": 6
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 5,
+              "titik": 0
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 5,
+              "titik": 6
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 5,
+              "titik": 7
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": 6
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 6,
+              "titik": 0
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "5 belah ketupat kosong; titik di pojok kiri atas"
+        },
+        {
+          "k": "B",
+          "teks": "5 belah ketupat kosong; titik di pojok kiri bawah"
+        },
+        {
+          "k": "C",
+          "teks": "5 belah ketupat kosong; titik di tengah kiri"
+        },
+        {
+          "k": "D",
+          "teks": "4 belah ketupat kosong; titik di pojok kiri bawah"
+        },
+        {
+          "k": "E",
+          "teks": "6 belah ketupat kosong; titik di pojok kiri atas"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "Titik pada bingkai bergeser 1 posisi searah jarum jam pada setiap langkah.",
+          "Jumlah belah ketupat di tengah bertambah satu pada setiap langkah.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: 5 belah ketupat kosong; titik di tengah kiri. Jawaban: C."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: titik pada bingkai bergeser 1 posisi searah jarum jam pada setiap langkah; jumlah belah ketupat di tengah bertambah satu pada setiap langkah. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-26",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "sulit",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154956,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "segitiga kosong, lancip ke kiri"
+        },
+        {
+          "k": "B",
+          "teks": "segitiga kosong, lancip ke bawah"
+        },
+        {
+          "k": "C",
+          "teks": "segitiga terisi, lancip ke kanan"
+        },
+        {
+          "k": "D",
+          "teks": "segitiga kosong, lancip ke atas"
+        },
+        {
+          "k": "E",
+          "teks": "segitiga terisi, lancip ke kiri"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "segitiga berputar 90° searah jarum jam pada setiap langkah.",
+          "Isinya bergantian: kosong dan terisi.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: segitiga terisi, lancip ke kiri. Jawaban: E."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: segitiga berputar 90° searah jarum jam pada setiap langkah; isinya bergantian: kosong dan terisi. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-27",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "sulit",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154957,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 315,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 45,
+              "jumlah": 4,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 45,
+              "jumlah": 4,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 5,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 135,
+              "jumlah": 6,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 4,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 90,
+              "jumlah": 5,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "4 panah kosong, menunjuk ke kanan atas"
+        },
+        {
+          "k": "B",
+          "teks": "5 panah kosong, menunjuk ke kanan"
+        },
+        {
+          "k": "C",
+          "teks": "6 panah kosong, menunjuk ke kanan bawah"
+        },
+        {
+          "k": "D",
+          "teks": "4 panah kosong, menunjuk ke kanan"
+        },
+        {
+          "k": "E",
+          "teks": "5 panah terisi, menunjuk ke kanan"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "Panah berputar 45° searah jarum jam pada setiap langkah.",
+          "Jumlah panah bertambah satu pada setiap langkah.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: 5 panah kosong, menunjuk ke kanan. Jawaban: B."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: panah berputar 45° searah jarum jam pada setiap langkah; jumlah panah bertambah satu pada setiap langkah. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-28",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "sulit",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154958,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "2 segitiga terisi, lancip ke atas"
+        },
+        {
+          "k": "B",
+          "teks": "segitiga kosong, lancip ke kanan"
+        },
+        {
+          "k": "C",
+          "teks": "segitiga kosong, lancip ke kiri"
+        },
+        {
+          "k": "D",
+          "teks": "segitiga terisi, lancip ke atas"
+        },
+        {
+          "k": "E",
+          "teks": "panah terisi, menunjuk ke atas"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "segitiga berputar 90° berlawanan arah jarum jam pada setiap langkah.",
+          "Isinya bergantian: kosong dan terisi.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: segitiga terisi, lancip ke atas. Jawaban: D."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: segitiga berputar 90° berlawanan arah jarum jam pada setiap langkah; isinya bergantian: kosong dan terisi. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-29",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "sulit",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154959,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": 1
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": 0
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": 7
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": 6
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 6,
+              "titik": 4
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 5,
+              "titik": 5
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": 6
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 4,
+              "titik": 5
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 5,
+              "titik": 1
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "6 bintang kosong; titik di pojok kanan bawah"
+        },
+        {
+          "k": "B",
+          "teks": "5 bintang kosong; titik di tengah bawah"
+        },
+        {
+          "k": "C",
+          "teks": "4 bintang kosong; titik di pojok kiri bawah"
+        },
+        {
+          "k": "D",
+          "teks": "4 bintang kosong; titik di tengah bawah"
+        },
+        {
+          "k": "E",
+          "teks": "5 bintang kosong; titik di tengah atas"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "Titik pada bingkai bergeser 1 posisi berlawanan arah jarum jam pada setiap langkah.",
+          "Jumlah bintang di tengah bertambah satu pada setiap langkah.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: 5 bintang kosong; titik di tengah bawah. Jawaban: B."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: titik pada bingkai bergeser 1 posisi berlawanan arah jarum jam pada setiap langkah; jumlah bintang di tengah bertambah satu pada setiap langkah. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    },
+    {
+      "id": "tiu-serial-20261221-a-30",
+      "subtes": "TIU",
+      "topik": "serial",
+      "kesulitan": "sulit",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan deret gambar berikut. Gambar manakah yang tepat untuk mengisi tanda tanya pada urutan ke-5?",
+      "figur": {
+        "generator": "serial",
+        "versi": 1,
+        "seed": 827154960,
+        "tampilan": {
+          "tata": "deret",
+          "panel": [
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 90,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 270,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "kosong",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "panah",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segitiga",
+              "isi": "terisi",
+              "rotasi": 180,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "segitiga kosong, lancip ke kanan"
+        },
+        {
+          "k": "B",
+          "teks": "segitiga kosong, lancip ke kiri"
+        },
+        {
+          "k": "C",
+          "teks": "segitiga kosong, lancip ke bawah"
+        },
+        {
+          "k": "D",
+          "teks": "panah terisi, menunjuk ke bawah"
+        },
+        {
+          "k": "E",
+          "teks": "segitiga terisi, lancip ke bawah"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Bandingkan gambar yang berurutan: 1 → 2, 2 → 3, lalu 3 → 4.",
+          "segitiga berputar 90° berlawanan arah jarum jam pada setiap langkah.",
+          "Isinya bergantian: kosong dan terisi.",
+          "Lakukan perubahan yang sama sekali lagi dari gambar 4: segitiga terisi, lancip ke bawah. Jawaban: E."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: segitiga berputar 90° berlawanan arah jarum jam pada setiap langkah; isinya bergantian: kosong dan terisi. Jadi, dari gambar ke-4, lakukan perubahan itu satu kali lagi."
+    }
+  ]
+}

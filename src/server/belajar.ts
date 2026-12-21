@@ -47,7 +47,7 @@ export async function ambilMateriTopik(db: Db, subtesKode: string, slug: string)
       statusMateri: materi.status,
       diperbarui: materi.updatedAt,
       jumlahKartu,
-      jumlahSoal: sql<number>`(select count(*)::int from ${soal} where ${soal.topikId} = ${topik.id} and ${soal.status} <> 'ditolak' and ${soal.tipe} <> 'figural')`,
+      jumlahSoal: sql<number>`(select count(*)::int from ${soal} where ${soal.topikId} = ${topik.id} and ${soal.status} <> 'ditolak')`,
     })
     .from(topik)
     .innerJoin(subtes, eq(subtes.kode, topik.subtesKode))

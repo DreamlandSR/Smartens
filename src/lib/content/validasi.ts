@@ -3,6 +3,7 @@
  * Galat = konten ditolak (CI gagal). Bendera = boleh diimpor, tetapi diprioritaskan saat tinjauan.
  */
 import type { z } from "zod";
+import { periksaFigural } from "./figural";
 import { periksaHitung } from "./hitung";
 import { adaHtmlMentah } from "@/lib/tampilan/markdown";
 import { AMBANG_TOLAK, cariMirip } from "./kemiripan";
@@ -142,7 +143,13 @@ export function validasiKonten(input: {
         ok = false;
       }
 
-      if (!s.periksa) tandai(b.path, "belum-diperiksa", "belum melalui /periksa-soal", s.id);
+      if (s.figur) {
+        const f = periksaFigural(s);
+        if (f) {
+          galat(b.path, "figural", f, s.id);
+          ok = false;
+        }
+      } else if (!s.periksa) tandai(b.path, "belum-diperiksa", "belum melalui /periksa-soal", s.id);
       else if (s.periksa.hasil === "beda")
         tandai(
           b.path,
@@ -159,14 +166,27 @@ export function validasiKonten(input: {
 
   // Kemiripan di dalam topik/jabatan yang sama
   const berkasId = new Map(soal.map((s) => [s.soal.id, s.berkas]));
-  const mirip = cariMirip(
-    soal.map(({ soal: s }) => ({
-      id: s.id,
-      kelompok: s.subtes === "SKB" ? `SKB/${s.jabatan}` : `${s.subtes}/${s.topik}`,
-      teks: `${s.pertanyaan} ${s.opsi.map((o) => o.teks).join(" ")}`,
-    })),
-  );
+  // Figural: teks pertanyaannya seragam, jadi kemiripan dicek dari gambarnya (harus unik).
   const ditolak = new Set<string>();
+  const gambarTerpakai = new Map<string, string>();
+  for (const { soal: s, berkas } of soal) {
+    if (!s.figur) continue;
+    const kunciGambar = JSON.stringify(s.figur.tampilan.panel);
+    const lain = gambarTerpakai.get(kunciGambar);
+    if (lain) {
+      galat(berkas, "figural-ganda", `gambar soal sama dengan ${lain}`, s.id);
+      ditolak.add(s.id);
+    } else gambarTerpakai.set(kunciGambar, s.id);
+  }
+  const mirip = cariMirip(
+    soal
+      .filter(({ soal: s }) => !s.figur)
+      .map(({ soal: s }) => ({
+        id: s.id,
+        kelompok: s.subtes === "SKB" ? `SKB/${s.jabatan}` : `${s.subtes}/${s.topik}`,
+        teks: `${s.pertanyaan} ${s.opsi.map((o) => o.teks).join(" ")}`,
+      })),
+  );
   for (const p of mirip) {
     const persen = Math.round(p.skor * 100);
     if (p.skor > AMBANG_TOLAK) {

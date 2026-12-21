@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { TampilanPembahasan } from "@/components/soal/tampilan-pembahasan";
 import { TampilanSoal } from "@/components/soal/tampilan-soal";
+import { tampilanDari } from "@/lib/figural/model";
 import { getDb } from "@/db/client";
 import { LABEL_STATUS } from "@/lib/tampilan/label-soal";
 import { requireAdmin } from "@/server/sesi";
@@ -50,6 +51,7 @@ export default async function HalamanEditSoal({ params }: PageProps<"/admin/soal
               status: s.status,
               pertanyaan: s.pertanyaan,
               opsi: s.opsi,
+              figur: tampilanDari(s.figur),
             }}
             nonaktif
           />

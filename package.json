@@ -22,6 +22,7 @@
     "content:import": "tsx scripts/content-import.ts",
     "content:tanpa-kunci": "tsx scripts/soal-tanpa-kunci.ts",
     "content:tulis-periksa": "tsx scripts/tulis-periksa.ts",
+    "figural:generate": "tsx scripts/figural-generate.ts",
     "bootstrap:admin": "tsx scripts/bootstrap-admin.ts",
     "db:lokal": "node -e \"require('fs').mkdirSync('.data',{recursive:true})\" && pglite-server --db=.data/pglite --port=5433 --max-connections=10"
   },

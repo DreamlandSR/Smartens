@@ -33,6 +33,7 @@ export function FormEditSoal({
   const [s, aksi, sibuk] = useActionState<HasilEdit, FormData>(aksiEditSoal, {});
   const g = s.galatField ?? {};
   const tkp = soal.tipe === "tkp_berbobot";
+  const figural = soal.tipe === "figural";
   const galatOpsi = g["opsi"];
   return (
     <form
@@ -82,73 +83,96 @@ export function FormEditSoal({
         <Galat id="g-pertanyaan" pesan={g.pertanyaan} />
       </div>
 
-      <fieldset className="flex flex-col gap-3" aria-describedby={galatOpsi ? "g-opsi" : undefined}>
-        <legend className="font-medium">
-          Opsi {tkp ? "dan bobot (1–5, masing-masing sekali)" : "dan kunci"}
-        </legend>
-        <Galat id="g-opsi" pesan={galatOpsi ?? g.kunci} />
-        {HURUF.map((k, i) => {
-          const o = soal.opsi[i];
-          return (
-            <div key={k} className="border-garis flex flex-col gap-1.5 rounded-xl border p-3">
-              <div className="flex flex-wrap items-center gap-3">
-                <label htmlFor={`e-opsi-${k}`} className="font-semibold">
-                  Opsi {k}
-                </label>
-                {tkp ? (
-                  <label className="flex items-center gap-2 text-sm">
-                    Bobot
-                    <select
-                      name={`bobot-${k}`}
-                      defaultValue={o?.bobot}
-                      className="border-teks-lembut/60 bg-permukaan min-h-11 rounded-lg border px-2"
-                    >
-                      {[1, 2, 3, 4, 5].map((b) => (
-                        <option key={b}>{b}</option>
-                      ))}
-                    </select>
+      {figural ? (
+        <fieldset className="flex flex-col gap-2">
+          <legend className="font-medium">Opsi dan kunci</legend>
+          <p className="text-teks-lembut text-sm">
+            Gambar, teks alternatif opsi, dan kunci soal figural dibuat oleh generator kode, jadi
+            tidak bisa diubah di sini. Bila gambarnya bermasalah, tolak soal ini.
+          </p>
+          <ul className="flex flex-col gap-1 text-sm">
+            {soal.opsi.map((o) => (
+              <li key={o.k}>
+                <input type="hidden" name={`opsi-${o.k}`} value={o.teks} />
+                <strong>{o.k}.</strong> {o.teks}
+                {soal.kunci === o.k && <strong> (kunci)</strong>}
+              </li>
+            ))}
+          </ul>
+          {soal.kunci && <input type="hidden" name="kunci" value={soal.kunci} />}
+        </fieldset>
+      ) : (
+        <fieldset
+          className="flex flex-col gap-3"
+          aria-describedby={galatOpsi ? "g-opsi" : undefined}
+        >
+          <legend className="font-medium">
+            Opsi {tkp ? "dan bobot (1–5, masing-masing sekali)" : "dan kunci"}
+          </legend>
+          <Galat id="g-opsi" pesan={galatOpsi ?? g.kunci} />
+          {HURUF.map((k, i) => {
+            const o = soal.opsi[i];
+            return (
+              <div key={k} className="border-garis flex flex-col gap-1.5 rounded-xl border p-3">
+                <div className="flex flex-wrap items-center gap-3">
+                  <label htmlFor={`e-opsi-${k}`} className="font-semibold">
+                    Opsi {k}
                   </label>
-                ) : (
-                  <label className="flex min-h-11 items-center gap-2 text-sm">
-                    <input
-                      type="radio"
-                      name="kunci"
-                      value={k}
-                      defaultChecked={soal.kunci === k}
-                      className="size-5 accent-[var(--utama)]"
+                  {tkp ? (
+                    <label className="flex items-center gap-2 text-sm">
+                      Bobot
+                      <select
+                        name={`bobot-${k}`}
+                        defaultValue={o?.bobot}
+                        className="border-teks-lembut/60 bg-permukaan min-h-11 rounded-lg border px-2"
+                      >
+                        {[1, 2, 3, 4, 5].map((b) => (
+                          <option key={b}>{b}</option>
+                        ))}
+                      </select>
+                    </label>
+                  ) : (
+                    <label className="flex min-h-11 items-center gap-2 text-sm">
+                      <input
+                        type="radio"
+                        name="kunci"
+                        value={k}
+                        defaultChecked={soal.kunci === k}
+                        className="size-5 accent-[var(--utama)]"
+                      />
+                      Kunci
+                    </label>
+                  )}
+                </div>
+                <textarea
+                  id={`e-opsi-${k}`}
+                  name={`opsi-${k}`}
+                  rows={2}
+                  defaultValue={o?.teks}
+                  className={kelasIsian}
+                />
+                <Galat id={`g-opsi-${k}`} pesan={g[`opsi.${i}.teks`]} />
+                {tkp && (
+                  <>
+                    <label htmlFor={`e-alasan-${k}`} className="text-sm">
+                      Alasan bobot {k}
+                    </label>
+                    <textarea
+                      id={`e-alasan-${k}`}
+                      name={`alasan-${k}`}
+                      rows={2}
+                      defaultValue={soal.pembahasan.alasanBobot?.[k] ?? ""}
+                      aria-invalid={g[`pembahasan.alasanBobot.${k}`] ? true : undefined}
+                      className={kelasIsian}
                     />
-                    Kunci
-                  </label>
+                    <Galat id={`g-alasan-${k}`} pesan={g[`pembahasan.alasanBobot.${k}`]} />
+                  </>
                 )}
               </div>
-              <textarea
-                id={`e-opsi-${k}`}
-                name={`opsi-${k}`}
-                rows={2}
-                defaultValue={o?.teks}
-                className={kelasIsian}
-              />
-              <Galat id={`g-opsi-${k}`} pesan={g[`opsi.${i}.teks`]} />
-              {tkp && (
-                <>
-                  <label htmlFor={`e-alasan-${k}`} className="text-sm">
-                    Alasan bobot {k}
-                  </label>
-                  <textarea
-                    id={`e-alasan-${k}`}
-                    name={`alasan-${k}`}
-                    rows={2}
-                    defaultValue={soal.pembahasan.alasanBobot?.[k] ?? ""}
-                    aria-invalid={g[`pembahasan.alasanBobot.${k}`] ? true : undefined}
-                    className={kelasIsian}
-                  />
-                  <Galat id={`g-alasan-${k}`} pesan={g[`pembahasan.alasanBobot.${k}`]} />
-                </>
-              )}
-            </div>
-          );
-        })}
-      </fieldset>
+            );
+          })}
+        </fieldset>
+      )}
 
       <div className="flex flex-col gap-1.5">
         <label htmlFor="e-langkah" className="font-medium">

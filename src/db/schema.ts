@@ -3,6 +3,7 @@
  * Tabel akun mengikuti struktur inti Better Auth + plugin admin; dicocokkan ulang dengan
  * `better-auth generate` di T-06.
  */
+import type { FigurTersimpan } from "@/lib/figural/model";
 import { sql } from "drizzle-orm";
 import {
   bigint,
@@ -204,7 +205,7 @@ export const soal = pgTable(
     kesulitan: kesulitanEnum("kesulitan").notNull(),
     tipe: tipeSoalEnum("tipe").notNull(),
     pertanyaan: text("pertanyaan").notNull(),
-    figur: jsonb("figur"),
+    figur: jsonb("figur").$type<FigurTersimpan>(),
     opsi: jsonb("opsi").$type<OpsiSoal[]>().notNull(),
     kunci: text("kunci"),
     pembahasan: jsonb("pembahasan").$type<Pembahasan>().notNull(),

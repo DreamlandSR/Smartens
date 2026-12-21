@@ -1,0 +1,4367 @@
+{
+  "batch": "tiu-penalaran-matriks-20261221-a",
+  "dibuat": {
+    "alat": "figural-generate",
+    "model": "generator-figural-v1",
+    "tanggal": "2026-12-21"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf F angka 1 huruf b angka 3) huruf c)",
+  "soal": [
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-01",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387350,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "2 segilima kosong"
+        },
+        {
+          "k": "B",
+          "teks": "2 segilima terisi"
+        },
+        {
+          "k": "C",
+          "teks": "2 persegi kosong"
+        },
+        {
+          "k": "D",
+          "teks": "3 segilima kosong"
+        },
+        {
+          "k": "E",
+          "teks": "2 belah ketupat kosong"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap kolom memakai satu bentuk: kolom 1 belah ketupat, kolom 2 persegi, kolom 3 segilima.",
+          "Jumlah bentuk pada baris 1, 2, 3 berturut-turut 1, 3, 2.",
+          "Kotak baris 3 kolom 3 harus berisi: 2 segilima kosong. Jawaban: A."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap kolom memakai satu bentuk: kolom 1 belah ketupat, kolom 2 persegi, kolom 3 segilima; jumlah bentuk pada baris 1, 2, 3 berturut-turut 1, 3, 2. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-02",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387351,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "2 belah ketupat terisi"
+        },
+        {
+          "k": "B",
+          "teks": "belah ketupat kosong"
+        },
+        {
+          "k": "C",
+          "teks": "belah ketupat terisi"
+        },
+        {
+          "k": "D",
+          "teks": "persegi terisi"
+        },
+        {
+          "k": "E",
+          "teks": "bintang terisi"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris memakai satu bentuk: baris 1 persegi, baris 2 bintang, baris 3 belah ketupat.",
+          "Jumlah bentuk pada kolom 1, 2, 3 berturut-turut 3, 2, 1.",
+          "Kotak baris 3 kolom 3 harus berisi: belah ketupat terisi. Jawaban: C."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris memakai satu bentuk: baris 1 persegi, baris 2 bintang, baris 3 belah ketupat; jumlah bentuk pada kolom 1, 2, 3 berturut-turut 3, 2, 1. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-03",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387352,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "3 bintang terisi"
+        },
+        {
+          "k": "B",
+          "teks": "3 lingkaran terisi"
+        },
+        {
+          "k": "C",
+          "teks": "3 segilima terisi"
+        },
+        {
+          "k": "D",
+          "teks": "3 segilima kosong"
+        },
+        {
+          "k": "E",
+          "teks": "2 segilima terisi"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris memakai satu bentuk: baris 1 lingkaran, baris 2 bintang, baris 3 segilima.",
+          "Jumlah bentuk pada kolom 1, 2, 3 berturut-turut 2, 1, 3.",
+          "Kotak baris 3 kolom 3 harus berisi: 3 segilima terisi. Jawaban: C."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris memakai satu bentuk: baris 1 lingkaran, baris 2 bintang, baris 3 segilima; jumlah bentuk pada kolom 1, 2, 3 berturut-turut 2, 1, 3. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-04",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387353,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "2 lingkaran kosong"
+        },
+        {
+          "k": "B",
+          "teks": "2 belah ketupat kosong"
+        },
+        {
+          "k": "C",
+          "teks": "3 belah ketupat kosong"
+        },
+        {
+          "k": "D",
+          "teks": "2 belah ketupat terisi"
+        },
+        {
+          "k": "E",
+          "teks": "2 bintang kosong"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris memakai satu bentuk: baris 1 bintang, baris 2 lingkaran, baris 3 belah ketupat.",
+          "Jumlah bentuk pada kolom 1, 2, 3 berturut-turut 3, 1, 2.",
+          "Kotak baris 3 kolom 3 harus berisi: 2 belah ketupat kosong. Jawaban: B."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris memakai satu bentuk: baris 1 bintang, baris 2 lingkaran, baris 3 belah ketupat; jumlah bentuk pada kolom 1, 2, 3 berturut-turut 3, 1, 2. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-05",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387354,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "2 belah ketupat kosong"
+        },
+        {
+          "k": "B",
+          "teks": "3 lingkaran kosong"
+        },
+        {
+          "k": "C",
+          "teks": "3 belah ketupat kosong"
+        },
+        {
+          "k": "D",
+          "teks": "3 persegi kosong"
+        },
+        {
+          "k": "E",
+          "teks": "3 belah ketupat terisi"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap kolom memakai satu bentuk: kolom 1 lingkaran, kolom 2 persegi, kolom 3 belah ketupat.",
+          "Jumlah bentuk pada baris 1, 2, 3 berturut-turut 2, 1, 3.",
+          "Kotak baris 3 kolom 3 harus berisi: 3 belah ketupat kosong. Jawaban: C."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap kolom memakai satu bentuk: kolom 1 lingkaran, kolom 2 persegi, kolom 3 belah ketupat; jumlah bentuk pada baris 1, 2, 3 berturut-turut 2, 1, 3. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-06",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387355,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "3 persegi kosong"
+        },
+        {
+          "k": "B",
+          "teks": "3 bintang kosong"
+        },
+        {
+          "k": "C",
+          "teks": "2 segilima kosong"
+        },
+        {
+          "k": "D",
+          "teks": "3 segilima terisi"
+        },
+        {
+          "k": "E",
+          "teks": "3 segilima kosong"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap kolom memakai satu bentuk: kolom 1 bintang, kolom 2 persegi, kolom 3 segilima.",
+          "Jumlah bentuk pada baris 1, 2, 3 berturut-turut 1, 2, 3.",
+          "Kotak baris 3 kolom 3 harus berisi: 3 segilima kosong. Jawaban: E."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap kolom memakai satu bentuk: kolom 1 bintang, kolom 2 persegi, kolom 3 segilima; jumlah bentuk pada baris 1, 2, 3 berturut-turut 1, 2, 3. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-07",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387356,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "3 lingkaran kosong"
+        },
+        {
+          "k": "B",
+          "teks": "3 segilima terisi"
+        },
+        {
+          "k": "C",
+          "teks": "3 belah ketupat terisi"
+        },
+        {
+          "k": "D",
+          "teks": "3 lingkaran terisi"
+        },
+        {
+          "k": "E",
+          "teks": "2 lingkaran terisi"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris memakai satu bentuk: baris 1 belah ketupat, baris 2 segilima, baris 3 lingkaran.",
+          "Jumlah bentuk pada kolom 1, 2, 3 berturut-turut 1, 2, 3.",
+          "Kotak baris 3 kolom 3 harus berisi: 3 lingkaran terisi. Jawaban: D."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris memakai satu bentuk: baris 1 belah ketupat, baris 2 segilima, baris 3 lingkaran; jumlah bentuk pada kolom 1, 2, 3 berturut-turut 1, 2, 3. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-08",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387357,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "2 lingkaran kosong"
+        },
+        {
+          "k": "B",
+          "teks": "2 belah ketupat kosong"
+        },
+        {
+          "k": "C",
+          "teks": "2 belah ketupat terisi"
+        },
+        {
+          "k": "D",
+          "teks": "2 segilima kosong"
+        },
+        {
+          "k": "E",
+          "teks": "3 belah ketupat kosong"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris memakai satu bentuk: baris 1 lingkaran, baris 2 segilima, baris 3 belah ketupat.",
+          "Jumlah bentuk pada kolom 1, 2, 3 berturut-turut 3, 1, 2.",
+          "Kotak baris 3 kolom 3 harus berisi: 2 belah ketupat kosong. Jawaban: B."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris memakai satu bentuk: baris 1 lingkaran, baris 2 segilima, baris 3 belah ketupat; jumlah bentuk pada kolom 1, 2, 3 berturut-turut 3, 1, 2. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-09",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "mudah",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387358,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "2 lingkaran kosong"
+        },
+        {
+          "k": "B",
+          "teks": "3 belah ketupat kosong"
+        },
+        {
+          "k": "C",
+          "teks": "2 persegi kosong"
+        },
+        {
+          "k": "D",
+          "teks": "2 belah ketupat terisi"
+        },
+        {
+          "k": "E",
+          "teks": "2 belah ketupat kosong"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap kolom memakai satu bentuk: kolom 1 lingkaran, kolom 2 persegi, kolom 3 belah ketupat.",
+          "Jumlah bentuk pada baris 1, 2, 3 berturut-turut 1, 3, 2.",
+          "Kotak baris 3 kolom 3 harus berisi: 2 belah ketupat kosong. Jawaban: E."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap kolom memakai satu bentuk: kolom 1 lingkaran, kolom 2 persegi, kolom 3 belah ketupat; jumlah bentuk pada baris 1, 2, 3 berturut-turut 1, 3, 2. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-10",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387359,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "persegi kosong"
+        },
+        {
+          "k": "B",
+          "teks": "bintang terisi"
+        },
+        {
+          "k": "C",
+          "teks": "belah ketupat terisi"
+        },
+        {
+          "k": "D",
+          "teks": "2 bintang terisi"
+        },
+        {
+          "k": "E",
+          "teks": "persegi terisi"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris dan setiap kolom memuat bintang, persegi, dan belah ketupat masing-masing satu kali.",
+          "Jumlah bentuk pada kolom 1, 2, 3 berturut-turut 3, 2, 1.",
+          "Kotak baris 3 kolom 3 harus berisi: persegi terisi. Jawaban: E."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris dan setiap kolom memuat bintang, persegi, dan belah ketupat masing-masing satu kali; jumlah bentuk pada kolom 1, 2, 3 berturut-turut 3, 2, 1. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-11",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387360,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "3 bintang terisi"
+        },
+        {
+          "k": "B",
+          "teks": "segilima terisi"
+        },
+        {
+          "k": "C",
+          "teks": "3 persegi terisi"
+        },
+        {
+          "k": "D",
+          "teks": "3 segilima terisi"
+        },
+        {
+          "k": "E",
+          "teks": "3 bintang kosong"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris dan setiap kolom memuat bintang, persegi, dan segilima masing-masing satu kali.",
+          "Jumlah bentuk pada kolom 1, 2, 3 berturut-turut 2, 1, 3.",
+          "Kotak baris 3 kolom 3 harus berisi: 3 bintang terisi. Jawaban: A."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris dan setiap kolom memuat bintang, persegi, dan segilima masing-masing satu kali; jumlah bentuk pada kolom 1, 2, 3 berturut-turut 2, 1, 3. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-12",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387361,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "2 belah ketupat kosong"
+        },
+        {
+          "k": "B",
+          "teks": "2 belah ketupat terisi"
+        },
+        {
+          "k": "C",
+          "teks": "2 segilima terisi"
+        },
+        {
+          "k": "D",
+          "teks": "3 belah ketupat terisi"
+        },
+        {
+          "k": "E",
+          "teks": "bintang terisi"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris dan setiap kolom memuat belah ketupat, segilima, dan bintang masing-masing satu kali.",
+          "Jumlah bentuk pada kolom 1, 2, 3 berturut-turut 3, 1, 2.",
+          "Kotak baris 3 kolom 3 harus berisi: 2 belah ketupat terisi. Jawaban: B."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris dan setiap kolom memuat belah ketupat, segilima, dan bintang masing-masing satu kali; jumlah bentuk pada kolom 1, 2, 3 berturut-turut 3, 1, 2. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-13",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387362,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "belah ketupat kosong"
+        },
+        {
+          "k": "B",
+          "teks": "segilima kosong"
+        },
+        {
+          "k": "C",
+          "teks": "lingkaran kosong"
+        },
+        {
+          "k": "D",
+          "teks": "segilima terisi"
+        },
+        {
+          "k": "E",
+          "teks": "2 segilima kosong"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris dan setiap kolom memuat segilima, belah ketupat, dan lingkaran masing-masing satu kali.",
+          "Jumlah bentuk pada kolom 1, 2, 3 berturut-turut 2, 3, 1.",
+          "Kotak baris 3 kolom 3 harus berisi: segilima kosong. Jawaban: B."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris dan setiap kolom memuat segilima, belah ketupat, dan lingkaran masing-masing satu kali; jumlah bentuk pada kolom 1, 2, 3 berturut-turut 2, 3, 1. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-14",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387363,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "2 lingkaran terisi"
+        },
+        {
+          "k": "B",
+          "teks": "2 persegi terisi"
+        },
+        {
+          "k": "C",
+          "teks": "3 lingkaran terisi"
+        },
+        {
+          "k": "D",
+          "teks": "3 persegi terisi"
+        },
+        {
+          "k": "E",
+          "teks": "3 lingkaran kosong"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris dan setiap kolom memuat persegi, lingkaran, dan belah ketupat masing-masing satu kali.",
+          "Jumlah bentuk pada kolom 1, 2, 3 berturut-turut 1, 2, 3.",
+          "Kotak baris 3 kolom 3 harus berisi: 3 lingkaran terisi. Jawaban: C."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris dan setiap kolom memuat persegi, lingkaran, dan belah ketupat masing-masing satu kali; jumlah bentuk pada kolom 1, 2, 3 berturut-turut 1, 2, 3. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-15",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387364,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "2 lingkaran terisi"
+        },
+        {
+          "k": "B",
+          "teks": "persegi terisi"
+        },
+        {
+          "k": "C",
+          "teks": "2 belah ketupat terisi"
+        },
+        {
+          "k": "D",
+          "teks": "2 lingkaran kosong"
+        },
+        {
+          "k": "E",
+          "teks": "3 lingkaran terisi"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris dan setiap kolom memuat lingkaran, belah ketupat, dan persegi masing-masing satu kali.",
+          "Jumlah bentuk pada kolom 1, 2, 3 berturut-turut 3, 1, 2.",
+          "Kotak baris 3 kolom 3 harus berisi: 2 lingkaran terisi. Jawaban: A."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris dan setiap kolom memuat lingkaran, belah ketupat, dan persegi masing-masing satu kali; jumlah bentuk pada kolom 1, 2, 3 berturut-turut 3, 1, 2. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-16",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387365,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "3 persegi kosong"
+        },
+        {
+          "k": "B",
+          "teks": "3 segilima kosong"
+        },
+        {
+          "k": "C",
+          "teks": "3 belah ketupat terisi"
+        },
+        {
+          "k": "D",
+          "teks": "2 belah ketupat kosong"
+        },
+        {
+          "k": "E",
+          "teks": "3 belah ketupat kosong"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris dan setiap kolom memuat belah ketupat, segilima, dan persegi masing-masing satu kali.",
+          "Jumlah bentuk pada kolom 1, 2, 3 berturut-turut 2, 1, 3.",
+          "Kotak baris 3 kolom 3 harus berisi: 3 belah ketupat kosong. Jawaban: E."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris dan setiap kolom memuat belah ketupat, segilima, dan persegi masing-masing satu kali; jumlah bentuk pada kolom 1, 2, 3 berturut-turut 2, 1, 3. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-17",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387366,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "3 bintang kosong"
+        },
+        {
+          "k": "B",
+          "teks": "3 segilima kosong"
+        },
+        {
+          "k": "C",
+          "teks": "2 segilima kosong"
+        },
+        {
+          "k": "D",
+          "teks": "2 bintang kosong"
+        },
+        {
+          "k": "E",
+          "teks": "2 persegi kosong"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris dan setiap kolom memuat segilima, bintang, dan persegi masing-masing satu kali.",
+          "Jumlah bentuk pada kolom 1, 2, 3 berturut-turut 1, 3, 2.",
+          "Kotak baris 3 kolom 3 harus berisi: 2 bintang kosong. Jawaban: D."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris dan setiap kolom memuat segilima, bintang, dan persegi masing-masing satu kali; jumlah bentuk pada kolom 1, 2, 3 berturut-turut 1, 3, 2. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-18",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387367,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "2 segilima terisi"
+        },
+        {
+          "k": "B",
+          "teks": "3 belah ketupat terisi"
+        },
+        {
+          "k": "C",
+          "teks": "3 segilima terisi"
+        },
+        {
+          "k": "D",
+          "teks": "3 bintang terisi"
+        },
+        {
+          "k": "E",
+          "teks": "bintang terisi"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris dan setiap kolom memuat bintang, segilima, dan belah ketupat masing-masing satu kali.",
+          "Jumlah bentuk pada kolom 1, 2, 3 berturut-turut 2, 1, 3.",
+          "Kotak baris 3 kolom 3 harus berisi: 3 segilima terisi. Jawaban: C."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris dan setiap kolom memuat bintang, segilima, dan belah ketupat masing-masing satu kali; jumlah bentuk pada kolom 1, 2, 3 berturut-turut 2, 1, 3. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-19",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387368,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "2 lingkaran terisi"
+        },
+        {
+          "k": "B",
+          "teks": "belah ketupat terisi"
+        },
+        {
+          "k": "C",
+          "teks": "lingkaran kosong"
+        },
+        {
+          "k": "D",
+          "teks": "persegi terisi"
+        },
+        {
+          "k": "E",
+          "teks": "lingkaran terisi"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris dan setiap kolom memuat lingkaran, persegi, dan belah ketupat masing-masing satu kali.",
+          "Jumlah bentuk pada kolom 1, 2, 3 berturut-turut 3, 2, 1.",
+          "Kotak baris 3 kolom 3 harus berisi: lingkaran terisi. Jawaban: E."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris dan setiap kolom memuat lingkaran, persegi, dan belah ketupat masing-masing satu kali; jumlah bentuk pada kolom 1, 2, 3 berturut-turut 3, 2, 1. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-20",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387369,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "3 segilima kosong"
+        },
+        {
+          "k": "B",
+          "teks": "3 bintang kosong"
+        },
+        {
+          "k": "C",
+          "teks": "segilima kosong"
+        },
+        {
+          "k": "D",
+          "teks": "3 belah ketupat kosong"
+        },
+        {
+          "k": "E",
+          "teks": "3 belah ketupat terisi"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris dan setiap kolom memuat segilima, belah ketupat, dan bintang masing-masing satu kali.",
+          "Jumlah bentuk pada kolom 1, 2, 3 berturut-turut 2, 1, 3.",
+          "Kotak baris 3 kolom 3 harus berisi: 3 belah ketupat kosong. Jawaban: D."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris dan setiap kolom memuat segilima, belah ketupat, dan bintang masing-masing satu kali; jumlah bentuk pada kolom 1, 2, 3 berturut-turut 2, 1, 3. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-21",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387370,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "bintang terisi"
+        },
+        {
+          "k": "B",
+          "teks": "belah ketupat terisi"
+        },
+        {
+          "k": "C",
+          "teks": "segilima terisi"
+        },
+        {
+          "k": "D",
+          "teks": "2 bintang terisi"
+        },
+        {
+          "k": "E",
+          "teks": "2 segilima terisi"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris dan setiap kolom memuat segilima, belah ketupat, dan bintang masing-masing satu kali.",
+          "Jumlah bentuk pada kolom 1, 2, 3 berturut-turut 3, 2, 1.",
+          "Kotak baris 3 kolom 3 harus berisi: segilima terisi. Jawaban: C."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris dan setiap kolom memuat segilima, belah ketupat, dan bintang masing-masing satu kali; jumlah bentuk pada kolom 1, 2, 3 berturut-turut 3, 2, 1. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-22",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387371,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "persegi terisi"
+        },
+        {
+          "k": "B",
+          "teks": "bintang kosong"
+        },
+        {
+          "k": "C",
+          "teks": "bintang terisi"
+        },
+        {
+          "k": "D",
+          "teks": "2 bintang terisi"
+        },
+        {
+          "k": "E",
+          "teks": "segilima terisi"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris dan setiap kolom memuat bintang, segilima, dan persegi masing-masing satu kali.",
+          "Jumlah bentuk pada kolom 1, 2, 3 berturut-turut 3, 2, 1.",
+          "Kotak baris 3 kolom 3 harus berisi: bintang terisi. Jawaban: C."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris dan setiap kolom memuat bintang, segilima, dan persegi masing-masing satu kali; jumlah bentuk pada kolom 1, 2, 3 berturut-turut 3, 2, 1. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-23",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387372,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "bintang kosong"
+        },
+        {
+          "k": "B",
+          "teks": "belah ketupat kosong"
+        },
+        {
+          "k": "C",
+          "teks": "3 belah ketupat kosong"
+        },
+        {
+          "k": "D",
+          "teks": "segilima kosong"
+        },
+        {
+          "k": "E",
+          "teks": "2 bintang kosong"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris dan setiap kolom memuat bintang, segilima, dan belah ketupat masing-masing satu kali.",
+          "Jumlah bentuk pada kolom 1, 2, 3 berturut-turut 2, 3, 1.",
+          "Kotak baris 3 kolom 3 harus berisi: bintang kosong. Jawaban: A."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris dan setiap kolom memuat bintang, segilima, dan belah ketupat masing-masing satu kali; jumlah bentuk pada kolom 1, 2, 3 berturut-turut 2, 3, 1. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-24",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "sedang",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387373,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "2 segilima kosong"
+        },
+        {
+          "k": "B",
+          "teks": "3 lingkaran kosong"
+        },
+        {
+          "k": "C",
+          "teks": "2 lingkaran kosong"
+        },
+        {
+          "k": "D",
+          "teks": "2 lingkaran terisi"
+        },
+        {
+          "k": "E",
+          "teks": "bintang kosong"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris dan setiap kolom memuat lingkaran, segilima, dan bintang masing-masing satu kali.",
+          "Jumlah bentuk pada kolom 1, 2, 3 berturut-turut 3, 1, 2.",
+          "Kotak baris 3 kolom 3 harus berisi: 2 lingkaran kosong. Jawaban: C."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris dan setiap kolom memuat lingkaran, segilima, dan bintang masing-masing satu kali; jumlah bentuk pada kolom 1, 2, 3 berturut-turut 3, 1, 2. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-25",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "sulit",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387374,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "3 persegi kosong"
+        },
+        {
+          "k": "B",
+          "teks": "2 bintang kosong"
+        },
+        {
+          "k": "C",
+          "teks": "bintang terisi"
+        },
+        {
+          "k": "D",
+          "teks": "3 bintang terisi"
+        },
+        {
+          "k": "E",
+          "teks": "2 persegi kosong"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris dan setiap kolom memuat bintang, persegi, dan lingkaran masing-masing satu kali.",
+          "Setiap baris dan setiap kolom memuat jumlah 1, 2, dan 3 masing-masing satu kali.",
+          "Isi berselang-seling seperti papan catur; pojok kiri atas kosong.",
+          "Kotak baris 3 kolom 3 harus berisi: 2 persegi kosong. Jawaban: E."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris dan setiap kolom memuat bintang, persegi, dan lingkaran masing-masing satu kali; setiap baris dan setiap kolom memuat jumlah 1, 2, dan 3 masing-masing satu kali; isi berselang-seling seperti papan catur; pojok kiri atas kosong. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-26",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "sulit",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387375,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "belah ketupat kosong"
+        },
+        {
+          "k": "B",
+          "teks": "2 belah ketupat terisi"
+        },
+        {
+          "k": "C",
+          "teks": "lingkaran kosong"
+        },
+        {
+          "k": "D",
+          "teks": "lingkaran terisi"
+        },
+        {
+          "k": "E",
+          "teks": "segilima kosong"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris dan setiap kolom memuat belah ketupat, lingkaran, dan segilima masing-masing satu kali.",
+          "Setiap baris dan setiap kolom memuat jumlah 1, 2, dan 3 masing-masing satu kali.",
+          "Isi berselang-seling seperti papan catur; pojok kiri atas kosong.",
+          "Kotak baris 3 kolom 3 harus berisi: lingkaran kosong. Jawaban: C."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris dan setiap kolom memuat belah ketupat, lingkaran, dan segilima masing-masing satu kali; setiap baris dan setiap kolom memuat jumlah 1, 2, dan 3 masing-masing satu kali; isi berselang-seling seperti papan catur; pojok kiri atas kosong. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-27",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "sulit",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387376,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "persegi terisi"
+        },
+        {
+          "k": "B",
+          "teks": "persegi kosong"
+        },
+        {
+          "k": "C",
+          "teks": "segilima terisi"
+        },
+        {
+          "k": "D",
+          "teks": "2 bintang kosong"
+        },
+        {
+          "k": "E",
+          "teks": "bintang terisi"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris dan setiap kolom memuat bintang, persegi, dan segilima masing-masing satu kali.",
+          "Setiap baris dan setiap kolom memuat jumlah 1, 2, dan 3 masing-masing satu kali.",
+          "Isi berselang-seling seperti papan catur; pojok kiri atas terisi.",
+          "Kotak baris 3 kolom 3 harus berisi: persegi terisi. Jawaban: A."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris dan setiap kolom memuat bintang, persegi, dan segilima masing-masing satu kali; setiap baris dan setiap kolom memuat jumlah 1, 2, dan 3 masing-masing satu kali; isi berselang-seling seperti papan catur; pojok kiri atas terisi. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-28",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "sulit",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387377,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "belah-ketupat",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "3 segilima terisi"
+        },
+        {
+          "k": "B",
+          "teks": "2 belah ketupat terisi"
+        },
+        {
+          "k": "C",
+          "teks": "3 belah ketupat terisi"
+        },
+        {
+          "k": "D",
+          "teks": "3 persegi terisi"
+        },
+        {
+          "k": "E",
+          "teks": "3 belah ketupat kosong"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris dan setiap kolom memuat segilima, belah ketupat, dan persegi masing-masing satu kali.",
+          "Setiap baris dan setiap kolom memuat jumlah 1, 2, dan 3 masing-masing satu kali.",
+          "Isi berselang-seling seperti papan catur; pojok kiri atas terisi.",
+          "Kotak baris 3 kolom 3 harus berisi: 3 belah ketupat terisi. Jawaban: C."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris dan setiap kolom memuat segilima, belah ketupat, dan persegi masing-masing satu kali; setiap baris dan setiap kolom memuat jumlah 1, 2, dan 3 masing-masing satu kali; isi berselang-seling seperti papan catur; pojok kiri atas terisi. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-29",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "sulit",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387378,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "segilima",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "2 lingkaran terisi"
+        },
+        {
+          "k": "B",
+          "teks": "3 lingkaran terisi"
+        },
+        {
+          "k": "C",
+          "teks": "segilima kosong"
+        },
+        {
+          "k": "D",
+          "teks": "3 persegi terisi"
+        },
+        {
+          "k": "E",
+          "teks": "3 lingkaran kosong"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris dan setiap kolom memuat lingkaran, segilima, dan persegi masing-masing satu kali.",
+          "Setiap baris dan setiap kolom memuat jumlah 1, 2, dan 3 masing-masing satu kali.",
+          "Isi berselang-seling seperti papan catur; pojok kiri atas terisi.",
+          "Kotak baris 3 kolom 3 harus berisi: 3 lingkaran terisi. Jawaban: B."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris dan setiap kolom memuat lingkaran, segilima, dan persegi masing-masing satu kali; setiap baris dan setiap kolom memuat jumlah 1, 2, dan 3 masing-masing satu kali; isi berselang-seling seperti papan catur; pojok kiri atas terisi. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    },
+    {
+      "id": "tiu-penalaran-matriks-20261221-a-30",
+      "subtes": "TIU",
+      "topik": "penalaran-matriks",
+      "kesulitan": "sulit",
+      "tipe": "figural",
+      "pertanyaan": "Perhatikan susunan gambar 3 × 3 berikut. Gambar manakah yang tepat untuk mengisi kotak bertanda tanya?",
+      "figur": {
+        "generator": "penalaran-matriks",
+        "versi": 1,
+        "seed": 446387379,
+        "tampilan": {
+          "tata": "matriks",
+          "panel": [
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            null
+          ],
+          "opsi": [
+            {
+              "bentuk": "persegi",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 3,
+              "titik": null
+            },
+            {
+              "bentuk": "lingkaran",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "terisi",
+              "rotasi": 0,
+              "jumlah": 2,
+              "titik": null
+            },
+            {
+              "bentuk": "bintang",
+              "isi": "kosong",
+              "rotasi": 0,
+              "jumlah": 1,
+              "titik": null
+            }
+          ]
+        }
+      },
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "3 persegi kosong"
+        },
+        {
+          "k": "B",
+          "teks": "lingkaran terisi"
+        },
+        {
+          "k": "C",
+          "teks": "bintang terisi"
+        },
+        {
+          "k": "D",
+          "teks": "2 bintang terisi"
+        },
+        {
+          "k": "E",
+          "teks": "bintang kosong"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Periksa pola tiap baris dan tiap kolom.",
+          "Setiap baris dan setiap kolom memuat bintang, lingkaran, dan persegi masing-masing satu kali.",
+          "Setiap baris dan setiap kolom memuat jumlah 1, 2, dan 3 masing-masing satu kali.",
+          "Isi berselang-seling seperti papan catur; pojok kiri atas terisi.",
+          "Kotak baris 3 kolom 3 harus berisi: bintang terisi. Jawaban: C."
+        ],
+        "trik": "Periksa satu ciri dulu (bentuk, arah, jumlah, isi, atau posisi titik), lalu coret opsi yang tidak sesuai dengan ciri itu."
+      },
+      "versiSederhana": "Polanya: setiap baris dan setiap kolom memuat bintang, lingkaran, dan persegi masing-masing satu kali; setiap baris dan setiap kolom memuat jumlah 1, 2, dan 3 masing-masing satu kali; isi berselang-seling seperti papan catur; pojok kiri atas terisi. Jadi, isi kotak terakhir agar pola baris dan kolomnya tetap sama."
+    }
+  ]
+}

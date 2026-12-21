@@ -95,13 +95,16 @@ test("tinjauan: filter, pintasan keyboard, setujui, tolak, edit", async ({ page,
   await page.goto("/admin");
   await axe(page);
   await expect(
-    page.getByRole("heading", { name: /Peta cakupan soal \(9 terverifikasi\)/ }),
+    page.getByRole("heading", { name: /Peta cakupan soal \(99 terverifikasi\)/ }),
   ).toBeVisible();
   await page.goto("/admin/laporan");
   // Isi bergantung pada spec lain (latihan mengirim laporan); cukup pastikan halaman tampil.
   await expect(page.getByRole("heading", { name: "Laporan soal dari peserta" })).toBeVisible();
   await page.goto("/admin/impor");
-  await expect(page.getByRole("table")).toContainText("30");
+  // 30 soal batch uji + 90 soal figural
+  await expect(
+    page.getByRole("table").getByRole("cell", { name: "120", exact: true }),
+  ).toBeVisible();
 });
 
 test("halaman admin tinjau muat di 360 px", async ({ page, isMobile }) => {

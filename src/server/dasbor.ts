@@ -22,11 +22,7 @@ import { KODE_SKEMA_UMUM } from "./analisis";
 
 type Aktor = Pick<Pengguna, "id">;
 const SUBTES = ["TWK", "TIU", "TKP"] as const;
-const soalTersedia = and(
-  ne(soal.status, "ditolak"),
-  ne(soal.tipe, "figural"),
-  inArray(soal.subtesKode, [...SUBTES]),
-);
+const soalTersedia = and(ne(soal.status, "ditolak"), inArray(soal.subtesKode, [...SUBTES]));
 
 export async function ringkasanDasbor(db: Db, aktor: Aktor, sekarang = new Date()) {
   const zona = await zonaPengguna(db, aktor.id);

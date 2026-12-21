@@ -213,11 +213,12 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-20: TIU figural
 
-- Status: todo · User story: US-15
+- Status: review · User story: US-15
 - Kriteria penerimaan:
-  - [ ] Generator SVG deterministik untuk serial, analogi, penalaran matriks (+ teks alternatif)
-  - [ ] `figural-generate` + `/bahas-figural` → `content/figural/`; impor seperti soal lain
-  - [ ] Simulasi memakai figural sesuai kuota topik; tampil jelas di 360 px dan mode gelap
+  - [x] Generator SVG deterministik untuk serial, analogi, penalaran matriks (+ teks alternatif)
+  - [x] `figural-generate` + `/bahas-figural` → `content/figural/`; impor seperti soal lain
+  - [x] Simulasi memakai figural sesuai kuota topik; tampil jelas di 360 px dan mode gelap
+- Catatan: 90 soal figural awal (30 per topik, campuran 9/15/6) berstatus `perlu_ditinjau` setelah impor. Analogi diperiksa tidak ambigu terhadap semua perubahan lain di pustaka (termasuk pencerminan). Gambar, opsi, dan kunci figural tidak bisa disunting di form admin; soal yang gambarnya bermasalah ditolak. Pembahasan otomatis ditulis kode; `/bahas-figural` opsional.
 
 ## T-21: Admin — kisi-kisi turunan & pengaturan
 

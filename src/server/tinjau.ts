@@ -115,7 +115,10 @@ export async function editSoal(
   pastikanAdmin(aktor);
   const [lama] = await db.select().from(soal).where(eq(soal.id, id));
   if (!lama) throw new Error("Soal tidak ditemukan");
-  const v = isiSoalSchema.parse({ ...isi, subtes: lama.subtesKode, tipe: lama.tipe });
+  // Soal figural: gambar, teks alternatif opsi, dan kunci berasal dari generator, tidak disunting.
+  const tetap =
+    lama.tipe === "figural" ? { opsi: lama.opsi, kunci: lama.kunci as IsiSoal["kunci"] } : {};
+  const v = isiSoalSchema.parse({ ...isi, ...tetap, subtes: lama.subtesKode, tipe: lama.tipe });
   const baru = {
     kesulitan: v.kesulitan,
     pertanyaan: v.pertanyaan,

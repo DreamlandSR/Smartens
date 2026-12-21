@@ -299,6 +299,7 @@ export function LayarCat({ sesi }: { sesi: SesiKlien }) {
               status: "terverifikasi",
               pertanyaan: s.pertanyaan,
               opsi: s.opsi,
+              figur: s.figur,
             }}
             nomor={aktif + 1}
             nama={`jawaban-${s.posisi}`}

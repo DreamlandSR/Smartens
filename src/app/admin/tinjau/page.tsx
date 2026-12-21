@@ -3,6 +3,7 @@ import Link from "next/link";
 import { asc, isNull } from "drizzle-orm";
 import { TampilanPembahasan } from "@/components/soal/tampilan-pembahasan";
 import { TampilanSoal } from "@/components/soal/tampilan-soal";
+import { tampilanDari } from "@/lib/figural/model";
 import { getDb } from "@/db/client";
 import { topik } from "@/db/schema";
 import { formatWaktu } from "@/lib/tampilan/format-waktu";
@@ -191,6 +192,7 @@ export default async function HalamanTinjau({ searchParams }: PageProps<"/admin/
                 status: aktif.status,
                 pertanyaan: aktif.pertanyaan,
                 opsi: aktif.opsi,
+                figur: tampilanDari(aktif.figur),
               }}
               nonaktif
             />

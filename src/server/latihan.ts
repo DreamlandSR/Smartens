@@ -2,7 +2,6 @@
  * Latihan per topik (US-08). Semua fungsi menerima pengguna dari sesi (requireUser) dan hanya
  * membaca/menulis data miliknya. Kunci, bobot, dan pembahasan baru dikirim SETELAH menjawab.
  * Soal `ditolak` tidak pernah tampil; soal `perlu_ditinjau` tampil berlabel.
- * Soal figural belum ditampilkan sampai penampil figural tersedia.
  */
 import { and, asc, eq, inArray, isNull, ne, sql } from "drizzle-orm";
 import { z } from "zod";
@@ -10,6 +9,7 @@ import { jawabanLatihan, laporanSoal, soal, subtes, topik } from "@/db/schema";
 import type { Db } from "@/db/types";
 import { pilihSoalLatihan } from "@/lib/latihan/pilih";
 import { skorJawaban } from "@/lib/penilaian/skor";
+import { tampilanDari } from "@/lib/figural/model";
 import type { Pengguna } from "./akses";
 import { catatAktivitas, zonaPengguna } from "./aktivitas";
 
@@ -18,7 +18,7 @@ const HURUF = ["A", "B", "C", "D", "E"] as const;
 export const SUBTES_LATIHAN = ["TWK", "TIU", "TKP"] as const;
 export type SubtesLatihan = (typeof SUBTES_LATIHAN)[number];
 
-const tampilDiLatihan = and(ne(soal.status, "ditolak"), ne(soal.tipe, "figural"));
+const tampilDiLatihan = ne(soal.status, "ditolak");
 
 /**
  * Soal yang sedang dipakai di simulasi BERJALAN milik pengguna tidak boleh muncul/dinilai di
@@ -110,6 +110,7 @@ export async function soalLatihanBerikutnya(
       status: soal.status,
       pertanyaan: soal.pertanyaan,
       opsi: soal.opsi,
+      figur: soal.figur,
     })
     .from(soal)
     .innerJoin(subtes, eq(subtes.kode, soal.subtesKode))
@@ -119,6 +120,7 @@ export async function soalLatihanBerikutnya(
     ...s,
     status: s.status as "perlu_ditinjau" | "terverifikasi",
     opsi: s.opsi.map(({ k, teks }) => ({ k, teks })),
+    figur: tampilanDari(s.figur),
     sudahPernah: kandidat.find((k) => k.id === id)!.kaliDijawab > 0,
   };
 }

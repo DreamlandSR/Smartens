@@ -6,6 +6,8 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 
 ### Ditambahkan
 
+- T-20: soal TIU figural (serial, analogi, penalaran matriks) dari generator SVG deterministik (`pnpm figural:generate`, `/bahas-figural`); kunci dan teks alternatif dihitung kode dan diverifikasi ulang oleh `content:validate`; tampil di latihan, simulasi (sesuai kuota topik), hasil, dan tinjauan admin; 90 soal awal.
+
 - T-19: dasbor di `/beranda` — streak harian menurut zona waktu pengguna (latihan, simulasi, dan ulasan kartu dihitung), simulasi terakhir, saran berikutnya (kartu jatuh tempo, topik terlemah), progres latihan per subtes, dan 10 lencana pencapaian dengan progres; aktivitas kartu dan simulasi kini dicatat di `aktivitas_harian`.
 
 - T-18: `/analisis` dengan grafik skor simulasi per subtes (SVG dari server, garis ambang batas umum berlabel, teks alternatif, tabel alternatif bertaut ke hasil) dan 5 topik terlemah 30 hari terakhir (minimal 5 jawaban, latihan + simulasi) dengan tombol latihan; menu Analisis.

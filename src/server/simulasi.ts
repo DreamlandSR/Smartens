@@ -6,7 +6,7 @@
  * - Finalisasi idempoten; sesi lewat waktu difinalkan otomatis saat diakses.
  * Semua akses memfilter `user_id` pemilik: sesi orang lain diperlakukan seperti tidak ada (404).
  */
-import { and, eq, inArray, ne, sql } from "drizzle-orm";
+import { and, eq, inArray, sql } from "drizzle-orm";
 import { z } from "zod";
 import {
   jabatan,
@@ -31,6 +31,7 @@ import { buatAcak } from "@/lib/simulasi/acak";
 import { pilihSoalSimulasi, type HasilPemilihan } from "@/lib/simulasi/pilih-soal";
 import type { Pengguna } from "./akses";
 import { catatAktivitas } from "./aktivitas";
+import { tampilanDari } from "@/lib/figural/model";
 import { ambilSnapshotSeleksi } from "./pengaturan";
 
 type Aktor = Pick<Pengguna, "id">;
@@ -116,11 +117,7 @@ async function susunRencana(
         })
         .from(soal)
         .where(
-          and(
-            eq(soal.status, "terverifikasi"),
-            inArray(soal.subtesKode, ["TWK", "TIU", "TKP"]),
-            ne(soal.tipe, "figural"), // penampil figural menyusul (R2)
-          ),
+          and(eq(soal.status, "terverifikasi"), inArray(soal.subtesKode, ["TWK", "TIU", "TKP"])),
         ),
     ]);
     const pemilihan = pilihSoalSimulasi({
@@ -142,9 +139,7 @@ async function susunRencana(
   const stok = await db
     .select({ id: soal.id, kesulitan: soal.kesulitan })
     .from(soal)
-    .where(
-      and(eq(soal.status, "terverifikasi"), eq(soal.jabatanId, j.id), ne(soal.tipe, "figural")),
-    );
+    .where(and(eq(soal.status, "terverifikasi"), eq(soal.jabatanId, j.id)));
   const pemilihan = pilihSoalSimulasi({
     kuota: uji.kuota ?? { SKB: j.jumlahSoal },
     topik: [{ id: j.id, subtes: "SKB" }],
@@ -275,6 +270,7 @@ export async function ambilSesi(db: Db, aktor: Aktor, id: string, sekarang = new
         tipe: soal.tipe,
         pertanyaan: soal.pertanyaan,
         opsi: soal.opsi,
+        figur: soal.figur,
       })
       .from(soal)
       .where(inArray(soal.id, s.soalIds)),
@@ -298,6 +294,7 @@ export async function ambilSesi(db: Db, aktor: Aktor, id: string, sekarang = new
         subtes: r.subtes,
         pertanyaan: r.pertanyaan,
         opsi: r.opsi.map(({ k, teks }) => ({ k, teks })),
+        figur: tampilanDari(r.figur),
         pilihan: (j?.pilihan ?? null) as HurufOpsi | null,
         ragu: j?.ragu ?? false,
       };
@@ -457,6 +454,7 @@ export async function ambilHasil(db: Db, aktor: Aktor, id: string, sekarang = ne
         kunci: soal.kunci,
         pembahasan: soal.pembahasan,
         versiSederhana: soal.versiSederhana,
+        figur: soal.figur,
       })
       .from(soal)
       .innerJoin(subtesTabel, eq(subtesTabel.kode, soal.subtesKode))
@@ -486,7 +484,14 @@ export async function ambilHasil(db: Db, aktor: Aktor, id: string, sekarang = ne
                 s.jenis === "skb" ? snap.skb.bobot : snap.skd.bobot[r.subtes as "TWK" | "TIU"],
             };
       const skor = skorJawaban(r, pilihan, bobot);
-      return { posisi, ...r, pilihan, ragu: jawPeta.get(posisi)?.ragu ?? false, skor };
+      return {
+        posisi,
+        ...r,
+        figur: tampilanDari(r.figur),
+        pilihan,
+        ragu: jawPeta.get(posisi)?.ragu ?? false,
+        skor,
+      };
     }),
   };
 }
