@@ -11,7 +11,10 @@ import {
   setelSandiSementara,
 } from "@/server/admin-pengguna";
 import { getAuth } from "@/server/auth";
+import { bentukBersarang } from "@/lib/form-bersarang";
 import { setujuiMateri } from "@/server/belajar";
+import { setujuiSubtopik, ubahSubtopik } from "@/server/kisi-kisi";
+import { simpanPengaturan } from "@/server/pengaturan";
 import { requireAdmin } from "@/server/sesi";
 import { alasanTolak, editSoal, selesaikanLaporan, setujuiSoal, tolakSoal } from "@/server/tinjau";
 import { buatUndangan, undanganInput } from "@/server/undangan";
@@ -164,4 +167,51 @@ export async function aksiSetujuiMateri(fd: FormData): Promise<void> {
   await setujuiMateri(getDb(), admin, z.uuid().parse(fd.get("id")));
   revalidatePath("/admin/materi");
   revalidatePath("/belajar", "layout");
+}
+
+// ─── Pengaturan seleksi & kisi-kisi turunan (T-21) ──────────────────────────
+export type HasilPengaturan = {
+  galat?: string;
+  sukses?: string;
+  galatField?: Record<string, string>;
+};
+
+export async function aksiSimpanPengaturan(
+  _: HasilPengaturan,
+  fd: FormData,
+): Promise<HasilPengaturan> {
+  const admin = await requireAdmin();
+  try {
+    const h = await simpanPengaturan(getDb(), admin, bentukBersarang(fd.entries()));
+    if (!h.ok) return { galat: "Periksa kembali isian yang ditandai.", galatField: h.galat };
+    revalidatePath("/admin/pengaturan");
+    return {
+      sukses: h.berubah.length
+        ? `Pengaturan disimpan (${h.berubah.join(", ")}). Simulasi berikutnya memakai nilai baru.`
+        : "Tidak ada perubahan.",
+    };
+  } catch (e) {
+    return { galat: pesanGalat(e) };
+  }
+}
+
+export async function aksiSetujuiSubtopik(fd: FormData): Promise<void> {
+  const admin = await requireAdmin();
+  await setujuiSubtopik(getDb(), admin, z.uuid().parse(fd.get("id")));
+  revalidatePath("/admin/kisi-kisi");
+}
+
+export async function aksiUbahSubtopik(_: HasilAksi, fd: FormData): Promise<HasilAksi> {
+  const admin = await requireAdmin();
+  try {
+    await ubahSubtopik(getDb(), admin, {
+      id: String(fd.get("id") ?? ""),
+      nama: String(fd.get("nama") ?? ""),
+    });
+  } catch (e) {
+    if (e instanceof z.ZodError) return { galat: e.issues[0]?.message ?? "Isian tidak valid." };
+    return { galat: pesanGalat(e) };
+  }
+  revalidatePath("/admin/kisi-kisi");
+  return { sukses: "Nama disimpan." };
 }

@@ -62,6 +62,23 @@ async function main() {
       .set({ status: "terverifikasi", ditinjauPada: new Date() })
       .where(eq(soal.tipe, "figural"));
 
+    // Satu subtopik turunan berstatus draf untuk diuji di /admin/kisi-kisi.
+    const [induk] = await db
+      .select({ id: topik.id })
+      .from(topik)
+      .where(and(eq(topik.subtesKode, "TIU"), eq(topik.slug, "deret-angka")));
+    await db
+      .insert(topik)
+      .values({
+        subtesKode: "TIU",
+        parentId: induk.id,
+        slug: "deret-bertingkat-uji",
+        nama: "Deret bertingkat uji",
+        resmi: false,
+        status: "draf",
+      })
+      .onConflictDoNothing();
+
     const ada = await db.select().from(user).where(eq(user.email, E2E.admin.email));
     if (!ada.length) {
       const auth = buatAuth({
