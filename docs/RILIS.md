@@ -69,6 +69,21 @@ commit. Simpan hanya di `.env.local` (komputer Anda) dan pengaturan Vercel.
    (TWK 30, TIU 35, TKP 45) dan idealnya ≥ 2× agar simulasi kedua tidak mengulang soal.
    Peta cakupan di `/admin` menunjukkan topik yang masih kosong.
 
+### UAT R2 (belajar & analisis)
+
+R2 tidak menambah migrasi DB. Sebelum UAT, impor konten terbaru ke staging
+(`pnpm content:import`, termasuk `content/figural/` dan `content/materi/`).
+
+- [ ] Admin: `/admin/materi` setujui materi (kartunya ikut disetujui); `/admin/kisi-kisi` menunjukkan topik yang belum lengkap
+- [ ] Admin: tinjau soal figural (gambar jelas di 360 px dan mode gelap; opsi tidak bisa disunting)
+- [ ] Admin: `/admin/pengaturan` ubah lalu kembalikan satu nilai SKB; riwayat dan log audit bertambah
+- [ ] Peserta: `/belajar` → materi topik → "versi lebih sederhana" → latihan topik
+- [ ] Peserta: kartu hafalan "Ulangi"/"Sudah hafal"; jumlah jatuh tempo di beranda berkurang
+- [ ] Peserta: latihan dan simulasi dengan soal figural (gambar, teks alternatif, pembahasan setelah menjawab)
+- [ ] Peserta: `/analisis` setelah ≥ 2 simulasi selesai (grafik + tabel, topik terlemah)
+- [ ] Peserta: `/beranda` streak bertambah setelah latihan; lencana "langkah pertama" muncul
+- [ ] Akun: unduh data berisi kartu, aktivitas harian, dan lencana
+
 ## 4. Produksi (setelah persetujuan)
 
 1. Cadangan: di Neon, buat branch **`cadangan-pra-rilis-<tanggal>`** dari `main` (salinan instan).
