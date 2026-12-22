@@ -39,6 +39,11 @@ jobs:
     runs-on: ubuntu-latest
     needs: check
     timeout-minutes: 20
+    # Image resmi Playwright: Chromium + dependensi sistem sudah terpasang, jadi tidak ada lagi
+    # `apt-get` dari mirror Ubuntu (sebelumnya bisa macet >7 menit). Versi tag HARUS sama dengan
+    # `@playwright/test` di package.json; perbarui keduanya bersamaan.
+    container:
+      image: mcr.microsoft.com/playwright:v1.66.0-noble
     steps:
       - uses: actions/checkout@v5
       # pnpm harus terpasang SEBELUM setup-node: setup-node v5 otomatis menyalakan cache pnpm
@@ -49,6 +54,9 @@ jobs:
           node-version: 22
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - run: pnpm exec playwright install --with-deps chromium
+      - name: Pastikan versi Playwright sama dengan image
+        run: |
+          v=$(node -p "require('@playwright/test/package.json').version")
+          test "$v" = "1.66.0" || { echo "::error::@playwright/test $v ≠ image v1.66.0; perbarui tag image di ci.yml"; exit 1; }
       - run: pnpm build
       - run: pnpm e2e
