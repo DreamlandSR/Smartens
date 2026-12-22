@@ -180,7 +180,7 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-16: Materi — `/buat-materi`, impor, halaman belajar
 
-- Status: review · User story: US-11, US-12
+- Status: done · User story: US-11, US-12
 - Kriteria penerimaan:
   - [x] Perintah `/buat-materi`; skema + impor materi dan kartu
   - [x] `/belajar/[subtes]/[topik]`: ringkasan, versi sederhana, tautan ke latihan topik
@@ -189,7 +189,7 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-17: Kartu hafalan (Leitner)
 
-- Status: review · User story: US-11
+- Status: done · User story: US-11
 - Kriteria penerimaan:
   - [x] Kotak 1–5 dengan jeda 1/2/4/8/16 hari; tombol "sudah hafal"/"ulangi"; jumlah kartu jatuh tempo di dasbor
   - [x] Tes unit Leitner
@@ -197,7 +197,7 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-18: Analisis hasil
 
-- Status: review · User story: US-13
+- Status: done · User story: US-13
 - Kriteria penerimaan:
   - [x] Grafik skor per subtes per simulasi (dengan garis ambang batas umum), aksesibel (tabel alternatif)
   - [x] 5 topik terlemah (minimal 5 jawaban, 30 hari terakhir) + tombol latihan
@@ -205,7 +205,7 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-19: Dasbor, streak, lencana
 
-- Status: review · User story: US-14
+- Status: done · User story: US-14
 - Kriteria penerimaan:
   - [x] Progres per subtes, streak sesuai zona waktu pengguna, minimal 8 lencana (simulasi pertama, lolos ambang batas umum, streak 7/30 hari, 100/500 soal, semua topik dicoba, …)
   - [x] Tes unit streak lintas zona waktu
@@ -213,7 +213,7 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-20: TIU figural
 
-- Status: review · User story: US-15
+- Status: done · User story: US-15
 - Kriteria penerimaan:
   - [x] Generator SVG deterministik untuk serial, analogi, penalaran matriks (+ teks alternatif)
   - [x] `figural-generate` + `/bahas-figural` → `content/figural/`; impor seperti soal lain
@@ -222,7 +222,7 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-21: Admin — kisi-kisi turunan & pengaturan
 
-- Status: review · User story: US-04, US-10
+- Status: done · User story: US-04, US-10
 - Kriteria penerimaan:
   - [x] Setujui/ubah subtopik turunan; ubah pengaturan seleksi beserta rujukan (tercatat di audit)
   - [x] Laporan "konten belum lengkap" (tanpa versi sederhana/materi)
@@ -230,8 +230,13 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-22: QA & rilis R2
 
-- Status: todo
-- Kriteria penerimaan: review standar, UAT, deploy setelah persetujuan
+- Status: doing
+- Kriteria penerimaan:
+  - [x] Skill `review-standar-website` dijalankan untuk T-16 … T-21; tidak ada temuan Kritis/Tinggi (`docs/REVIEW-R2.md`)
+  - [ ] Konten belajar: materi + kartu disetujui untuk topik resmi; soal figural ditinjau
+  - [ ] UAT fitur R2 di staging (ponsel + laptop)
+  - [ ] Deploy produksi setelah persetujuan eksplisit (bergantung pada T-15)
+- Catatan: R2 tidak menambah migrasi DB. Perbaikan CI e2e (image Playwright) ada di branch `fix/ci-e2e-kontainer`. Daftar UAT R2 di `docs/RILIS.md`.
 
 ## R3 — SKB
 

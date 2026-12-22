@@ -6,6 +6,8 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 
 ### Ditambahkan
 
+- T-22: laporan review R2 (`docs/REVIEW-R2.md`, tanpa temuan Kritis/Tinggi) dan daftar UAT R2 di `docs/RILIS.md`.
+
 - T-21: `/admin/kisi-kisi` (laporan konten belum lengkap per topik, soal tanpa versi sederhana, setujui/ubah nama subtopik turunan) dan `/admin/pengaturan` (ubah komposisi, durasi, bobot, ambang batas, dan campuran kesulitan beserta rujukan peraturan; tercatat di log audit).
 
 - T-20: soal TIU figural (serial, analogi, penalaran matriks) dari generator SVG deterministik (`pnpm figural:generate`, `/bahas-figural`); kunci dan teks alternatif dihitung kode dan diverifikasi ulang oleh `content:validate`; tampil di latihan, simulasi (sesuai kuota topik), hasil, dan tinjauan admin; 90 soal awal.
