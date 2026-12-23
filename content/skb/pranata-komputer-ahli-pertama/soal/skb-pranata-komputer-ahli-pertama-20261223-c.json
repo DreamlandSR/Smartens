@@ -1,0 +1,1261 @@
+{
+  "batch": "skb-pranata-komputer-ahli-pertama-20261223-c",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-23"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf G; kompetensi dari content/skb/pranata-komputer-ahli-pertama/jabatan.json",
+  "soal": [
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-01",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Kesepakatan tertulis antara penyedia layanan TI dan pengguna yang memuat target layanan, seperti waktu pemulihan gangguan, disebut ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "rencana strategis jangka panjang TI"
+        },
+        {
+          "k": "B",
+          "teks": "daftar inventaris perangkat keras"
+        },
+        {
+          "k": "C",
+          "teks": "laporan realisasi anggaran tahunan"
+        },
+        {
+          "k": "D",
+          "teks": "perjanjian tingkat layanan (SLA)"
+        },
+        {
+          "k": "E",
+          "teks": "standar operasional kebersihan kantor"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "SLA memuat target terukur layanan, misalnya ketersediaan, waktu respons, dan waktu pemulihan, yang disepakati penyedia dan pengguna.",
+          "Rencana strategis, inventaris, laporan anggaran, dan standar kebersihan bukan kesepakatan tingkat layanan.",
+          "Jadi jawaban yang tepat adalah D."
+        ],
+        "rumusCepat": null,
+        "trik": "Target layanan yang disepakati = SLA."
+      },
+      "versiSederhana": "SLA adalah janji tertulis tentang seberapa cepat dan seberapa baik layanan TI diberikan."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-02",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Gangguan cetak yang sama dilaporkan berulang kali, dan petugas sudah menemukan cara sementara untuk mengatasinya. Langkah yang paling tepat agar penanganan berikutnya lebih cepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "merahasiakan caranya agar hanya petugas senior yang dapat menanganinya"
+        },
+        {
+          "k": "B",
+          "teks": "menyelesaikan setiap laporan dari awal tanpa melihat catatan sebelumnya"
+        },
+        {
+          "k": "C",
+          "teks": "menutup semua laporan serupa tanpa menghubungi pelapornya kembali"
+        },
+        {
+          "k": "D",
+          "teks": "meminta pengguna berhenti mencetak sampai ada perangkat yang baru"
+        },
+        {
+          "k": "E",
+          "teks": "mencatatnya sebagai kesalahan yang diketahui di basis pengetahuan"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Mendokumentasikan kesalahan yang diketahui (known error) beserta cara sementaranya di basis pengetahuan mempercepat penanganan insiden serupa, sementara akar penyebab terus dicari lewat manajemen masalah.",
+          "Merahasiakan cara dan mengulang dari awal memperlambat layanan.",
+          "Menutup laporan tanpa konfirmasi dan melarang mencetak merugikan pengguna.",
+          "Jadi jawaban yang tepat adalah E."
+        ],
+        "rumusCepat": "Gangguan berulang → catat known error + workaround → cari akar penyebab.",
+        "trik": "Pilih opsi yang membuat pengetahuan dapat dipakai bersama."
+      },
+      "versiSederhana": "Kalau gangguan yang sama sering muncul, catat cara mengatasinya agar petugas lain bisa langsung memakainya."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-03",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Tim ingin memperbarui versi sistem operasi server aplikasi layanan publik. Langkah manajemen perubahan yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "langsung memperbarui pada jam kerja agar bila ada masalah dapat segera diketahui"
+        },
+        {
+          "k": "B",
+          "teks": "mengkaji risiko, menguji dulu, meminta persetujuan, dan menyiapkan rencana kembali"
+        },
+        {
+          "k": "C",
+          "teks": "memperbarui tanpa pemberitahuan kepada siapa pun karena perubahan ini bersifat teknis"
+        },
+        {
+          "k": "D",
+          "teks": "menunggu server rusak lebih dulu agar pembaruan punya alasan kuat"
+        },
+        {
+          "k": "E",
+          "teks": "meminta vendor memperbarui kapan saja tanpa koordinasi dengan tim TI"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Perubahan pada sistem penting harus dikendalikan: kaji risiko dan dampaknya, uji dulu, minta persetujuan pihak berwenang, jadwalkan, dan siapkan rencana pengembalian (rollback) bila gagal.",
+          "Pembaruan langsung pada jam kerja dan tanpa pemberitahuan berisiko mengganggu layanan.",
+          "Menunggu rusak bersifat reaktif; menyerahkan sepenuhnya ke vendor tanpa koordinasi menghilangkan kendali.",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": "Perubahan: kaji → uji → setujui → jadwalkan → siapkan rollback.",
+        "trik": "Perubahan yang baik selalu punya rencana kembali."
+      },
+      "versiSederhana": "Sebelum memperbarui server penting, uji dulu, minta izin, dan siapkan cara kembali ke versi lama kalau gagal."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-04",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Dalam diagram ER, satu unit kerja memiliki banyak pegawai, tetapi setiap pegawai hanya berada di satu unit. Kardinalitas relasi ini adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "satu-ke-satu"
+        },
+        {
+          "k": "B",
+          "teks": "banyak-ke-banyak"
+        },
+        {
+          "k": "C",
+          "teks": "satu-ke-banyak"
+        },
+        {
+          "k": "D",
+          "teks": "nol-ke-nol"
+        },
+        {
+          "k": "E",
+          "teks": "banyak-ke-satu-ke-banyak"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Satu unit berhubungan dengan banyak pegawai, sedangkan satu pegawai hanya dengan satu unit; ini relasi satu-ke-banyak.",
+          "Satu-ke-satu dan banyak-ke-banyak tidak sesuai dengan aturan bisnis ini; dua opsi lain bukan istilah kardinalitas yang benar.",
+          "Jadi jawaban yang tepat adalah C."
+        ],
+        "rumusCepat": null,
+        "trik": "Foreign key ditempatkan di sisi \"banyak\" (tabel pegawai)."
+      },
+      "versiSederhana": "Satu unit punya banyak pegawai, tetapi pegawai hanya di satu unit: itu satu-ke-banyak."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-05",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Tabel pegawai berisi kolom nip, nama, kode_unit, dan nama_unit. Nama unit bergantung pada kode unit, bukan pada NIP. Masalah normalisasi dan perbaikannya adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "data tidak atomik; pecah nama pegawai menjadi nama depan dan belakang"
+        },
+        {
+          "k": "B",
+          "teks": "ketergantungan transitif; hapus kolom kode_unit dari tabel pegawai"
+        },
+        {
+          "k": "C",
+          "teks": "tidak ada primary key; jadikan nama_unit sebagai primary key tabel"
+        },
+        {
+          "k": "D",
+          "teks": "redundansi wajar; biarkan karena tabel menjadi lebih mudah dibaca"
+        },
+        {
+          "k": "E",
+          "teks": "ketergantungan transitif; pindahkan nama unit ke tabel unit"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Nama unit bergantung pada kode unit, yang bergantung pada NIP; ini ketergantungan transitif yang melanggar 3NF.",
+          "Perbaikannya: buat tabel unit (kode_unit, nama_unit) dan pertahankan kode_unit sebagai foreign key di tabel pegawai.",
+          "Menghapus kode_unit memutus hubungan; masalahnya bukan atomisitas nama atau ketiadaan primary key; membiarkannya menimbulkan anomali pembaruan.",
+          "Jadi jawaban yang tepat adalah E."
+        ],
+        "rumusCepat": "3NF: atribut non-kunci hanya bergantung pada kunci.",
+        "trik": "\"Bergantung pada kolom lain yang bukan kunci\" = transitif."
+      },
+      "versiSederhana": "Nama unit cukup disimpan sekali di tabel unit; tabel pegawai cukup menyimpan kode unitnya."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-06",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Kueri pencarian pegawai berdasarkan NIK sangat lambat pada tabel berisi jutaan baris. Pertimbangan yang paling tepat sebelum menambahkan indeks adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "indeks mempercepat baca tetapi menambah beban tulis dan ruang simpan"
+        },
+        {
+          "k": "B",
+          "teks": "indeks selalu mempercepat semua operasi sehingga perlu dipasang di setiap kolom"
+        },
+        {
+          "k": "C",
+          "teks": "indeks hanya dapat dipasang pada kolom bertipe angka, bukan teks"
+        },
+        {
+          "k": "D",
+          "teks": "indeks akan menghapus data lama secara otomatis agar tabel lebih ringan"
+        },
+        {
+          "k": "E",
+          "teks": "indeks membuat data terenkripsi sehingga tidak dapat dibaca orang lain"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Indeks mempercepat pencarian pada kolom yang sering dipakai di kondisi kueri, tetapi setiap INSERT, UPDATE, dan DELETE harus memperbarui indeks dan indeks memakan ruang.",
+          "Memasang indeks di semua kolom tidak bijak karena memperlambat penulisan.",
+          "Indeks dapat dipasang pada kolom teks; indeks tidak menghapus data dan tidak mengenkripsi.",
+          "Jadi jawaban yang tepat adalah A."
+        ],
+        "rumusCepat": "Indeks: baca lebih cepat, tulis lebih berat, ruang bertambah.",
+        "trik": "Pilih indeks berdasarkan pola kueri, bukan di semua kolom."
+      },
+      "versiSederhana": "Indeks seperti daftar isi: mencari jadi cepat, tetapi setiap ada data baru daftar isinya harus diperbarui."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-07",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Untuk menampilkan pegawai yang belum memiliki alamat surel (kolom email bernilai NULL), kondisi SQL yang benar adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "WHERE email = NULL"
+        },
+        {
+          "k": "B",
+          "teks": "WHERE email = ''"
+        },
+        {
+          "k": "C",
+          "teks": "WHERE email == 'NULL'"
+        },
+        {
+          "k": "D",
+          "teks": "WHERE email IS NULL"
+        },
+        {
+          "k": "E",
+          "teks": "WHERE NULL(email)"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "NULL berarti nilai tidak diketahui, sehingga perbandingan dengan = tidak bernilai benar. Untuk memeriksa NULL dipakai IS NULL.",
+          "email = '' memeriksa teks kosong, yang berbeda dari NULL.",
+          "Operator == dan fungsi NULL() bukan sintaks SQL standar untuk keperluan ini.",
+          "Jadi jawaban yang tepat adalah D."
+        ],
+        "rumusCepat": "NULL diperiksa dengan IS NULL / IS NOT NULL.",
+        "trik": "Jangan membandingkan NULL dengan tanda sama dengan."
+      },
+      "versiSederhana": "Untuk mencari data yang kosong (NULL), pakai IS NULL."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-08",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Petugas menjalankan UPDATE pegawai SET unit = 'Keuangan'; dengan maksud memindahkan satu pegawai. Akibat dan pencegahan yang tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "hanya baris pertama berubah; tambahkan ORDER BY sebelum UPDATE"
+        },
+        {
+          "k": "B",
+          "teks": "tidak ada baris berubah; tambahkan tanda kutip ganda pada nilai"
+        },
+        {
+          "k": "C",
+          "teks": "semua baris berubah; gunakan WHERE dan uji dalam transaksi"
+        },
+        {
+          "k": "D",
+          "teks": "perintah ditolak; ganti UPDATE dengan INSERT agar lebih aman"
+        },
+        {
+          "k": "E",
+          "teks": "hanya baris terakhir berubah; jalankan perintah dua kali agar lengkap"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "UPDATE tanpa WHERE mengubah seluruh baris tabel. Pencegahannya: selalu pakai WHERE dengan kunci yang tepat, periksa dulu dengan SELECT, dan jalankan dalam transaksi agar dapat dibatalkan.",
+          "Opsi lain salah memahami perilaku UPDATE tanpa WHERE.",
+          "Jadi jawaban yang tepat adalah C."
+        ],
+        "rumusCepat": "UPDATE/DELETE: SELECT dulu dengan WHERE yang sama, lalu jalankan dalam transaksi.",
+        "trik": "Tanpa WHERE = semua baris."
+      },
+      "versiSederhana": "Perintah ubah tanpa syarat akan mengubah semua data; selalu tambahkan syarat dan uji dulu."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-09",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Pemindahan anggaran dari unit A ke unit B memerlukan dua perintah: mengurangi saldo A dan menambah saldo B. Bila server mati di antara kedua perintah, saldo menjadi tidak seimbang. Cara yang paling tepat mencegahnya adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menjalankan kedua perintah sesering mungkin agar data cepat sama"
+        },
+        {
+          "k": "B",
+          "teks": "menjalankan keduanya dalam satu transaksi yang di-commit bersama"
+        },
+        {
+          "k": "C",
+          "teks": "membuat cadangan data setiap bulan lalu memulihkannya bila ada selisih"
+        },
+        {
+          "k": "D",
+          "teks": "memisahkan kedua perintah ke dua aplikasi yang berbeda agar lebih aman"
+        },
+        {
+          "k": "E",
+          "teks": "menambah kolom catatan yang diisi manual setelah setiap pemindahan"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Transaksi menjamin atomisitas: semua perintah berhasil bersama atau dibatalkan seluruhnya (rollback), sehingga tidak ada keadaan setengah jadi.",
+          "Menjalankan berulang dapat menggandakan pemindahan.",
+          "Cadangan bulanan tidak mencegah ketidakseimbangan; memisahkan aplikasi dan mencatat manual tidak menjamin konsistensi.",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": "ACID: Atomicity, Consistency, Isolation, Durability.",
+        "trik": "Beberapa perintah yang harus berhasil bersama → transaksi."
+      },
+      "versiSederhana": "Kedua perintah dibungkus satu transaksi supaya berhasil bersama atau batal bersama."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-10",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Prinsip yang mengharuskan auditor TI tidak mengaudit sistem yang ia bangun atau kelola sendiri adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "independensi"
+        },
+        {
+          "k": "B",
+          "teks": "efisiensi"
+        },
+        {
+          "k": "C",
+          "teks": "kerahasiaan"
+        },
+        {
+          "k": "D",
+          "teks": "ketersediaan"
+        },
+        {
+          "k": "E",
+          "teks": "skalabilitas"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Independensi menjaga objektivitas auditor; auditor yang memeriksa hasil kerjanya sendiri berpotensi memiliki konflik kepentingan.",
+          "Efisiensi, kerahasiaan, ketersediaan, dan skalabilitas adalah konsep lain.",
+          "Jadi jawaban yang tepat adalah A."
+        ],
+        "rumusCepat": null,
+        "trik": "Memeriksa pekerjaan sendiri = melanggar independensi."
+      },
+      "versiSederhana": "Auditor tidak boleh memeriksa sistem buatannya sendiri supaya penilaiannya tetap objektif."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-11",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Waktu audit terbatas, sementara instansi memiliki puluhan aplikasi. Pendekatan audit yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "mengaudit aplikasi menurut urutan abjad sampai waktu habis"
+        },
+        {
+          "k": "B",
+          "teks": "memilih aplikasi yang paling mudah diaudit agar cepat selesai"
+        },
+        {
+          "k": "C",
+          "teks": "mengaudit aplikasi yang paling baru dibuat tanpa melihat risikonya"
+        },
+        {
+          "k": "D",
+          "teks": "membagi waktu sama rata untuk semua aplikasi tanpa melihat dampaknya"
+        },
+        {
+          "k": "E",
+          "teks": "audit berbasis risiko yang mendahulukan sistem paling kritis"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Audit berbasis risiko memusatkan sumber daya pada sistem dengan dampak dan kemungkinan masalah tertinggi, misalnya sistem keuangan atau data pribadi.",
+          "Urutan abjad, kemudahan, atau umur aplikasi tidak mencerminkan risiko.",
+          "Pembagian sama rata mengabaikan perbedaan tingkat kepentingan sistem.",
+          "Jadi jawaban yang tepat adalah E."
+        ],
+        "rumusCepat": "Sumber daya terbatas → dahulukan risiko tertinggi.",
+        "trik": "Pilih pendekatan yang berbasis risiko dan dampak."
+      },
+      "versiSederhana": "Kalau waktunya terbatas, periksa dulu sistem yang paling penting dan paling berisiko."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-12",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Auditor menemukan banyak akun pegawai yang sudah pindah tugas masih aktif di aplikasi kepegawaian. Rekomendasi audit yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menghapus aplikasi kepegawaian dan menggantinya dengan sistem baru"
+        },
+        {
+          "k": "B",
+          "teks": "membiarkan akun aktif karena pegawai mungkin kembali ke unit lama"
+        },
+        {
+          "k": "C",
+          "teks": "mengganti kata sandi semua pengguna tanpa mengubah hak aksesnya"
+        },
+        {
+          "k": "D",
+          "teks": "menonaktifkan akun itu dan menetapkan peninjauan akses berkala"
+        },
+        {
+          "k": "E",
+          "teks": "meminta pegawai yang pindah untuk tidak memakai akunnya lagi saja"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Temuan menunjukkan pengelolaan hak akses lemah. Rekomendasi yang baik memperbaiki kondisi saat ini (nonaktifkan akun) sekaligus mencegah terulang (prosedur pencabutan dan peninjauan akses berkala, terhubung dengan data mutasi).",
+          "Mengganti aplikasi berlebihan dan tidak menyentuh prosedur.",
+          "Membiarkan akun aktif atau sekadar meminta tidak dipakai tetap menyisakan risiko; mengganti kata sandi tidak mencabut hak akses yang tidak perlu.",
+          "Jadi jawaban yang tepat adalah D."
+        ],
+        "rumusCepat": "Rekomendasi audit: perbaiki kondisi + perbaiki prosedur penyebabnya.",
+        "trik": "Rekomendasi yang baik menyasar penyebab agar temuan tidak berulang."
+      },
+      "versiSederhana": "Akun pegawai yang sudah pindah harus dimatikan, dan perlu aturan untuk memeriksa akses secara rutin."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-13",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Alamat IP berikut yang termasuk rentang alamat privat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "8.8.8.8"
+        },
+        {
+          "k": "B",
+          "teks": "172.32.1.1"
+        },
+        {
+          "k": "C",
+          "teks": "193.168.1.1"
+        },
+        {
+          "k": "D",
+          "teks": "11.0.0.1"
+        },
+        {
+          "k": "E",
+          "teks": "172.16.5.10"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Rentang alamat privat IPv4 adalah 10.0.0.0/8, 172.16.0.0/12 (172.16.0.0–172.31.255.255), dan 192.168.0.0/16.",
+          "172.16.5.10 berada di rentang 172.16.0.0/12.",
+          "172.32.1.1 di luar rentang /12; 193.168.1.1 bukan 192.168; 8.8.8.8 dan 11.0.0.1 adalah alamat publik.",
+          "Jadi jawaban yang tepat adalah E."
+        ],
+        "rumusCepat": "Privat: 10.x, 172.16–31.x, 192.168.x.",
+        "trik": "Perhatikan batas 172.16 sampai 172.31."
+      },
+      "versiSederhana": "Alamat privat dipakai di jaringan dalam kantor; salah satunya rentang 172.16 sampai 172.31."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-14",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Dalam satu gedung, jaringan unit keuangan perlu dipisahkan secara logis dari jaringan tamu walaupun memakai switch yang sama. Solusi yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "membuat VLAN terpisah untuk keuangan dan tamu"
+        },
+        {
+          "k": "B",
+          "teks": "memakai kabel berwarna berbeda untuk setiap unit kerja"
+        },
+        {
+          "k": "C",
+          "teks": "mengganti semua switch dengan hub agar lebih sederhana"
+        },
+        {
+          "k": "D",
+          "teks": "memberi nama komputer yang berbeda untuk setiap unit"
+        },
+        {
+          "k": "E",
+          "teks": "mematikan jaringan tamu pada setiap jam kerja kantor"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "VLAN memisahkan jaringan secara logis pada switch yang sama sehingga lalu lintas keuangan dan tamu tidak bercampur; komunikasi antar-VLAN dapat dikendalikan di router atau firewall.",
+          "Warna kabel dan nama komputer tidak memisahkan lalu lintas.",
+          "Hub justru menyebarkan lalu lintas ke semua port; mematikan jaringan tamu menghilangkan layanannya.",
+          "Jadi jawaban yang tepat adalah A."
+        ],
+        "rumusCepat": "Pemisahan logis pada switch yang sama → VLAN.",
+        "trik": "Kata \"logis\" dan \"switch yang sama\" menunjuk VLAN."
+      },
+      "versiSederhana": "VLAN membagi satu switch menjadi beberapa jaringan terpisah."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-15",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Komputer pegawai dapat melakukan ping ke komputer lain di ruangan yang sama, tetapi tidak dapat mengakses situs mana pun di internet, termasuk dengan alamat IP. Penyebab yang paling mungkin adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "kabel jaringan komputer pegawai itu putus total"
+        },
+        {
+          "k": "B",
+          "teks": "pengaturan default gateway yang salah"
+        },
+        {
+          "k": "C",
+          "teks": "kartu jaringan komputer pegawai itu rusak"
+        },
+        {
+          "k": "D",
+          "teks": "peramban yang dipakai pegawai sudah usang"
+        },
+        {
+          "k": "E",
+          "teks": "layar monitor komputer pegawai itu bermasalah"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Komunikasi di jaringan lokal berhasil, sehingga kabel dan kartu jaringan berfungsi. Akses ke luar jaringan, bahkan dengan alamat IP, gagal; ini menunjuk pada gateway yang salah atau tidak ada.",
+          "Kabel putus atau kartu rusak akan membuat ping lokal juga gagal.",
+          "Peramban usang tidak menjelaskan kegagalan akses dengan alamat IP; monitor tidak berkaitan.",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": "Lokal bisa, luar tidak (termasuk lewat IP) → gateway. Lewat IP bisa, lewat nama tidak → DNS.",
+        "trik": "Pisahkan gejala: lokal, luar lewat IP, luar lewat nama."
+      },
+      "versiSederhana": "Kalau komputer bisa terhubung ke tetangga tetapi tidak ke luar, biasanya pintu keluarnya (gateway) salah diatur."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-16",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Tujuan utama manajemen tambalan (patch) pada sistem operasi server adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menambah kapasitas cakram keras server secara otomatis setiap bulan"
+        },
+        {
+          "k": "B",
+          "teks": "mengganti seluruh perangkat keras yang sudah tua"
+        },
+        {
+          "k": "C",
+          "teks": "menutup celah keamanan dan memperbaiki kesalahan program"
+        },
+        {
+          "k": "D",
+          "teks": "mempercepat koneksi internet di seluruh kantor"
+        },
+        {
+          "k": "E",
+          "teks": "mengurangi jumlah pengguna yang dapat masuk ke server"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Tambalan memperbaiki kerentanan keamanan dan kesalahan perangkat lunak; manajemen tambalan memastikan tambalan diuji dan dipasang teratur.",
+          "Tambalan tidak menambah kapasitas cakram, mengganti perangkat keras, mempercepat internet, atau membatasi jumlah pengguna.",
+          "Jadi jawaban yang tepat adalah C."
+        ],
+        "rumusCepat": null,
+        "trik": "Patch = perbaikan keamanan dan bug."
+      },
+      "versiSederhana": "Patch adalah perbaikan dari pembuat perangkat lunak untuk menutup celah dan kesalahan."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-17",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Instansi memiliki lima server fisik yang masing-masing hanya terpakai sekitar 10%. Solusi yang paling efisien untuk infrastruktur ini adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "membeli lima server baru yang lebih kuat untuk setiap aplikasi"
+        },
+        {
+          "k": "B",
+          "teks": "mematikan dua server tanpa memindahkan aplikasinya ke tempat lain"
+        },
+        {
+          "k": "C",
+          "teks": "menambah RAM pada kelima server agar beban terbagi lebih merata"
+        },
+        {
+          "k": "D",
+          "teks": "virtualisasi beberapa server pada lebih sedikit mesin fisik"
+        },
+        {
+          "k": "E",
+          "teks": "memindahkan semua aplikasi ke komputer meja milik pegawai"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Virtualisasi memungkinkan beberapa server virtual berjalan di satu server fisik sehingga sumber daya lebih termanfaatkan dan biaya daya serta perawatan berkurang.",
+          "Membeli server baru dan menambah RAM memperparah pemborosan.",
+          "Mematikan server tanpa memindahkan aplikasi menghentikan layanan; komputer meja pegawai tidak andal sebagai server.",
+          "Jadi jawaban yang tepat adalah D."
+        ],
+        "rumusCepat": "Pemakaian rendah di banyak server → konsolidasi dengan virtualisasi.",
+        "trik": "Pilih opsi yang meningkatkan pemanfaatan sumber daya."
+      },
+      "versiSederhana": "Daripada banyak server yang hampir menganggur, gabungkan menjadi server virtual di lebih sedikit mesin."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-18",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Sebuah server memakai RAID 5 dengan empat cakram berkapasitas masing-masing 2 TB. Kapasitas yang dapat dipakai dan ketahanannya adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "8 TB; tahan terhadap kerusakan dua cakram sekaligus"
+        },
+        {
+          "k": "B",
+          "teks": "6 TB; tahan terhadap kerusakan satu cakram"
+        },
+        {
+          "k": "C",
+          "teks": "4 TB; tahan terhadap kerusakan dua cakram sekaligus"
+        },
+        {
+          "k": "D",
+          "teks": "6 TB; tidak tahan terhadap kerusakan cakram mana pun"
+        },
+        {
+          "k": "E",
+          "teks": "2 TB; tahan terhadap kerusakan tiga cakram sekaligus"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "RAID 5 memakai kapasitas setara satu cakram untuk paritas, sehingga kapasitas pakai = (n − 1) × ukuran = (4 − 1) × 2 TB = 6 TB.",
+          "Paritas memungkinkan data dipulihkan bila satu cakram rusak; kerusakan dua cakram bersamaan membuat data hilang.",
+          "8 TB mengabaikan paritas; 4 TB dan ketahanan dua cakram adalah ciri RAID 6 pada empat cakram; 2 TB dan tiga cakram mendekati RAID 1 dengan empat cermin.",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": "RAID 5: kapasitas (n − 1) × ukuran; tahan 1 cakram. RAID 6: (n − 2); tahan 2.",
+        "trik": "Kurangi satu cakram untuk paritas."
+      },
+      "versiSederhana": "Dengan RAID 5, satu cakram dipakai untuk cadangan paritas, jadi kapasitasnya 6 TB dan aman bila satu cakram rusak."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-19",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Dalam analisis kebutuhan, gambaran proses kerja yang berjalan saat ini sebelum ada sistem baru disebut ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "proses to-be"
+        },
+        {
+          "k": "B",
+          "teks": "proses as-is"
+        },
+        {
+          "k": "C",
+          "teks": "rencana anggaran"
+        },
+        {
+          "k": "D",
+          "teks": "uji penerimaan"
+        },
+        {
+          "k": "E",
+          "teks": "kode sumber"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Proses as-is menggambarkan cara kerja saat ini, sedangkan to-be menggambarkan proses yang diharapkan setelah perbaikan atau sistem baru.",
+          "Rencana anggaran, uji penerimaan, dan kode sumber bukan gambaran proses kerja saat ini.",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": null,
+        "trik": "As-is = sekarang; to-be = yang diharapkan."
+      },
+      "versiSederhana": "As-is adalah cara kerja yang berjalan sekarang, sebelum ada sistem baru."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-20",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Pengguna kesulitan menjelaskan tampilan formulir permohonan yang mereka butuhkan. Teknik yang paling membantu analis menggali kebutuhan tersebut adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "membuat prototipe sederhana lalu meminta masukan pengguna"
+        },
+        {
+          "k": "B",
+          "teks": "langsung membangun sistem lengkap sesuai perkiraan analis sendiri"
+        },
+        {
+          "k": "C",
+          "teks": "meminta pengguna menulis kode program formulir yang diinginkan"
+        },
+        {
+          "k": "D",
+          "teks": "menyalin formulir dari instansi lain tanpa meminta masukan pengguna"
+        },
+        {
+          "k": "E",
+          "teks": "menunda analisis sampai pengguna mampu menjelaskan secara rinci"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Prototipe memberi gambaran konkret sehingga pengguna lebih mudah menyampaikan apa yang sesuai atau perlu diubah.",
+          "Membangun berdasarkan perkiraan sendiri atau menyalin tanpa masukan berisiko tidak sesuai kebutuhan.",
+          "Meminta pengguna menulis kode tidak realistis; menunda analisis memperlambat proyek.",
+          "Jadi jawaban yang tepat adalah A."
+        ],
+        "rumusCepat": "Kebutuhan sulit dijelaskan → tunjukkan prototipe.",
+        "trik": "Pengguna lebih mudah menanggapi contoh daripada menjelaskan dari nol."
+      },
+      "versiSederhana": "Kalau pengguna sulit menjelaskan, buatkan contoh tampilan sederhana lalu minta pendapat mereka."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-21",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Saat mewawancarai petugas loket untuk menggali kebutuhan, pertanyaan yang paling efektif adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "\"Anda setuju sistem baru nanti pasti akan mempercepat layanan, bukan?\""
+        },
+        {
+          "k": "B",
+          "teks": "\"Apakah Anda memakai komputer? Jawab ya atau tidak saja.\""
+        },
+        {
+          "k": "C",
+          "teks": "\"Bagaimana langkah Anda melayani pemohon, dan di mana sering terhambat?\""
+        },
+        {
+          "k": "D",
+          "teks": "\"Fitur apa saja yang Anda mau, sebutkan semuanya sekarang.\""
+        },
+        {
+          "k": "E",
+          "teks": "\"Mengapa pekerjaan Anda di loket selama ini lambat dan sering salah?\""
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Pertanyaan terbuka tentang proses nyata dan hambatannya menggali kebutuhan yang sebenarnya tanpa mengarahkan jawaban.",
+          "Pertanyaan menggiring memaksa persetujuan; pertanyaan ya/tidak membatasi informasi.",
+          "Meminta daftar fitur tanpa konteks menghasilkan keinginan, bukan kebutuhan; pertanyaan yang menyalahkan membuat responden defensif.",
+          "Jadi jawaban yang tepat adalah C."
+        ],
+        "rumusCepat": "Wawancara kebutuhan: terbuka, berbasis proses, tidak menggiring.",
+        "trik": "Hindari pertanyaan menggiring, tertutup, atau menyalahkan."
+      },
+      "versiSederhana": "Tanyakan cara mereka bekerja dan di mana sulitnya, bukan pertanyaan yang memaksa jawaban tertentu."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-22",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Model pengembangan sistem yang menyelesaikan tahapan secara berurutan, yaitu analisis, desain, implementasi, pengujian, lalu pemeliharaan, adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "model iteratif dengan rilis berkala"
+        },
+        {
+          "k": "B",
+          "teks": "model air terjun (waterfall)"
+        },
+        {
+          "k": "C",
+          "teks": "model prototipe yang terus diulang"
+        },
+        {
+          "k": "D",
+          "teks": "model agile dengan sprint pendek"
+        },
+        {
+          "k": "E",
+          "teks": "model spiral berbasis risiko"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Model air terjun menjalankan tahapan secara berurutan; tahap berikutnya dimulai setelah tahap sebelumnya selesai.",
+          "Model iteratif, prototipe, agile, dan spiral mengulang siklus atau tahapan secara bertahap.",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": null,
+        "trik": "Berurutan dan tidak berulang → waterfall."
+      },
+      "versiSederhana": "Model air terjun mengerjakan tahap demi tahap secara berurutan seperti air terjun."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-23",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Aplikasi perizinan dan aplikasi kependudukan milik instansi berbeda perlu bertukar data tanpa input ulang. Pendekatan yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "pertukaran data melalui API dengan format dan keamanan yang disepakati"
+        },
+        {
+          "k": "B",
+          "teks": "meminta petugas mengetik ulang data dari satu aplikasi ke aplikasi lain"
+        },
+        {
+          "k": "C",
+          "teks": "mengirim seluruh basis data lewat surel setiap hari kepada instansi lain"
+        },
+        {
+          "k": "D",
+          "teks": "menggabungkan kedua aplikasi menjadi satu aplikasi baru tanpa kajian"
+        },
+        {
+          "k": "E",
+          "teks": "memberi semua pegawai kata sandi administrator basis data instansi lain"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Interoperabilitas yang baik dicapai melalui antarmuka pemrograman (API) dengan standar format, autentikasi, dan pembatasan data yang disepakati.",
+          "Input ulang manual lambat dan rawan salah.",
+          "Mengirim seluruh basis data lewat surel dan membagikan kata sandi administrator melanggar keamanan; menggabungkan aplikasi tanpa kajian berisiko tinggi.",
+          "Jadi jawaban yang tepat adalah A."
+        ],
+        "rumusCepat": "Integrasi antarsistem → API berstandar + keamanan.",
+        "trik": "Pilih yang otomatis, terstandar, dan aman."
+      },
+      "versiSederhana": "Dua aplikasi bisa saling berbagi data lewat API, jadi petugas tidak perlu mengetik ulang."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-24",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Sumber data yang dikumpulkan langsung oleh instansi melalui survei kepuasan layanan disebut ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "data sekunder"
+        },
+        {
+          "k": "B",
+          "teks": "data fiktif"
+        },
+        {
+          "k": "C",
+          "teks": "data primer"
+        },
+        {
+          "k": "D",
+          "teks": "metadata"
+        },
+        {
+          "k": "E",
+          "teks": "data cadangan"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Data primer dikumpulkan langsung oleh pihak yang menggunakannya untuk tujuan tertentu, misalnya survei.",
+          "Data sekunder berasal dari pihak lain atau sumber yang sudah ada; metadata adalah data tentang data; data cadangan adalah salinan.",
+          "Jadi jawaban yang tepat adalah C."
+        ],
+        "rumusCepat": null,
+        "trik": "Kumpulkan sendiri = primer; dari pihak lain = sekunder."
+      },
+      "versiSederhana": "Data yang dikumpulkan sendiri lewat survei disebut data primer."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-25",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Kolom tanggal lahir pada data impor berisi format campuran seperti \"05/03/1990\", \"1990-03-05\", dan \"5 Maret 1990\". Langkah yang paling tepat sebelum analisis usia adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menyeragamkan semua nilai ke satu format tanggal standar"
+        },
+        {
+          "k": "B",
+          "teks": "menghapus semua baris yang formatnya berbeda dari mayoritas"
+        },
+        {
+          "k": "C",
+          "teks": "menghitung usia langsung karena komputer pasti mengenali semuanya"
+        },
+        {
+          "k": "D",
+          "teks": "mengganti tanggal yang tidak seragam dengan tanggal hari ini"
+        },
+        {
+          "k": "E",
+          "teks": "mengurutkan kolom secara abjad agar format menjadi teratur"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Format tanggal yang tidak seragam dapat salah dibaca, misalnya 05/03 sebagai 5 Maret atau 3 Mei. Data perlu diseragamkan ke satu format standar, misalnya ISO (TTTT-BB-HH), dengan memeriksa nilai yang ambigu.",
+          "Menghapus baris membuang data valid.",
+          "Mengandalkan pengenalan otomatis berisiko salah tafsir; mengganti dengan tanggal hari ini merusak data; mengurutkan abjad tidak memperbaiki format.",
+          "Jadi jawaban yang tepat adalah A."
+        ],
+        "rumusCepat": "Standarkan format (mis. TTTT-BB-HH) sebelum menghitung.",
+        "trik": "Bersihkan format dulu, baru analisis."
+      },
+      "versiSederhana": "Ubah semua tanggal ke satu format yang sama dulu, baru hitung usia."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-26",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Petugas memiliki 10.000 baris data pengaduan berisi kolom kecamatan dan kategori. Pimpinan meminta jumlah pengaduan per kategori di setiap kecamatan. Cara yang paling efisien adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menghitung manual dengan menyaring satu per satu setiap kombinasi"
+        },
+        {
+          "k": "B",
+          "teks": "mencetak seluruh data lalu menghitungnya bersama dengan stabilo"
+        },
+        {
+          "k": "C",
+          "teks": "membuat grafik lingkaran untuk setiap baris data pengaduan"
+        },
+        {
+          "k": "D",
+          "teks": "tabel pivot: kecamatan sebagai baris, kategori sebagai kolom"
+        },
+        {
+          "k": "E",
+          "teks": "mengurutkan data menurut tanggal lalu membaca hasilnya sekilas"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Tabel pivot meringkas data besar dengan mengelompokkan dan menghitung kombinasi dua dimensi secara otomatis.",
+          "Menyaring satu per satu dan mencetak lalu menghitung manual lambat dan rawan salah.",
+          "Grafik per baris tidak meringkas; mengurutkan menurut tanggal tidak menghasilkan jumlah per kombinasi.",
+          "Jadi jawaban yang tepat adalah D."
+        ],
+        "rumusCepat": "Ringkasan silang dua kategori → tabel pivot (tabulasi silang).",
+        "trik": "Jumlah per kombinasi dua kolom = pivot."
+      },
+      "versiSederhana": "Tabel pivot bisa langsung menghitung jumlah pengaduan untuk setiap kecamatan dan kategori."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-27",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Proses memberi koordinat geografis pada citra peta hasil pindaian agar posisinya sesuai dengan lokasi sebenarnya disebut ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "digitasi ulang"
+        },
+        {
+          "k": "B",
+          "teks": "kompresi citra"
+        },
+        {
+          "k": "C",
+          "teks": "klasifikasi warna"
+        },
+        {
+          "k": "D",
+          "teks": "pencetakan peta"
+        },
+        {
+          "k": "E",
+          "teks": "georeferensi"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Georeferensi mengaitkan titik-titik pada citra dengan koordinat sebenarnya sehingga citra dapat ditumpangkan dengan data spasial lain.",
+          "Digitasi mengubah citra menjadi data vektor; kompresi, klasifikasi warna, dan pencetakan bukan pemberian koordinat.",
+          "Jadi jawaban yang tepat adalah E."
+        ],
+        "rumusCepat": null,
+        "trik": "Beri koordinat pada citra → georeferensi."
+      },
+      "versiSederhana": "Georeferensi memberi alamat koordinat pada gambar peta agar letaknya pas dengan bumi."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-28",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Pada peta berskala 1:50.000, jarak antara dua desa terukur 4 cm. Jarak sebenarnya adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "200 m"
+        },
+        {
+          "k": "B",
+          "teks": "20 km"
+        },
+        {
+          "k": "C",
+          "teks": "2 km"
+        },
+        {
+          "k": "D",
+          "teks": "50 km"
+        },
+        {
+          "k": "E",
+          "teks": "12,5 km"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Jarak sebenarnya = jarak peta × penyebut skala = 4 cm × 50.000 = 200.000 cm.",
+          "200.000 cm = 2.000 m = 2 km.",
+          "200 m dan 20 km berasal dari kesalahan konversi satuan; 50 km dan 12,5 km berasal dari operasi yang keliru.",
+          "Jadi jawaban yang tepat adalah C."
+        ],
+        "rumusCepat": "Jarak sebenarnya = jarak peta × penyebut skala; 100.000 cm = 1 km.",
+        "trik": "Kalikan dulu, lalu ubah cm ke km dengan membagi 100.000."
+      },
+      "versiSederhana": "4 cm dikali 50.000 sama dengan 200.000 cm, yaitu 2 km."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-29",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Untuk video penjelasan layanan instansi, penambahan teks takarir (subtitle) terutama bermanfaat untuk ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "memperbesar ukuran berkas video agar lebih tajam"
+        },
+        {
+          "k": "B",
+          "teks": "menambah jumlah warna yang tampil dalam video"
+        },
+        {
+          "k": "C",
+          "teks": "mempercepat proses penyuntingan video oleh tim"
+        },
+        {
+          "k": "D",
+          "teks": "membantu pemirsa tunarungu atau yang menonton tanpa suara"
+        },
+        {
+          "k": "E",
+          "teks": "menggantikan seluruh narasi suara dalam video"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Takarir membuat informasi suara dapat diakses pemirsa tunarungu dan pemirsa yang menonton tanpa suara; ini bagian dari aksesibilitas.",
+          "Takarir bukan untuk memperbesar berkas, menambah warna, mempercepat penyuntingan, atau menggantikan narasi.",
+          "Jadi jawaban yang tepat adalah D."
+        ],
+        "rumusCepat": null,
+        "trik": "Aksesibilitas multimedia: takarir untuk audio, teks alternatif untuk gambar."
+      },
+      "versiSederhana": "Teks di video membantu orang yang tidak bisa mendengar atau sedang menonton tanpa suara."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-c-30",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Video berdurasi 10 menit dengan bitrate rata-rata 4 Mbps (megabit per detik) memiliki ukuran berkas sekitar ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "40 MB"
+        },
+        {
+          "k": "B",
+          "teks": "2.400 MB"
+        },
+        {
+          "k": "C",
+          "teks": "30 MB"
+        },
+        {
+          "k": "D",
+          "teks": "4.000 MB"
+        },
+        {
+          "k": "E",
+          "teks": "300 MB"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Ukuran = bitrate × durasi = 4 Mbit/s × 600 s = 2.400 Mbit.",
+          "Satu byte = 8 bit, sehingga 2.400 ÷ 8 = 300 MB.",
+          "2.400 MB lupa mengubah bit ke byte; 40 MB, 30 MB, dan 4.000 MB berasal dari perhitungan durasi atau satuan yang keliru.",
+          "Jadi jawaban yang tepat adalah E."
+        ],
+        "rumusCepat": "Ukuran (MB) = Mbps × detik ÷ 8.",
+        "trik": "Jangan lupa membagi 8 untuk mengubah bit ke byte."
+      },
+      "versiSederhana": "4 megabit per detik selama 600 detik sama dengan 2.400 megabit, atau sekitar 300 megabyte."
+    }
+  ]
+}
