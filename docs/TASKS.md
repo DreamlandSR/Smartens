@@ -250,10 +250,11 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-24: Latihan & simulasi SKB
 
-- Status: todo · User story: US-17
+- Status: review · User story: US-17
 - Kriteria penerimaan:
-  - [ ] Pilih jabatan sasaran; latihan per jabatan
-  - [ ] Simulasi SKB 80/100 soal, 90 menit (opsi 120), skor benar 5; memakai komponen CAT yang sama
+  - [x] Pilih jabatan sasaran; latihan per jabatan
+  - [x] Simulasi SKB 80/100 soal, 90 menit (opsi 120), skor benar 5; memakai komponen CAT yang sama
+- Catatan: `/skb` (daftar jabatan yang sudah disetujui admin, jadikan/hapus sasaran; sasaran tampil pertama dan di saran beranda), `/skb/[jabatan]` (uraian & kompetensi, progres latihan, simulasi SKB dengan cek stok, riwayat per jabatan), `/skb/[jabatan]/latihan` (filter kesulitan, komponen latihan yang sama). Jumlah soal dan durasi diambil dari jabatan dan `pengaturan` (snapshot `skb`); hasil SKB tanpa ambang batas karena Kepmen 674/2026 tidak menetapkannya. Jabatan yang kembali draf tidak dianggap sasaran dan soalnya tidak tampil. Ekspor data memuat jabatan sasaran dan jabatan tiap sesi. Simulasi SKB baru bisa dimulai setelah ≥100 soal jabatan itu terverifikasi (saat ini 10 per jabatan).
 
 ## T-25: QA & rilis R3
 

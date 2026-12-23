@@ -18,6 +18,7 @@ function daftarTautan(p: Pengguna | null): Tautan[] {
     { href: "/belajar", label: "Belajar" },
     { href: "/latihan", label: "Latihan" },
     { href: "/simulasi", label: "Simulasi" },
+    { href: "/skb", label: "SKB" },
     { href: "/analisis", label: "Analisis" },
     { href: "/akun", label: "Akun" },
   ];

@@ -30,6 +30,13 @@ export default async function HalamanSimulasi() {
           {snap.skd.durasiMenit} menit, dinilai sesuai Kepmen PANRB 674/2026 ({snap.skd.acuan}).
           Hanya memakai soal yang sudah diverifikasi. Hasil simulasi bukan hasil resmi.
         </p>
+        <p className="text-teks-lembut mt-2">
+          Simulasi SKB per jabatan ada di halaman{" "}
+          <Link href="/skb" className="text-utama underline underline-offset-2">
+            SKB
+          </Link>
+          .
+        </p>
       </div>
 
       <section
@@ -99,7 +106,8 @@ export default async function HalamanSimulasi() {
                   className="bg-permukaan border-garis hover:bg-permukaan-2 flex flex-wrap items-center justify-between gap-2 rounded-xl border px-4 py-3"
                 >
                   <span>
-                    {r.jenis.toUpperCase()} · {formatWaktu(r.mulaiPada)}
+                    {r.jenis.toUpperCase()}
+                    {r.jabatanNama && ` · ${r.jabatanNama}`} · {formatWaktu(r.mulaiPada)}
                   </span>
                   <span className="font-semibold">
                     {r.status === "selesai" && r.skor

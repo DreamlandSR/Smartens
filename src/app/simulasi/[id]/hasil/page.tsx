@@ -49,11 +49,18 @@ export default async function HalamanHasil({
   return (
     <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col gap-8 px-4 py-8">
       <div>
-        <Link href="/simulasi" className="text-utama underline underline-offset-2">
-          ← Simulasi
-        </Link>
+        {h.jabatan ? (
+          <Link href={`/skb/${h.jabatan.slug}`} className="text-utama underline underline-offset-2">
+            ← {h.jabatan.nama}
+          </Link>
+        ) : (
+          <Link href="/simulasi" className="text-utama underline underline-offset-2">
+            ← Simulasi
+          </Link>
+        )}
         <h1 className="mt-2 text-2xl font-bold tracking-tight">
           Hasil simulasi {h.jenis.toUpperCase()}
+          {h.jabatan && <span className="text-teks-lembut font-normal"> · {h.jabatan.nama}</span>}
         </h1>
         <p className="text-teks-lembut">
           {formatWaktu(h.mulaiPada)} · {menitDipakai} dari {h.durasiMenit} menit
@@ -96,7 +103,9 @@ export default async function HalamanHasil({
           </TabelGulir>
         </div>
         <p className="text-teks-lembut text-sm">
-          TWK/TIU: benar 5, salah/kosong 0. TKP: bobot 1–5 sesuai pilihan, kosong 0. Acuan:{" "}
+          {h.jenis === "skb"
+            ? "SKB: benar 5, salah/kosong 0. Kepmen PANRB 674/2026 tidak menetapkan nilai ambang batas SKB; soal Smartens adalah latihan berbasis kompetensi jabatan, bukan prediksi soal resmi. Acuan: "
+            : "TWK/TIU: benar 5, salah/kosong 0. TKP: bobot 1–5 sesuai pilihan, kosong 0. Acuan: "}
           {h.acuan}.
         </p>
       </section>

@@ -5,7 +5,7 @@
  */
 import { and, asc, eq, inArray, isNull, ne, sql } from "drizzle-orm";
 import { z } from "zod";
-import { jawabanLatihan, laporanSoal, soal, subtes, topik } from "@/db/schema";
+import { jabatan, jawabanLatihan, laporanSoal, soal, subtes, topik } from "@/db/schema";
 import type { Db } from "@/db/types";
 import { pilihSoalLatihan } from "@/lib/latihan/pilih";
 import { skorJawaban } from "@/lib/penilaian/skor";
@@ -73,11 +73,17 @@ export async function ambilTopikLatihan(db: Db, subtesKode: string, slug: string
   return t && (SUBTES_LATIHAN as readonly string[]).includes(t.subtes) ? t : null;
 }
 
-export const permintaanSoal = z.object({
-  topikId: z.uuid(),
-  kesulitan: z.enum(["mudah", "sedang", "sulit"]).optional(),
-  kecuali: z.array(z.string().max(120)).max(50).default([]),
-});
+/** Sumber soal: satu topik SKD (`topikId`) atau satu jabatan SKB (`jabatanId`). */
+export const permintaanSoal = z
+  .object({
+    topikId: z.uuid().optional(),
+    jabatanId: z.uuid().optional(),
+    kesulitan: z.enum(["mudah", "sedang", "sulit"]).optional(),
+    kecuali: z.array(z.string().max(120)).max(50).default([]),
+  })
+  .refine((p) => Boolean(p.topikId) !== Boolean(p.jabatanId), {
+    message: "Pilih satu topik atau satu jabatan",
+  });
 
 /** Soal berikutnya TANPA kunci/bobot/pembahasan. Null bila topik belum punya soal. */
 export async function soalLatihanBerikutnya(
@@ -88,7 +94,13 @@ export async function soalLatihanBerikutnya(
   const p = permintaanSoal.parse(input);
   const syarat = [
     tampilDiLatihan,
-    eq(soal.topikId, p.topikId),
+    p.topikId
+      ? eq(soal.topikId, p.topikId)
+      : and(
+          eq(soal.jabatanId, p.jabatanId!),
+          // Peserta hanya berlatih soal jabatan yang sudah disetujui admin.
+          sql`exists (select 1 from jabatan jb where jb.id = "soal"."jabatan_id" and jb.status = 'disetujui')`,
+        )!,
     bukanSoalSimulasiBerjalan(aktor.id),
   ];
   if (p.kesulitan) syarat.push(eq(soal.kesulitan, p.kesulitan));
@@ -105,7 +117,8 @@ export async function soalLatihanBerikutnya(
     .select({
       id: soal.id,
       subtesNama: subtes.nama,
-      topikNama: topik.nama,
+      // Soal SKB tidak punya topik: tampilkan nama jabatannya.
+      topikNama: sql<string | null>`coalesce(${topik.nama}, ${jabatan.nama})`,
       kesulitan: soal.kesulitan,
       status: soal.status,
       pertanyaan: soal.pertanyaan,
@@ -115,6 +128,7 @@ export async function soalLatihanBerikutnya(
     .from(soal)
     .innerJoin(subtes, eq(subtes.kode, soal.subtesKode))
     .leftJoin(topik, eq(topik.id, soal.topikId))
+    .leftJoin(jabatan, eq(jabatan.id, soal.jabatanId))
     .where(eq(soal.id, id));
   return {
     ...s,
