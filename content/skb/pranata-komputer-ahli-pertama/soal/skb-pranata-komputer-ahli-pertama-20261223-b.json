@@ -456,7 +456,7 @@
         },
         {
           "k": "E",
-          "teks": "administratif"
+          "teks": "pencegah jera (deterrent)"
         }
       ],
       "kunci": "D",
@@ -464,7 +464,7 @@
         "langkah": [
           "Kontrol preventif mencegah kejadian yang tidak diinginkan sebelum terjadi, misalnya autentikasi dengan kata sandi.",
           "Kontrol detektif mendeteksi kejadian, misalnya log dan peringatan; kontrol korektif memulihkan setelah kejadian.",
-          "Kontrol kompensasi menggantikan kontrol utama yang tidak dapat diterapkan; administratif adalah kategori lain yang berbasis kebijakan.",
+          "Kontrol kompensasi menggantikan kontrol utama yang tidak dapat diterapkan; kontrol pencegah jera (deterrent) membuat orang enggan melanggar, misalnya papan peringatan, tetapi tidak menghalangi akses secara langsung.",
           "Jadi jawaban yang tepat adalah D."
         ],
         "rumusCepat": "Preventif: mencegah. Detektif: menemukan. Korektif: memulihkan.",
@@ -474,7 +474,6 @@
       "periksa": {
         "hasil": "cocok",
         "jawabanAi": "D",
-        "catatan": "Opsi E (administratif) berbeda dimensi klasifikasi dengan A-D (fungsi kontrol); kata sandi juga kontrol teknis. D tetap paling tepat, tetapi pengecoh E dapat membingungkan.",
         "tanggal": "2026-12-23"
       }
     },

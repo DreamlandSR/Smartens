@@ -803,45 +803,44 @@
       "jabatan": "pranata-komputer-ahli-pertama",
       "kesulitan": "sedang",
       "tipe": "pilihan_tunggal",
-      "pertanyaan": "Dalam teknik prioritas MoSCoW, kebutuhan \"aplikasi dapat mengirim notifikasi melalui pesan singkat\" yang bermanfaat tetapi tidak wajib untuk rilis pertama paling tepat dikategorikan sebagai ...",
+      "pertanyaan": "Dalam teknik prioritas MoSCoW, kebutuhan \"aplikasi dapat mengirim notifikasi melalui pesan singkat\" yang menyenangkan bila ada, tetapi dapat ditinggalkan tanpa mengganggu fungsi inti, paling tepat dikategorikan sebagai ...",
       "opsi": [
         {
           "k": "A",
-          "teks": "Must have"
+          "teks": "Must have, karena tanpa fitur itu layanan tidak dapat berjalan"
         },
         {
           "k": "B",
-          "teks": "Could have"
+          "teks": "Could have, karena bagus bila ada tetapi dapat ditunda"
         },
         {
           "k": "C",
-          "teks": "Won't have selamanya"
+          "teks": "Must have, karena semua notifikasi selalu wajib ada"
         },
         {
           "k": "D",
-          "teks": "Wajib hukum"
+          "teks": "Should have, karena penting walaupun tidak kritis"
         },
         {
           "k": "E",
-          "teks": "Harus sebelum desain"
+          "teks": "Won't have, karena notifikasi tidak pernah dibutuhkan"
         }
       ],
       "kunci": "B",
       "pembahasan": {
         "langkah": [
           "MoSCoW mengelompokkan kebutuhan menjadi Must have (wajib), Should have (penting tetapi tidak kritis), Could have (diinginkan bila sempat), dan Won't have (tidak untuk saat ini).",
-          "Fitur yang bermanfaat tetapi tidak wajib untuk rilis pertama termasuk Could have.",
-          "Must have untuk kebutuhan kritis; Won't have berarti tidak dikerjakan pada rilis ini, bukan selamanya; dua opsi lain bukan kategori MoSCoW.",
+          "Fitur yang menyenangkan bila ada tetapi dapat ditinggalkan tanpa mengganggu fungsi inti termasuk Could have. Should have dipakai untuk kebutuhan penting yang sebaiknya ada walau tidak kritis.",
+          "Opsi Must have keliru karena fungsi inti tetap berjalan tanpa notifikasi; Should have untuk kebutuhan penting; Won't have berarti tidak dikerjakan pada rilis ini, bukan berarti tidak pernah dibutuhkan.",
           "Jadi jawaban yang tepat adalah B."
         ],
         "rumusCepat": "MoSCoW: Must, Should, Could, Won't (untuk saat ini).",
-        "trik": "\"Bagus bila ada\" = Could."
+        "trik": "\"Bagus bila ada, boleh ditinggal\" = Could; \"penting, sebaiknya ada\" = Should."
       },
       "versiSederhana": "Fitur yang menyenangkan tetapi tidak wajib dimasukkan ke kategori Could have.",
       "periksa": {
         "hasil": "cocok",
         "jawabanAi": "B",
-        "catatan": "Deskripsi 'bermanfaat tetapi tidak wajib untuk rilis pertama' juga cocok dengan Should have, yang tidak ada di opsi; B dipilih karena satu-satunya kategori yang sesuai di antara opsi.",
         "tanggal": "2026-12-23"
       }
     },
