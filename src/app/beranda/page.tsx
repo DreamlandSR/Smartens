@@ -6,6 +6,7 @@ import { formatTanggal, formatWaktu } from "@/lib/tampilan/format-waktu";
 import { topikTerlemah } from "@/server/analisis";
 import { ringkasanDasbor } from "@/server/dasbor";
 import { ringkasanKartu } from "@/server/kartu";
+import { jabatanSasaran } from "@/server/skb";
 import { requireUser } from "@/server/sesi";
 
 export const metadata: Metadata = { title: "Dasbor — Smartens" };
@@ -44,10 +45,11 @@ function IkonLencana({ diraih }: { diraih: boolean }) {
 export default async function HalamanDasbor() {
   const p = await requireUser();
   const db = getDb();
-  const [d, kartuHafalan, lemah] = await Promise.all([
+  const [d, kartuHafalan, lemah, sasaran] = await Promise.all([
     ringkasanDasbor(db, p),
     ringkasanKartu(db, p),
     topikTerlemah(db, p),
+    jabatanSasaran(db, p),
   ]);
   const zona = ZONA_WAKTU.find((z) => z.nilai === d.zona)?.label.split(" ")[0] ?? d.zona;
   const diraih = d.lencana.filter((l) => l.diraihPada);
@@ -156,6 +158,17 @@ export default async function HalamanDasbor() {
           ) : (
             <p className="text-teks-lembut text-sm">
               Kerjakan latihan per topik; saran topik muncul setelah ada cukup jawaban.
+            </p>
+          )}
+          {sasaran && (
+            <p className="text-sm">
+              SKB: <strong>{sasaran.nama}</strong>.{" "}
+              <Link
+                href={`/skb/${sasaran.slug}/latihan`}
+                className="text-utama underline underline-offset-2"
+              >
+                Latihan SKB
+              </Link>
             </p>
           )}
           <div className="mt-auto flex flex-wrap gap-2 pt-1">

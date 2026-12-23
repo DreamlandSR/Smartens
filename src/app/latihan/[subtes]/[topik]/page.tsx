@@ -50,7 +50,12 @@ export default async function HalamanLatihanTopik({
         ))}
       </nav>
       {awal ? (
-        <SesiLatihan key={kesulitan ?? "semua"} topikId={t.id} kesulitan={kesulitan} awal={awal} />
+        <SesiLatihan
+          key={kesulitan ?? "semua"}
+          sumber={{ topikId: t.id }}
+          kesulitan={kesulitan}
+          awal={awal}
+        />
       ) : (
         <p className="border-garis bg-permukaan text-teks-lembut rounded-xl border p-6">
           Belum ada soal untuk pilihan ini. Coba tingkat kesulitan lain atau topik lain.

@@ -3,10 +3,21 @@
 import { useActionState } from "react";
 import { aksiMulai, type HasilMulai } from "./aksi";
 
-export function FormMulai({ menit, menitPanjang }: { menit: number; menitPanjang: number }) {
+export function FormMulai({
+  menit,
+  menitPanjang,
+  jabatanId,
+}: {
+  menit: number;
+  menitPanjang: number;
+  /** Diisi untuk simulasi SKB jabatan tersebut; kosong = simulasi SKD. */
+  jabatanId?: string;
+}) {
   const [s, aksi, sibuk] = useActionState<HasilMulai, FormData>(aksiMulai, {});
   return (
     <form action={aksi} className="flex flex-col gap-4">
+      <input type="hidden" name="jenis" value={jabatanId ? "skb" : "skd"} />
+      {jabatanId && <input type="hidden" name="jabatanId" value={jabatanId} />}
       <fieldset className="flex flex-col gap-2">
         <legend className="mb-1 font-semibold">Durasi</legend>
         <label className="border-garis has-checked:border-utama has-checked:bg-utama-lembut flex min-h-11 cursor-pointer items-center gap-3 rounded-xl border px-3 py-2">

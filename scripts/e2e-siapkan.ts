@@ -6,7 +6,7 @@
 import path from "node:path";
 import { and, eq, inArray, or } from "drizzle-orm";
 import { migrate } from "drizzle-orm/node-postgres/migrator";
-import { inviteCode, soal, topik, user } from "../src/db/schema";
+import { inviteCode, jabatan, soal, topik, user } from "../src/db/schema";
 import { hostLokal, sambungDb } from "../src/db/sambung";
 import { imporKonten } from "../src/db/impor-konten";
 import { seedDasar } from "../src/db/seed";
@@ -62,6 +62,18 @@ async function main() {
       .update(soal)
       .set({ status: "terverifikasi", ditinjauPada: new Date() })
       .where(eq(soal.tipe, "figural"));
+
+    // SKB: Pranata Komputer disetujui dan 10 soalnya terverifikasi untuk e2e peserta (/skb).
+    // Guru dibiarkan draf untuk e2e admin (/admin/jabatan); Analis SDM draf (tak terlihat peserta).
+    const [pk] = await db
+      .update(jabatan)
+      .set({ status: "disetujui" })
+      .where(eq(jabatan.slug, "pranata-komputer-ahli-pertama"))
+      .returning({ id: jabatan.id });
+    await db
+      .update(soal)
+      .set({ status: "terverifikasi", ditinjauPada: new Date() })
+      .where(eq(soal.jabatanId, pk.id));
 
     // Satu subtopik turunan berstatus draf untuk diuji di /admin/kisi-kisi.
     const [induk] = await db

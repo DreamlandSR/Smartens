@@ -10,14 +10,19 @@ import { FormLapor } from "./form-lapor";
 
 type Huruf = "A" | "B" | "C" | "D" | "E";
 
+/** Sumber soal: satu topik SKD atau satu jabatan SKB. */
+export type SumberLatihan = { topikId: string } | { jabatanId: string };
+
 export function SesiLatihan({
-  topikId,
+  sumber,
   kesulitan,
   awal,
+  kembali = { href: "/latihan", label: "Ganti topik" },
 }: {
-  topikId: string;
+  sumber: SumberLatihan;
   kesulitan?: "mudah" | "sedang" | "sulit";
   awal: SoalLatihan;
+  kembali?: { href: string; label: string };
 }) {
   const [soal, setSoal] = useState(awal);
   const [pilihan, setPilihan] = useState<Huruf | null>(null);
@@ -54,7 +59,7 @@ export function SesiLatihan({
 
   function berikutnya() {
     mulai(async () => {
-      const s = await aksiSoalBerikutnya({ topikId, kesulitan, kecuali: riwayat.current });
+      const s = await aksiSoalBerikutnya({ ...sumber, kesulitan, kecuali: riwayat.current });
       if (!s) return setGalat("Belum ada soal lain untuk pilihan ini.");
       riwayat.current = [...riwayat.current, s.id].slice(-20);
       setSoal(s);
@@ -137,10 +142,10 @@ export function SesiLatihan({
               {sibuk ? "Memuat…" : "Soal berikutnya →"}
             </button>
             <Link
-              href="/latihan"
+              href={kembali.href}
               className="text-utama inline-flex min-h-11 items-center px-2 underline underline-offset-2"
             >
-              Ganti topik
+              {kembali.label}
             </Link>
           </div>
         </>

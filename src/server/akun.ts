@@ -68,6 +68,7 @@ export async function eksporData(db: Db, aktor: Aktor, sekarang = new Date()) {
       email: user.email,
       peran: user.role,
       zonaWaktu: user.timezone,
+      jabatanSasaranId: user.targetJabatanId,
       versiPersetujuan: user.consentVersion,
       waktuPersetujuan: user.consentAt,
       dibuatPada: user.createdAt,
@@ -79,6 +80,7 @@ export async function eksporData(db: Db, aktor: Aktor, sekarang = new Date()) {
     .select({
       id: sesiSimulasi.id,
       jenis: sesiSimulasi.jenis,
+      jabatanId: sesiSimulasi.jabatanId,
       durasiMenit: sesiSimulasi.durasiMenit,
       mulaiPada: sesiSimulasi.mulaiPada,
       batasPada: sesiSimulasi.batasPada,

@@ -76,6 +76,8 @@ export type InputMulai = z.input<typeof inputMulai>;
 type Rencana = {
   jenis: "skd" | "skb";
   jabatanId: string | null;
+  /** Jumlah soal SKB jabatan (80/100); SKD memakai komposisi di snapshot. */
+  jumlahSoal?: number;
   durasiMenit: number;
   pemilihan: HasilPemilihan;
   snapshot: SnapshotSeleksi;
@@ -141,7 +143,12 @@ async function susunRencana(
     .from(soal)
     .where(and(eq(soal.status, "terverifikasi"), eq(soal.jabatanId, j.id)));
   const pemilihan = pilihSoalSimulasi({
-    kuota: uji.kuota ?? { SKB: j.jumlahSoal },
+    // Mode uji: kuota SKB eksplisit, atau jumlah seluruh kuota uji (mis. TWK+TIU+TKP).
+    kuota: {
+      SKB: uji.kuota
+        ? (uji.kuota.SKB ?? Object.values(uji.kuota).reduce((a, b) => a + b, 0))
+        : j.jumlahSoal,
+    },
     topik: [{ id: j.id, subtes: "SKB" }],
     kandidat: stok.map((s) => ({
       ...s,
@@ -153,7 +160,16 @@ async function susunRencana(
     acak,
   });
   const menit = panjang ? snapshot.skb.durasiMenitDisabilitasNetra : snapshot.skb.durasiMenit;
-  return { jenis: "skb", jabatanId: j.id, durasiMenit: uji.menit ?? menit, pemilihan, snapshot };
+  return {
+    jenis: "skb",
+    jabatanId: j.id,
+    jumlahSoal: uji.kuota
+      ? (uji.kuota.SKB ?? Object.values(uji.kuota).reduce((a, b) => a + b, 0))
+      : j.jumlahSoal,
+    durasiMenit: uji.menit ?? menit,
+    pemilihan,
+    snapshot,
+  };
 }
 
 /** Cek stok sebelum mulai (ditampilkan ke pengguna). */
@@ -163,7 +179,7 @@ export async function cekStok(db: Db, aktor: Aktor, raw: InputMulai, uji?: OpsiU
     cukup: r.pemilihan.cukup,
     kekurangan: r.pemilihan.kekurangan,
     jumlahSoal: Object.values(
-      uji?.kuota ?? (r.jenis === "skd" ? r.snapshot.skd.komposisi : {}),
+      r.jenis === "skb" ? { SKB: r.jumlahSoal ?? 0 } : (uji?.kuota ?? r.snapshot.skd.komposisi),
     ).reduce((a, b) => a + b, 0),
     durasiMenit: r.durasiMenit,
   };
@@ -424,8 +440,11 @@ export async function riwayatSimulasi(db: Db, aktor: Aktor, sekarang = new Date(
       selesaiPada: sesiSimulasi.selesaiPada,
       durasiMenit: sesiSimulasi.durasiMenit,
       skor: sesiSimulasi.skor,
+      jabatanId: sesiSimulasi.jabatanId,
+      jabatanNama: jabatan.nama,
     })
     .from(sesiSimulasi)
+    .leftJoin(jabatan, eq(jabatan.id, sesiSimulasi.jabatanId))
     .where(eq(sesiSimulasi.userId, aktor.id))
     .orderBy(sql`${sesiSimulasi.mulaiPada} desc`)
     .limit(50);
@@ -446,7 +465,8 @@ export async function ambilHasil(db: Db, aktor: Aktor, id: string, sekarang = ne
         id: soal.id,
         subtes: soal.subtesKode,
         subtesNama: subtesTabel.nama,
-        topikNama: topik.nama,
+        // Soal SKB tidak punya topik: tampilkan nama jabatannya.
+        topikNama: sql<string | null>`coalesce(${topik.nama}, ${jabatan.nama})`,
         kesulitan: soal.kesulitan,
         tipe: soal.tipe,
         pertanyaan: soal.pertanyaan,
@@ -459,15 +479,23 @@ export async function ambilHasil(db: Db, aktor: Aktor, id: string, sekarang = ne
       .from(soal)
       .innerJoin(subtesTabel, eq(subtesTabel.kode, soal.subtesKode))
       .leftJoin(topik, eq(topik.id, soal.topikId))
+      .leftJoin(jabatan, eq(jabatan.id, soal.jabatanId))
       .where(inArray(soal.id, s.soalIds)),
     db.select().from(jawabanSimulasi).where(eq(jawabanSimulasi.sesiId, s.id)),
   ]);
+  const [jab] = s.jabatanId
+    ? await db
+        .select({ nama: jabatan.nama, slug: jabatan.slug })
+        .from(jabatan)
+        .where(eq(jabatan.id, s.jabatanId))
+    : [];
   const peta = new Map(rows.map((r) => [r.id, r]));
   const jawPeta = new Map(jaw.map((j) => [j.posisi, j]));
   const snap = s.snapshotPengaturan as SnapshotSeleksi;
   return {
     id: s.id,
     jenis: s.jenis,
+    jabatan: jab ?? null,
     mulaiPada: s.mulaiPada,
     selesaiPada: s.selesaiPada!,
     durasiMenit: s.durasiMenit,
