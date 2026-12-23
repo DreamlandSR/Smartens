@@ -47,7 +47,12 @@
         "rumusCepat": "Eskalasi fungsional: ke tim lebih ahli. Eskalasi hierarkis: ke atasan untuk keputusan.",
         "trik": "Butuh keahlian lebih → eskalasi fungsional."
       },
-      "versiSederhana": "Kalau petugas pertama tidak sanggup, teruskan ke tim yang lebih ahli beserta catatan yang sudah dicoba."
+      "versiSederhana": "Kalau petugas pertama tidak sanggup, teruskan ke tim yang lebih ahli beserta catatan yang sudah dicoba.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-02",
@@ -89,7 +94,12 @@
         "rumusCepat": "Metrik memburuk → pecah datanya (kategori, tahap) → temukan hambatan.",
         "trik": "Pilih analisis berbasis data, bukan tebakan atau manipulasi laporan."
       },
-      "versiSederhana": "Kalau waktu perbaikan makin lama, periksa data gangguan untuk mencari tahap mana yang paling lambat."
+      "versiSederhana": "Kalau waktu perbaikan makin lama, periksa data gangguan untuk mencari tahap mana yang paling lambat.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-03",
@@ -130,7 +140,12 @@
         "rumusCepat": null,
         "trik": "Wajib diisi → NOT NULL; unik → UNIQUE; aturan nilai → CHECK."
       },
-      "versiSederhana": "NOT NULL artinya kolom itu wajib diisi."
+      "versiSederhana": "NOT NULL artinya kolom itu wajib diisi.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-04",
@@ -172,7 +187,12 @@
         "rumusCepat": "Tabel penghubung → kunci gabungan dari kedua foreign key.",
         "trik": "Yang harus unik adalah pasangannya."
       },
-      "versiSederhana": "Gabungan nomor pegawai dan nomor pelatihan dijadikan kunci, jadi pasangan yang sama tidak bisa tercatat dua kali."
+      "versiSederhana": "Gabungan nomor pegawai dan nomor pelatihan dijadikan kunci, jadi pasangan yang sama tidak bisa tercatat dua kali.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-05",
@@ -214,7 +234,12 @@
         "rumusCepat": "Laporan berat → ringkasan terpisah (denormalisasi terkendali), basis data operasional tetap ternormalisasi.",
         "trik": "Pisahkan kebutuhan laporan dari basis data transaksi."
       },
-      "versiSederhana": "Untuk laporan yang lambat, siapkan tabel ringkasan yang diperbarui berkala, tanpa merusak tabel utama."
+      "versiSederhana": "Untuk laporan yang lambat, siapkan tabel ringkasan yang diperbarui berkala, tanpa merusak tabel utama.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-06",
@@ -255,7 +280,12 @@
         "rumusCepat": "Least privilege: beri hak sekecil yang dibutuhkan.",
         "trik": "Hanya membaca → SELECT saja."
       },
-      "versiSederhana": "Kalau pengguna hanya perlu melihat data, beri izin melihat saja."
+      "versiSederhana": "Kalau pengguna hanya perlu melihat data, beri izin melihat saja.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-07",
@@ -296,7 +326,12 @@
         "rumusCepat": null,
         "trik": "Hilangkan duplikat pada hasil → DISTINCT."
       },
-      "versiSederhana": "DISTINCT menampilkan setiap nama unit satu kali saja."
+      "versiSederhana": "DISTINCT menampilkan setiap nama unit satu kali saja.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-08",
@@ -338,7 +373,12 @@
         "rumusCepat": "Cadangan yang belum pernah diuji pulih = belum terbukti.",
         "trik": "Pilih opsi yang membuktikan cadangan dapat dipulihkan."
       },
-      "versiSederhana": "Cadangan data harus dicoba dipulihkan secara rutin untuk memastikan benar-benar bisa dipakai."
+      "versiSederhana": "Cadangan data harus dicoba dipulihkan secara rutin untuk memastikan benar-benar bisa dipakai.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-09",
@@ -379,7 +419,12 @@
         "rumusCepat": null,
         "trik": "Tata kelola TI → COBIT."
       },
-      "versiSederhana": "COBIT adalah panduan untuk mengatur dan memeriksa pengelolaan TI di organisasi."
+      "versiSederhana": "COBIT adalah panduan untuk mengatur dan memeriksa pengelolaan TI di organisasi.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-10",
@@ -420,7 +465,12 @@
         "rumusCepat": "Kontrol dijalankan atau tidak → uji kepatuhan. Kebenaran angka/data → uji substantif.",
         "trik": "Sampel dokumen untuk melihat kontrol berjalan = uji kepatuhan."
       },
-      "versiSederhana": "Auditor mengecek contoh dokumen untuk memastikan aturan persetujuan benar-benar dipatuhi."
+      "versiSederhana": "Auditor mengecek contoh dokumen untuk memastikan aturan persetujuan benar-benar dipatuhi.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-11",
@@ -462,7 +512,12 @@
         "rumusCepat": "Jejak audit: lengkap, terpusat, tidak dapat diubah, ada retensi.",
         "trik": "Log yang bisa diubah tidak bisa dijadikan bukti."
       },
-      "versiSederhana": "Catatan aktivitas sistem harus disimpan aman, tidak bisa diubah, dan cukup lama untuk diperiksa."
+      "versiSederhana": "Catatan aktivitas sistem harus disimpan aman, tidak bisa diubah, dan cukup lama untuk diperiksa.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-12",
@@ -503,7 +558,12 @@
         "rumusCepat": null,
         "trik": "IP bisa, nama tidak → DNS."
       },
-      "versiSederhana": "Kalau situs bisa dibuka lewat angka IP tetapi tidak lewat namanya, berarti penerjemah nama (DNS) bermasalah."
+      "versiSederhana": "Kalau situs bisa dibuka lewat angka IP tetapi tidak lewat namanya, berarti penerjemah nama (DNS) bermasalah.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-13",
@@ -544,7 +604,12 @@
         "rumusCepat": null,
         "trik": "Banyak alamat privat → satu alamat publik = NAT."
       },
-      "versiSederhana": "NAT membuat banyak komputer kantor bisa memakai satu alamat internet bersama-sama."
+      "versiSederhana": "NAT membuat banyak komputer kantor bisa memakai satu alamat internet bersama-sama.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-14",
@@ -586,7 +651,12 @@
         "rumusCepat": "Firewall: default deny + izin seperlunya.",
         "trik": "Pilih opsi yang menutup dulu, lalu membuka seperlunya."
       },
-      "versiSederhana": "Firewall yang aman menutup semua jalur dulu, lalu hanya membuka yang benar-benar dibutuhkan."
+      "versiSederhana": "Firewall yang aman menutup semua jalur dulu, lalu hanya membuka yang benar-benar dibutuhkan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-15",
@@ -628,7 +698,12 @@
         "rumusCepat": "Cadangan 3-2-1: 3 salinan, 2 media, 1 di luar lokasi.",
         "trik": "Pastikan salinan tidak berada di tempat yang sama."
       },
-      "versiSederhana": "Simpan tiga salinan data, di dua jenis tempat penyimpanan, dan satu di lokasi lain."
+      "versiSederhana": "Simpan tiga salinan data, di dua jenis tempat penyimpanan, dan satu di lokasi lain.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-16",
@@ -669,7 +744,12 @@
         "rumusCepat": null,
         "trik": "Ruang server: suhu dan kelembapan terkendali."
       },
-      "versiSederhana": "Ruang server yang terlalu panas membuat perangkat cepat rusak dan bisa mati tiba-tiba."
+      "versiSederhana": "Ruang server yang terlalu panas membuat perangkat cepat rusak dan bisa mati tiba-tiba.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-17",
@@ -710,7 +790,12 @@
         "rumusCepat": null,
         "trik": "Sebelum rusak dan terjadwal = preventif."
       },
-      "versiSederhana": "Pemeliharaan preventif adalah merawat perangkat secara rutin sebelum rusak."
+      "versiSederhana": "Pemeliharaan preventif adalah merawat perangkat secara rutin sebelum rusak.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-18",
@@ -752,7 +837,13 @@
         "rumusCepat": "MoSCoW: Must, Should, Could, Won't (untuk saat ini).",
         "trik": "\"Bagus bila ada\" = Could."
       },
-      "versiSederhana": "Fitur yang menyenangkan tetapi tidak wajib dimasukkan ke kategori Could have."
+      "versiSederhana": "Fitur yang menyenangkan tetapi tidak wajib dimasukkan ke kategori Could have.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "catatan": "Deskripsi 'bermanfaat tetapi tidak wajib untuk rilis pertama' juga cocok dengan Should have, yang tidak ada di opsi; B dipilih karena satu-satunya kategori yang sesuai di antara opsi.",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-19",
@@ -793,7 +884,12 @@
         "rumusCepat": null,
         "trik": "Kebutuhan ↔ desain ↔ uji = matriks keterlacakan."
       },
-      "versiSederhana": "Matriks keterlacakan adalah tabel yang memastikan setiap kebutuhan sudah dibuat dan diuji."
+      "versiSederhana": "Matriks keterlacakan adalah tabel yang memastikan setiap kebutuhan sudah dibuat dan diuji.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-20",
@@ -835,7 +931,12 @@
         "rumusCepat": "Satu sumber kebenaran → data induk.",
         "trik": "Pilih solusi yang menghilangkan penyimpanan ganda."
       },
-      "versiSederhana": "Data pegawai cukup disimpan di satu tempat resmi, dan aplikasi lain mengambil dari situ."
+      "versiSederhana": "Data pegawai cukup disimpan di satu tempat resmi, dan aplikasi lain mengambil dari situ.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-21",
@@ -876,7 +977,12 @@
         "rumusCepat": null,
         "trik": "CIA = Confidentiality, Integrity, Availability."
       },
-      "versiSederhana": "Keamanan informasi menjaga data tetap rahasia, tetap benar, dan tetap bisa diakses saat dibutuhkan."
+      "versiSederhana": "Keamanan informasi menjaga data tetap rahasia, tetap benar, dan tetap bisa diakses saat dibutuhkan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-22",
@@ -918,7 +1024,12 @@
         "rumusCepat": "Kebutuhan berubah-ubah → iteratif/agile. Kebutuhan stabil dan jelas → air terjun dapat dipakai.",
         "trik": "Kata \"sering berubah\" dan \"segera mencoba\" mengarah ke agile."
       },
-      "versiSederhana": "Kalau kebutuhan sering berubah, buat aplikasinya sedikit demi sedikit dan minta masukan pengguna di setiap tahap."
+      "versiSederhana": "Kalau kebutuhan sering berubah, buat aplikasinya sedikit demi sedikit dan minta masukan pengguna di setiap tahap.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-23",
@@ -960,7 +1071,12 @@
         "rumusCepat": null,
         "trik": "Cegah di pintu masuk: validasi input."
       },
-      "versiSederhana": "Formulir bisa langsung menolak isian NIK yang bukan 16 angka."
+      "versiSederhana": "Formulir bisa langsung menolak isian NIK yang bukan 16 angka.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-24",
@@ -1001,7 +1117,12 @@
         "rumusCepat": "Kenaikan (%) = selisih ÷ nilai awal × 100%.",
         "trik": "Selalu bagi dengan nilai awal."
       },
-      "versiSederhana": "Naik 20 dari 80 berarti naik seperempat, yaitu 25%."
+      "versiSederhana": "Naik 20 dari 80 berarti naik seperempat, yaitu 25%.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-25",
@@ -1043,7 +1164,12 @@
         "rumusCepat": "Berbagi data → minimalkan dan samarkan data pribadi.",
         "trik": "Pilih opsi yang melindungi identitas tanpa merusak data."
       },
-      "versiSederhana": "Sebelum data dibagikan, hapus nama dan identitas pelapor supaya privasinya terlindungi."
+      "versiSederhana": "Sebelum data dibagikan, hapus nama dan identitas pelapor supaya privasinya terlindungi.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-26",
@@ -1085,7 +1211,12 @@
         "rumusCepat": "Kontinu (ketinggian, curah hujan) → raster. Diskret (jalan, batas) → vektor.",
         "trik": "Nilai yang menyebar di seluruh permukaan → raster."
       },
-      "versiSederhana": "Ketinggian tanah disimpan sebagai kotak-kotak kecil yang masing-masing punya nilai tinggi."
+      "versiSederhana": "Ketinggian tanah disimpan sebagai kotak-kotak kecil yang masing-masing punya nilai tinggi.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-27",
@@ -1126,7 +1257,12 @@
         "rumusCepat": null,
         "trik": "Lapisan bergeser → periksa sistem koordinat dan datum."
       },
-      "versiSederhana": "Kalau dua peta tidak pas saat ditumpuk, biasanya sistem koordinatnya berbeda."
+      "versiSederhana": "Kalau dua peta tidak pas saat ditumpuk, biasanya sistem koordinatnya berbeda.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-28",
@@ -1168,7 +1304,12 @@
         "rumusCepat": "Tabel + peta → join pada kunci yang sama; kepadatan = penduduk ÷ luas.",
         "trik": "Gabungkan dengan kode, bukan dengan urutan."
       },
-      "versiSederhana": "Cocokkan tabel penduduk ke peta lewat kode desa, lalu bagi jumlah penduduk dengan luas tiap desa."
+      "versiSederhana": "Cocokkan tabel penduduk ke peta lewat kode desa, lalu bagi jumlah penduduk dengan luas tiap desa.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-29",
@@ -1210,7 +1351,12 @@
         "rumusCepat": "Full HD = 1920 × 1080 = 16:9.",
         "trik": "Periksa apakah resolusi dan rasio yang disebut benar-benar cocok."
       },
-      "versiSederhana": "Format video yang paling umum adalah 1920 × 1080 piksel, perbandingan lebar dan tingginya 16:9."
+      "versiSederhana": "Format video yang paling umum adalah 1920 × 1080 piksel, perbandingan lebar dan tingginya 16:9.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-pranata-komputer-ahli-pertama-20261223-d-30",
@@ -1251,7 +1397,13 @@
         "rumusCepat": null,
         "trik": "Rencana adegan visual = storyboard."
       },
-      "versiSederhana": "Storyboard adalah gambar urutan adegan yang dibuat sebelum merekam video."
+      "versiSederhana": "Storyboard adalah gambar urutan adegan yang dibuat sebelum merekam video.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "catatan": "Soal hanya memiliki 4 opsi (A-D), sedangkan soal lain 5 opsi.",
+        "tanggal": "2026-12-23"
+      }
     }
   ]
 }
