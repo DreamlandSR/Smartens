@@ -1,0 +1,1272 @@
+{
+  "batch": "skb-guru-ahli-pertama-20261223-c",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-23"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf G; kompetensi dari content/skb/guru-ahli-pertama/jabatan.json",
+  "soal": [
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-01",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Pada usia remaja awal, pengaruh yang umumnya makin kuat terhadap sikap dan perilaku peserta didik adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "pengaruh mainan masa kecil"
+        },
+        {
+          "k": "B",
+          "teks": "pengaruh tokoh dongeng"
+        },
+        {
+          "k": "C",
+          "teks": "pengaruh teman sebaya"
+        },
+        {
+          "k": "D",
+          "teks": "pengaruh jadwal pelajaran"
+        },
+        {
+          "k": "E",
+          "teks": "pengaruh warna ruang kelas"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Pada masa remaja awal, kebutuhan diterima kelompok meningkat sehingga teman sebaya sangat memengaruhi sikap dan perilaku.",
+          "Mainan masa kecil dan tokoh dongeng lebih berpengaruh pada anak usia dini.",
+          "Jadwal pelajaran dan warna ruang kelas bukan faktor perkembangan sosial yang utama.",
+          "Jadi jawaban yang tepat adalah C."
+        ],
+        "rumusCepat": null,
+        "trik": "Remaja → kelompok sebaya makin penting."
+      },
+      "versiSederhana": "Anak remaja biasanya sangat dipengaruhi teman-temannya, jadi guru bisa memanfaatkan kerja kelompok yang positif."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-02",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Sebelum mengajarkan konsep gaya, guru menemukan banyak peserta didik yakin bahwa benda berat selalu jatuh jauh lebih cepat daripada benda ringan. Tindakan yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "mengadakan percobaan yang menguji keyakinan itu, lalu membahas hasilnya"
+        },
+        {
+          "k": "B",
+          "teks": "mengabaikan keyakinan itu karena nanti akan hilang dengan sendirinya"
+        },
+        {
+          "k": "C",
+          "teks": "langsung menyatakan keyakinan itu salah lalu segera melanjutkan materi"
+        },
+        {
+          "k": "D",
+          "teks": "meminta peserta didik menghafal pernyataan yang benar dari buku"
+        },
+        {
+          "k": "E",
+          "teks": "menghindari topik benda jatuh agar peserta didik tidak makin bingung"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Keyakinan keliru (miskonsepsi) sulit berubah hanya dengan diberi tahu. Percobaan yang menantang keyakinan itu membuat peserta didik melihat sendiri ketidaksesuaiannya, lalu membangun konsep yang benar.",
+          "Mengabaikan miskonsepsi membuatnya menetap.",
+          "Menyatakan salah atau meminta hafalan tanpa bukti jarang mengubah pemahaman.",
+          "Menghindari topik justru menghilangkan kesempatan memperbaiki konsep.",
+          "Jadi jawaban yang tepat adalah A."
+        ],
+        "rumusCepat": "Miskonsepsi: munculkan → uji dengan bukti → bangun konsep baru.",
+        "trik": "Cari opsi yang membuat peserta didik melihat bukti sendiri."
+      },
+      "versiSederhana": "Kalau murid punya pemahaman keliru, ajak mereka mencoba dan melihat sendiri hasilnya agar pemahamannya berubah."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-03",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Seorang peserta didik sulit duduk diam lama, cepat beralih perhatian, tetapi antusias saat kegiatan bergerak. Penyesuaian yang paling tepat dilakukan guru di kelas adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menempatkannya di bangku paling belakang agar tidak mengganggu teman-temannya"
+        },
+        {
+          "k": "B",
+          "teks": "menambah durasi tugas tertulis supaya ia terbiasa duduk lama"
+        },
+        {
+          "k": "C",
+          "teks": "menegurnya setiap kali bergerak agar ia belajar disiplin"
+        },
+        {
+          "k": "D",
+          "teks": "memintanya belajar sendiri di perpustakaan selama pelajaran"
+        },
+        {
+          "k": "E",
+          "teks": "memecah tugas menjadi bagian pendek dan menyisipkan kegiatan bergerak"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Penyesuaian yang membantu adalah menyesuaikan tugas dengan rentang perhatiannya dan memberi kesempatan bergerak secara terarah.",
+          "Bangku belakang menjauhkannya dari perhatian guru.",
+          "Menambah durasi tugas tertulis dan menegur terus-menerus tidak sesuai kebutuhannya dan dapat menurunkan motivasi.",
+          "Mengasingkan ke perpustakaan menghilangkan haknya mengikuti pembelajaran bersama.",
+          "Jadi jawaban yang tepat adalah E."
+        ],
+        "rumusCepat": "Sesuaikan tugas dengan kebutuhan: pendek, bertahap, ada gerak.",
+        "trik": "Pilih penyesuaian yang tetap melibatkan peserta didik dalam kelas."
+      },
+      "versiSederhana": "Murid yang sulit diam lebih mudah belajar bila tugasnya dibuat pendek-pendek dan ada kegiatan bergerak."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-04",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Peserta didik di kelas Pak Hadi banyak yang tampak tidak termotivasi. Ia ingin menumbuhkan motivasi dari dalam diri mereka, bukan sekadar karena hadiah. Strategi yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "memberi pilihan tugas bermakna dan memperlihatkan kemajuan belajar mereka"
+        },
+        {
+          "k": "B",
+          "teks": "memberi hadiah setiap kali peserta didik menjawab pertanyaan guru dengan benar"
+        },
+        {
+          "k": "C",
+          "teks": "mengumumkan peringkat nilai seluruh kelas setiap minggu di papan"
+        },
+        {
+          "k": "D",
+          "teks": "mengancam pengurangan nilai bagi yang tidak aktif di kelas"
+        },
+        {
+          "k": "E",
+          "teks": "membandingkan kelas mereka dengan kelas lain yang lebih rajin"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Motivasi intrinsik tumbuh ketika peserta didik merasa punya pilihan (otonomi), melihat dirinya mampu dan berkembang (kompetensi), serta merasa tugasnya bermakna.",
+          "Hadiah tiap jawaban benar dan ancaman nilai adalah motivasi dari luar.",
+          "Peringkat terbuka dan perbandingan dengan kelas lain dapat menurunkan motivasi peserta didik yang nilainya rendah.",
+          "Jadi jawaban yang tepat adalah A."
+        ],
+        "rumusCepat": "Motivasi intrinsik: pilihan, rasa mampu, makna.",
+        "trik": "Hadiah, ancaman, dan perbandingan termasuk motivasi dari luar."
+      },
+      "versiSederhana": "Murid lebih semangat dari dalam diri kalau boleh memilih, merasa bisa, dan melihat kemajuannya sendiri."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-05",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Kegiatan apersepsi di awal pembelajaran bertujuan untuk ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menilai hasil belajar peserta didik pada akhir semester yang sedang berjalan"
+        },
+        {
+          "k": "B",
+          "teks": "mengaitkan materi baru dengan pengetahuan yang sudah dimiliki peserta didik"
+        },
+        {
+          "k": "C",
+          "teks": "membagikan tugas rumah untuk dikerjakan pada pertemuan berikutnya"
+        },
+        {
+          "k": "D",
+          "teks": "memeriksa kelengkapan seragam dan atribut peserta didik sebelum belajar"
+        },
+        {
+          "k": "E",
+          "teks": "menyampaikan pengumuman sekolah kepada seluruh peserta didik"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Apersepsi menghubungkan pengetahuan awal peserta didik dengan materi yang akan dipelajari sehingga materi baru lebih mudah dipahami.",
+          "Menilai hasil akhir semester, memberi tugas rumah, memeriksa seragam, dan menyampaikan pengumuman bukan fungsi apersepsi.",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": null,
+        "trik": "Apersepsi = menjembatani yang lama dengan yang baru."
+      },
+      "versiSederhana": "Apersepsi itu cara guru menghubungkan pelajaran baru dengan hal yang sudah diketahui murid."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-06",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Tujuan pembelajaran Bu Fitri adalah peserta didik terampil menulis surat resmi. Rancangan kegiatan yang paling sesuai adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "mendengarkan ceramah tentang sejarah dan perkembangan surat-menyurat di Indonesia"
+        },
+        {
+          "k": "B",
+          "teks": "menganalisis contoh, menulis draf, menerima umpan balik, lalu merevisi"
+        },
+        {
+          "k": "C",
+          "teks": "menghafal definisi dan jenis-jenis surat dari buku pelajaran"
+        },
+        {
+          "k": "D",
+          "teks": "membaca contoh surat secara bergiliran tanpa menulis sendiri"
+        },
+        {
+          "k": "E",
+          "teks": "mengerjakan soal pilihan ganda tentang bagian-bagian surat resmi"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Keterampilan menulis dikembangkan melalui latihan menulis yang disertai umpan balik dan revisi.",
+          "Ceramah sejarah dan hafalan definisi tidak melatih keterampilan menulis.",
+          "Membaca contoh tanpa menulis dan soal pilihan ganda hanya mengukur pengenalan, bukan kemampuan menulis.",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": "Keterampilan menulis: model → draf → umpan balik → revisi.",
+        "trik": "Tujuan keterampilan memerlukan kegiatan praktik."
+      },
+      "versiSederhana": "Supaya murid bisa menulis surat resmi, mereka harus berlatih menulis, diberi masukan, lalu memperbaikinya."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-07",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Guru memiliki dua jam pelajaran untuk materi yang biasanya memerlukan tiga jam. Keputusan perancangan yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "mempercepat penyampaian seluruh materi dengan ceramah tanpa sesi latihan"
+        },
+        {
+          "k": "B",
+          "teks": "menghapus kegiatan asesmen agar waktu cukup untuk menjelaskan materi"
+        },
+        {
+          "k": "C",
+          "teks": "memprioritaskan konsep esensial dengan kegiatan yang mendukung tujuan inti"
+        },
+        {
+          "k": "D",
+          "teks": "membebankan seluruh sisa materi sebagai pekerjaan rumah peserta didik"
+        },
+        {
+          "k": "E",
+          "teks": "mengambil jam pelajaran lain tanpa berkoordinasi dengan guru lain"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Saat waktu terbatas, guru memilih materi yang paling esensial dan kegiatan yang paling efektif untuk tujuan inti.",
+          "Ceramah cepat tanpa latihan menghasilkan pemahaman dangkal; menghapus asesmen membuat guru tidak tahu ketercapaian tujuan.",
+          "Melimpahkan semua materi ke pekerjaan rumah membebani peserta didik; mengambil jam lain tanpa koordinasi merugikan mata pelajaran lain.",
+          "Jadi jawaban yang tepat adalah C."
+        ],
+        "rumusCepat": "Waktu terbatas → pilih yang esensial, bukan mempercepat semuanya.",
+        "trik": "Cari opsi yang memprioritaskan, bukan memadatkan."
+      },
+      "versiSederhana": "Kalau waktunya kurang, guru memilih materi yang paling penting dan fokus di situ."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-08",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Pak Bima merancang pembelajaran berbasis proyek tentang pengelolaan sampah sekolah. Unsur rancangan yang paling menentukan keberhasilan proyek sebagai pengalaman belajar adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "produk akhir yang semegah mungkin agar dapat dipamerkan kepada orang tua"
+        },
+        {
+          "k": "B",
+          "teks": "pembagian kelompok berdasarkan kedekatan pertemanan peserta didik saja"
+        },
+        {
+          "k": "C",
+          "teks": "pengerjaan seluruhnya di rumah agar tidak mengganggu jadwal pelajaran"
+        },
+        {
+          "k": "D",
+          "teks": "pertanyaan pemantik nyata, tahapan bertenggat, dan asesmen terkait tujuan"
+        },
+        {
+          "k": "E",
+          "teks": "anggaran bahan yang besar agar kualitas produk proyek terlihat menonjol"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Pembelajaran berbasis proyek yang baik berpusat pada pertanyaan nyata yang menantang, dikelola dalam tahapan yang jelas, dan dinilai berdasarkan tujuan pembelajaran.",
+          "Produk megah dan anggaran besar tidak menjamin terjadinya belajar.",
+          "Kelompok berdasarkan pertemanan saja dan pengerjaan seluruhnya di rumah mengurangi bimbingan dan pemerataan peran.",
+          "Jadi jawaban yang tepat adalah D."
+        ],
+        "rumusCepat": "Proyek bermakna: pertanyaan nyata + tahapan terkelola + asesmen selaras tujuan.",
+        "trik": "Fokus pada proses belajar, bukan kemewahan produk."
+      },
+      "versiSederhana": "Proyek yang baik dimulai dari masalah nyata, dikerjakan bertahap, dan dinilai sesuai tujuan belajar."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-09",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Memberi jeda beberapa detik setelah mengajukan pertanyaan sebelum menunjuk peserta didik bertujuan untuk ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menghemat waktu pembelajaran agar seluruh materi cepat selesai"
+        },
+        {
+          "k": "B",
+          "teks": "menguji kesabaran dan ketenangan peserta didik selama pelajaran berlangsung"
+        },
+        {
+          "k": "C",
+          "teks": "memberi kesempatan guru membaca materi berikutnya"
+        },
+        {
+          "k": "D",
+          "teks": "menunggu peserta didik yang terlambat masuk ke kelas"
+        },
+        {
+          "k": "E",
+          "teks": "memberi waktu berpikir agar lebih banyak peserta didik dapat menjawab"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Jeda setelah bertanya memberi waktu berpikir sehingga jawaban lebih berkualitas dan lebih banyak peserta didik ikut terlibat.",
+          "Jeda justru tidak menghemat waktu; tujuannya bukan menguji kesabaran, membaca materi, atau menunggu yang terlambat.",
+          "Jadi jawaban yang tepat adalah E."
+        ],
+        "rumusCepat": null,
+        "trik": "Jeda bertanya = waktu berpikir untuk semua."
+      },
+      "versiSederhana": "Setelah bertanya, guru sebaiknya menunggu sebentar supaya semua murid sempat berpikir."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-10",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Dalam pembelajaran berbasis masalah, langkah yang paling tepat dilakukan guru pada tahap awal adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "memberikan jawaban masalah lebih dulu agar peserta didik tidak salah arah sejak awal"
+        },
+        {
+          "k": "B",
+          "teks": "meminta peserta didik langsung menulis laporan akhir penyelidikan"
+        },
+        {
+          "k": "C",
+          "teks": "menjelaskan seluruh teori secara lengkap sebelum masalah diperkenalkan"
+        },
+        {
+          "k": "D",
+          "teks": "menyajikan masalah nyata dan membantu merumuskan hal yang perlu diselidiki"
+        },
+        {
+          "k": "E",
+          "teks": "membagikan nilai akhir sebelum peserta didik mulai menyelidiki"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Pembelajaran berbasis masalah dimulai dari orientasi pada masalah nyata; peserta didik dibimbing merumuskan pertanyaan dan hal yang perlu diselidiki.",
+          "Memberi jawaban lebih dulu menghilangkan proses penyelidikan.",
+          "Laporan akhir dan nilai akhir berada di tahap penutup.",
+          "Menjelaskan seluruh teori lebih dulu mengubahnya menjadi pembelajaran ekspositori.",
+          "Jadi jawaban yang tepat adalah D."
+        ],
+        "rumusCepat": "PBL: orientasi masalah → organisasi belajar → penyelidikan → sajian hasil → evaluasi.",
+        "trik": "Tahap awal PBL selalu dimulai dari masalah."
+      },
+      "versiSederhana": "Belajar berbasis masalah dimulai dengan masalah nyata, lalu murid diajak menentukan apa yang harus diselidiki."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-11",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Saat peserta didik mengerjakan soal cerita yang sulit, guru memberi pertanyaan penuntun seperti \"Apa yang diketahui?\" dan \"Apa yang ditanyakan?\", lalu mengurangi bantuan itu seiring kemampuan mereka meningkat. Strategi ini disebut ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "hafalan berulang (drill)"
+        },
+        {
+          "k": "B",
+          "teks": "hukuman bertahap"
+        },
+        {
+          "k": "C",
+          "teks": "penilaian sumatif"
+        },
+        {
+          "k": "D",
+          "teks": "pengayaan mandiri"
+        },
+        {
+          "k": "E",
+          "teks": "perancah (scaffolding)"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Perancah adalah bantuan sementara yang disesuaikan dengan kebutuhan dan dikurangi bertahap hingga peserta didik mandiri.",
+          "Drill adalah latihan berulang; hukuman bertahap tidak berkaitan dengan bantuan belajar.",
+          "Penilaian sumatif menilai hasil akhir; pengayaan mandiri diberikan kepada peserta didik yang sudah tuntas.",
+          "Jadi jawaban yang tepat adalah E."
+        ],
+        "rumusCepat": "Scaffolding: bantu → kurangi bertahap → mandiri.",
+        "trik": "Kata kunci: bantuan yang dikurangi bertahap."
+      },
+      "versiSederhana": "Guru membantu sedikit demi sedikit, lalu bantuan itu dikurangi sampai murid bisa sendiri."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-12",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Dalam diskusi kelas, beberapa peserta didik selalu mendominasi, sementara yang lain jarang berbicara. Strategi yang paling tepat agar semua peserta didik terlibat aktif adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "meminta peserta didik yang aktif berhenti berbicara sepanjang diskusi"
+        },
+        {
+          "k": "B",
+          "teks": "memakai berpikir-berpasangan-berbagi sebelum diskusi dan menggilir juru bicara"
+        },
+        {
+          "k": "C",
+          "teks": "hanya menunjuk peserta didik yang pendiam sampai mereka akhirnya mau bicara"
+        },
+        {
+          "k": "D",
+          "teks": "mengganti diskusi dengan ceramah karena partisipasi tidak merata"
+        },
+        {
+          "k": "E",
+          "teks": "memberi nilai tambahan hanya kepada peserta didik yang paling banyak bicara"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Berpikir-berpasangan-berbagi memberi waktu berpikir dan ruang aman untuk berlatih menyampaikan gagasan dalam pasangan, sehingga peserta didik yang pendiam lebih siap berbicara; juru bicara bergilir memeratakan kesempatan.",
+          "Membungkam peserta didik aktif dan terus menunjuk yang pendiam dapat menimbulkan rasa tidak nyaman.",
+          "Mengganti diskusi dengan ceramah menghindari masalah; memberi nilai bagi yang paling banyak bicara memperkuat dominasi.",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": "Partisipasi merata: waktu berpikir + kelompok kecil + peran bergilir.",
+        "trik": "Pilih strategi yang memberi kesempatan tanpa mempermalukan."
+      },
+      "versiSederhana": "Biarkan murid berdiskusi berpasangan dulu, lalu bergiliran menyampaikan hasilnya agar semua ikut bicara."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-13",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Sebuah tes dikatakan valid apabila tes tersebut ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menghasilkan nilai yang selalu tinggi"
+        },
+        {
+          "k": "B",
+          "teks": "memiliki jumlah soal yang sangat banyak"
+        },
+        {
+          "k": "C",
+          "teks": "mengukur hal yang memang hendak diukur"
+        },
+        {
+          "k": "D",
+          "teks": "dapat dikerjakan dalam waktu singkat"
+        },
+        {
+          "k": "E",
+          "teks": "dicetak dengan tampilan yang menarik"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Validitas adalah ketepatan alat ukur: tes valid mengukur kemampuan yang memang menjadi tujuan.",
+          "Nilai tinggi, jumlah soal, waktu pengerjaan, dan tampilan cetak tidak menentukan validitas.",
+          "Jadi jawaban yang tepat adalah C."
+        ],
+        "rumusCepat": "Valid = tepat sasaran; reliabel = konsisten.",
+        "trik": "Bedakan validitas (tepat) dari reliabilitas (ajek)."
+      },
+      "versiSederhana": "Tes yang valid benar-benar mengukur hal yang ingin diukur."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-14",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Dua guru menilai karangan yang sama dan memberi nilai yang sangat berbeda. Upaya yang paling tepat untuk meningkatkan konsistensi penilaian adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "mengambil nilai tertinggi dari kedua guru agar peserta didik tidak dirugikan"
+        },
+        {
+          "k": "B",
+          "teks": "menyerahkan penilaian karangan hanya kepada guru yang lebih senior"
+        },
+        {
+          "k": "C",
+          "teks": "menyusun rubrik bersama dan berlatih menilai beberapa contoh karya bersama"
+        },
+        {
+          "k": "D",
+          "teks": "mengganti tugas karangan dengan soal pilihan ganda di semua penilaian"
+        },
+        {
+          "k": "E",
+          "teks": "memberi nilai rata-rata tanpa membahas penyebab perbedaan nilainya"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Perbedaan besar antarpenilai menunjukkan reliabilitas antarpenilai yang rendah. Rubrik yang disepakati dan latihan menilai contoh bersama (kalibrasi) meningkatkan konsistensi.",
+          "Mengambil nilai tertinggi atau rata-rata tanpa membahas penyebab tidak memperbaiki proses penilaian.",
+          "Mengandalkan satu guru senior tidak menjamin objektivitas; mengganti karangan dengan pilihan ganda mengubah kompetensi yang diukur.",
+          "Jadi jawaban yang tepat adalah C."
+        ],
+        "rumusCepat": "Konsistensi penilaian: rubrik bersama + kalibrasi dengan contoh.",
+        "trik": "Pilih opsi yang memperbaiki proses penilaian, bukan sekadar angkanya."
+      },
+      "versiSederhana": "Supaya penilaian dua guru tidak jauh berbeda, buat kriteria bersama dan berlatih menilai contoh yang sama."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-15",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Guru ingin melihat perkembangan kemampuan menulis peserta didik selama satu semester. Teknik asesmen yang paling sesuai adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "satu kali tes tertulis di akhir semester dengan soal pilihan ganda yang banyak"
+        },
+        {
+          "k": "B",
+          "teks": "pengamatan sekali pada minggu pertama semester saja"
+        },
+        {
+          "k": "C",
+          "teks": "angket kepuasan peserta didik terhadap pelajaran bahasa"
+        },
+        {
+          "k": "D",
+          "teks": "portofolio berisi tulisan dari waktu ke waktu beserta refleksi peserta didik"
+        },
+        {
+          "k": "E",
+          "teks": "catatan kehadiran peserta didik selama satu semester"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Portofolio mengumpulkan karya dari waktu ke waktu sehingga perkembangan kemampuan dapat dilihat dan direfleksikan.",
+          "Satu kali tes akhir dan satu kali pengamatan hanya memotret satu titik waktu.",
+          "Angket kepuasan dan catatan kehadiran tidak mengukur kemampuan menulis.",
+          "Jadi jawaban yang tepat adalah D."
+        ],
+        "rumusCepat": "Perkembangan dari waktu ke waktu → portofolio.",
+        "trik": "Kata \"perkembangan\" mengarah ke kumpulan karya."
+      },
+      "versiSederhana": "Untuk melihat kemajuan menulis, kumpulkan tulisan murid dari awal sampai akhir semester lalu bandingkan."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-16",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Setelah asesmen, 40% peserta didik belum mencapai tujuan pembelajaran. Analisis menunjukkan sebagian besar keliru pada langkah yang sama. Tindak lanjut yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "mengajar ulang langkah yang keliru dengan pendekatan lain, lalu asesmen ulang"
+        },
+        {
+          "k": "B",
+          "teks": "memberi tugas merangkum seluruh bab sebagai pengganti pembelajaran ulang"
+        },
+        {
+          "k": "C",
+          "teks": "melanjutkan ke materi berikutnya karena sebagian besar peserta didik sudah tuntas belajar"
+        },
+        {
+          "k": "D",
+          "teks": "memberi soal yang sama persis untuk dikerjakan ulang tanpa pembahasan"
+        },
+        {
+          "k": "E",
+          "teks": "menaikkan nilai semua peserta didik yang belum tuntas ke batas minimal"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Remedial yang efektif menyasar kesulitan spesifik yang ditemukan, memakai pendekatan berbeda dari sebelumnya, lalu memeriksa kembali ketercapaian.",
+          "Merangkum bab tidak menyentuh kesalahan spesifik.",
+          "Melanjutkan materi membiarkan 40% peserta didik tertinggal.",
+          "Soal sama tanpa pembahasan dan menaikkan nilai tidak memperbaiki pemahaman.",
+          "Jadi jawaban yang tepat adalah A."
+        ],
+        "rumusCepat": "Remedial = sasar kesulitan spesifik + pendekatan baru + asesmen ulang.",
+        "trik": "Gunakan data kesalahan untuk menentukan sasaran remedial."
+      },
+      "versiSederhana": "Kalau banyak murid salah di bagian yang sama, ajarkan lagi bagian itu dengan cara lain, lalu cek lagi."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-17",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Bahan bacaan dengan tingkat kesulitan berbeda tetapi topik yang sama untuk kelompok peserta didik yang berbeda kemampuan membacanya merupakan contoh diferensiasi ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "produk"
+        },
+        {
+          "k": "B",
+          "teks": "jadwal"
+        },
+        {
+          "k": "C",
+          "teks": "konten"
+        },
+        {
+          "k": "D",
+          "teks": "seragam"
+        },
+        {
+          "k": "E",
+          "teks": "penilaian akhir"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Diferensiasi konten menyesuaikan bahan yang dipelajari, misalnya tingkat kesulitan bacaan, sementara topik dan tujuan tetap sama.",
+          "Diferensiasi produk berkaitan dengan bentuk hasil belajar; jadwal, seragam, dan penilaian akhir bukan unsur diferensiasi yang dimaksud.",
+          "Jadi jawaban yang tepat adalah C."
+        ],
+        "rumusCepat": "Konten = apa yang dipelajari; proses = cara; produk = hasil.",
+        "trik": "Bahan bacaan berbeda → konten."
+      },
+      "versiSederhana": "Kalau yang dibedakan adalah bahan bacaannya, itu namanya diferensiasi konten."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-18",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Pengelompokan peserta didik dalam pembelajaran berdiferensiasi sebaiknya bersifat ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "tetap sepanjang tahun berdasarkan nilai rapor pada semester sebelumnya"
+        },
+        {
+          "k": "B",
+          "teks": "ditentukan oleh peserta didik sendiri tanpa pertimbangan guru"
+        },
+        {
+          "k": "C",
+          "teks": "berdasarkan jenis kelamin agar kelompok lebih mudah diatur"
+        },
+        {
+          "k": "D",
+          "teks": "fleksibel, berubah sesuai kebutuhan dan hasil asesmen terbaru"
+        },
+        {
+          "k": "E",
+          "teks": "berdasarkan tempat tinggal agar mudah belajar bersama di rumah"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Kelompok fleksibel mencegah pelabelan dan menyesuaikan dengan kebutuhan yang berubah menurut materi dan hasil asesmen.",
+          "Kelompok tetap berdasarkan rapor menimbulkan label permanen.",
+          "Sepenuhnya diserahkan kepada peserta didik, atau berdasarkan jenis kelamin atau tempat tinggal, tidak mempertimbangkan kebutuhan belajar.",
+          "Jadi jawaban yang tepat adalah D."
+        ],
+        "rumusCepat": "Pengelompokan diferensiasi: fleksibel dan berbasis data.",
+        "trik": "Hindari kelompok permanen."
+      },
+      "versiSederhana": "Kelompok belajar sebaiknya bisa berubah-ubah sesuai kebutuhan murid pada setiap materi."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-19",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Seorang peserta didik menunjukkan bakat menggambar yang menonjol, tetapi nilai pelajaran lainnya rata-rata. Langkah guru yang paling tepat untuk mengembangkan potensinya adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "meminta peserta didik berhenti menggambar agar fokus memperbaiki nilai"
+        },
+        {
+          "k": "B",
+          "teks": "mengabaikan bakat itu karena tidak termasuk dalam penilaian rapor"
+        },
+        {
+          "k": "C",
+          "teks": "menyarankan orang tua memindahkan peserta didik ke sekolah khusus seni"
+        },
+        {
+          "k": "D",
+          "teks": "memberi tugas menggambar sebagai pengganti seluruh tugas pelajaran"
+        },
+        {
+          "k": "E",
+          "teks": "mengembangkan bakat itu sekaligus memakainya untuk mendukung pelajaran lain"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Pengembangan potensi menghargai keunggulan peserta didik dan memanfaatkannya, misalnya membuat peta konsep bergambar atau ilustrasi materi.",
+          "Melarang atau mengabaikan bakat mematikan potensi.",
+          "Menyarankan pindah sekolah berlebihan; mengganti seluruh tugas dengan menggambar mengabaikan tujuan pelajaran lain.",
+          "Jadi jawaban yang tepat adalah E."
+        ],
+        "rumusCepat": null,
+        "trik": "Kembangkan kekuatan, lalu jadikan jembatan untuk belajar lain."
+      },
+      "versiSederhana": "Bakat menggambar murid bisa dikembangkan sekaligus dipakai untuk membantu belajar pelajaran lain."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-20",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Kelas Bu Dewi berisi peserta didik dengan kemampuan sangat beragam. Ia ingin semua peserta didik mencapai tujuan yang sama. Rancangan yang paling sesuai adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "tujuan sama, dengan dukungan dan tantangan berbeda sesuai kesiapan"
+        },
+        {
+          "k": "B",
+          "teks": "tujuan diturunkan untuk peserta didik berkemampuan rendah agar mudah tuntas"
+        },
+        {
+          "k": "C",
+          "teks": "seluruh peserta didik menerima kegiatan dan bantuan yang persis sama"
+        },
+        {
+          "k": "D",
+          "teks": "peserta didik berkemampuan tinggi diminta mengajar teman sepanjang waktu"
+        },
+        {
+          "k": "E",
+          "teks": "peserta didik dibagi ke kelas terpisah sesuai kemampuan secara permanen"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Diferensiasi mempertahankan tujuan yang sama, sementara jalur belajar, dukungan, dan tingkat tantangannya disesuaikan dengan kesiapan peserta didik.",
+          "Menurunkan tujuan mengurangi harapan dan hak belajar.",
+          "Kegiatan dan bantuan yang persis sama mengabaikan keragaman.",
+          "Menjadikan peserta didik pandai sebagai pengajar terus-menerus mengurangi kesempatan belajarnya; kelas terpisah permanen memberi label.",
+          "Jadi jawaban yang tepat adalah A."
+        ],
+        "rumusCepat": "Diferensiasi: tujuan sama, jalan berbeda.",
+        "trik": "Pertahankan tujuan; sesuaikan dukungan."
+      },
+      "versiSederhana": "Semua murid mengejar tujuan yang sama, tetapi bantuan dan tantangannya disesuaikan dengan kemampuan masing-masing."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-21",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Prinsip disiplin positif dalam mengelola perilaku peserta didik menekankan ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "hukuman fisik ringan agar peserta didik cepat merasa jera"
+        },
+        {
+          "k": "B",
+          "teks": "konsekuensi logis yang mendidik dan membangun tanggung jawab"
+        },
+        {
+          "k": "C",
+          "teks": "mempermalukan pelanggar di depan teman-temannya agar tidak mengulangi"
+        },
+        {
+          "k": "D",
+          "teks": "membiarkan semua perilaku tanpa batasan apa pun"
+        },
+        {
+          "k": "E",
+          "teks": "memberi hukuman yang sama untuk semua pelanggaran"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Disiplin positif menegakkan batasan dengan konsekuensi yang berkaitan langsung dengan perilaku dan mendidik peserta didik bertanggung jawab.",
+          "Hukuman fisik dan mempermalukan merusak martabat dan rasa aman.",
+          "Membiarkan tanpa batasan bukan disiplin; hukuman seragam tidak terkait dengan perilakunya.",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": "Konsekuensi logis: terkait perilaku, menghormati, wajar.",
+        "trik": "Hindari opsi yang menyakiti atau mempermalukan."
+      },
+      "versiSederhana": "Disiplin positif artinya murid diajak bertanggung jawab atas perbuatannya, bukan dihukum atau dipermalukan."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-22",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Seorang peserta didik mencoret meja kelas. Konsekuensi yang paling sesuai dengan prinsip konsekuensi logis adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "melarang peserta didik mengikuti pelajaran olahraga minggu ini"
+        },
+        {
+          "k": "B",
+          "teks": "menyuruh peserta didik berdiri di depan kelas selama pelajaran"
+        },
+        {
+          "k": "C",
+          "teks": "mengurangi nilai ulangan matematika peserta didik tersebut"
+        },
+        {
+          "k": "D",
+          "teks": "meminta peserta didik membersihkan coretan pada meja tersebut"
+        },
+        {
+          "k": "E",
+          "teks": "memberi tugas menyalin buku sebanyak sepuluh halaman"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Konsekuensi logis berkaitan langsung dengan perilakunya: yang mencoret membersihkan.",
+          "Larangan olahraga dan pengurangan nilai ulangan tidak terkait dengan perbuatannya.",
+          "Berdiri di depan kelas mempermalukan; menyalin buku menjadikan belajar sebagai hukuman.",
+          "Jadi jawaban yang tepat adalah D."
+        ],
+        "rumusCepat": "Konsekuensi logis = memperbaiki akibat perbuatan.",
+        "trik": "Cari konsekuensi yang langsung berhubungan dengan pelanggaran."
+      },
+      "versiSederhana": "Kalau mencoret meja, ya membersihkan meja itu; hukumannya nyambung dengan kesalahannya."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-23",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Pergantian kegiatan di kelas Pak Eko sering memakan waktu lama dan membuat kelas gaduh. Cara yang paling efektif untuk mengatasinya adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "mengurangi jumlah kegiatan menjadi satu kegiatan setiap pertemuan"
+        },
+        {
+          "k": "B",
+          "teks": "melatih rutinitas transisi dengan aba-aba yang jelas dan batas waktu"
+        },
+        {
+          "k": "C",
+          "teks": "menghukum peserta didik yang paling lambat dalam setiap transisi"
+        },
+        {
+          "k": "D",
+          "teks": "membiarkan transisi berlangsung bebas agar peserta didik santai"
+        },
+        {
+          "k": "E",
+          "teks": "meminta peserta didik diam sepanjang pelajaran tanpa kegiatan kelompok"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Transisi lancar bila rutinitasnya diajarkan dan dilatih: aba-aba jelas, langkah singkat, dan batas waktu.",
+          "Satu kegiatan per pertemuan dan diam sepanjang pelajaran mengorbankan variasi belajar.",
+          "Menghukum yang paling lambat tidak mengajarkan prosedur; transisi bebas memperpanjang kegaduhan.",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": "Transisi lancar = prosedur diajarkan + aba-aba + dilatih.",
+        "trik": "Masalah prosedur diatasi dengan melatih prosedur."
+      },
+      "versiSederhana": "Ajarkan dan latih cara berpindah kegiatan, misalnya dengan aba-aba dan waktu yang jelas."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-24",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Di kelas Bu Nisa ada peserta didik yang enggan bertanya karena takut ditertawakan teman. Upaya yang paling tepat untuk menciptakan lingkungan belajar yang aman secara psikologis adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "meminta peserta didik menuliskan pertanyaan di rumah dan mengirimkannya lewat orang tua"
+        },
+        {
+          "k": "B",
+          "teks": "melarang semua peserta didik tertawa selama pelajaran berlangsung"
+        },
+        {
+          "k": "C",
+          "teks": "hanya menerima pertanyaan dari peserta didik yang nilainya tinggi"
+        },
+        {
+          "k": "D",
+          "teks": "menghentikan sesi tanya jawab agar tidak ada yang merasa malu"
+        },
+        {
+          "k": "E",
+          "teks": "menyepakati norma saling menghargai dan menanggapi setiap pertanyaan dengan hormat"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Rasa aman psikologis tumbuh dari norma kelas yang jelas, sikap guru yang menghargai setiap pertanyaan, dan pandangan bahwa kesalahan adalah bagian dari belajar.",
+          "Mengalihkan pertanyaan lewat orang tua menghindari masalah, bukan mengubah suasana kelas.",
+          "Melarang tertawa sama sekali tidak realistis; tujuannya menghentikan ejekan, bukan keceriaan.",
+          "Membatasi penanya atau menghentikan tanya jawab justru mempersempit kesempatan belajar.",
+          "Jadi jawaban yang tepat adalah E."
+        ],
+        "rumusCepat": "Aman psikologis: norma saling menghargai + kesalahan dinormalkan + respons guru yang hormat.",
+        "trik": "Pilih opsi yang mengubah budaya kelas, bukan menghindari situasi."
+      },
+      "versiSederhana": "Murid berani bertanya kalau kelasnya saling menghargai dan salah dianggap hal biasa saat belajar."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-25",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Langkah pertama guru dalam menyusun alur tujuan pembelajaran dari capaian pembelajaran adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menyusun soal ujian akhir semester sebelum hal lain"
+        },
+        {
+          "k": "B",
+          "teks": "menganalisis kompetensi dan konsep utama dalam capaian pembelajaran"
+        },
+        {
+          "k": "C",
+          "teks": "memilih buku pelajaran yang paling tebal sebagai acuan"
+        },
+        {
+          "k": "D",
+          "teks": "menentukan jadwal ulangan harian untuk satu tahun pelajaran penuh"
+        },
+        {
+          "k": "E",
+          "teks": "menyalin alur tujuan pembelajaran sekolah lain tanpa telaah"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Alur tujuan pembelajaran diturunkan dari capaian, sehingga guru lebih dulu menelaah kompetensi dan konsep utamanya.",
+          "Soal ujian dan jadwal ulangan disusun setelah tujuan jelas.",
+          "Ketebalan buku bukan acuan; menyalin tanpa telaah mengabaikan konteks peserta didik.",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": "Capaian → analisis kompetensi & konsep → tujuan → alur.",
+        "trik": "Selalu mulai dari menelaah capaian pembelajaran."
+      },
+      "versiSederhana": "Sebelum menyusun urutan tujuan, guru harus memahami dulu kemampuan dan konsep penting dalam capaian pembelajaran."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-26",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Guru ingin mengaitkan pelajaran Bahasa Indonesia dengan IPA dalam satu kegiatan. Rancangan yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "peserta didik membaca teks IPA dengan suara keras tanpa membahas isinya"
+        },
+        {
+          "k": "B",
+          "teks": "peserta didik menyalin kosakata IPA ke buku Bahasa Indonesia mereka"
+        },
+        {
+          "k": "C",
+          "teks": "guru Bahasa Indonesia mengajarkan seluruh materi IPA untuk menggantikan guru IPA"
+        },
+        {
+          "k": "D",
+          "teks": "peserta didik mengamati tanaman, lalu menulis laporan dengan struktur teks yang benar"
+        },
+        {
+          "k": "E",
+          "teks": "peserta didik menggambar tanaman tanpa menulis maupun mengamati apa pun"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Keterpaduan bermakna bila kedua tujuan tercapai: keterampilan mengamati (IPA) dan menulis laporan dengan struktur teks yang tepat (Bahasa Indonesia).",
+          "Membaca keras tanpa membahas isi dan menyalin kosakata hanya menyentuh permukaan.",
+          "Menggantikan guru IPA bukan keterpaduan; menggambar tanpa mengamati dan menulis tidak mencapai tujuan kedua pelajaran.",
+          "Jadi jawaban yang tepat adalah D."
+        ],
+        "rumusCepat": "Keterpaduan bermakna: kedua tujuan mata pelajaran sama-sama tercapai.",
+        "trik": "Pastikan kedua mata pelajaran punya tujuan nyata dalam kegiatan."
+      },
+      "versiSederhana": "Menggabungkan pelajaran yang baik membuat murid belajar keduanya, misalnya mengamati tanaman lalu menulis laporannya."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-27",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Dalam struktur keilmuan sejarah, kemampuan yang paling penting dikembangkan pada peserta didik adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menganalisis sebab-akibat peristiwa dari berbagai sumber"
+        },
+        {
+          "k": "B",
+          "teks": "menghafal tanggal peristiwa sebanyak-banyaknya tanpa memahami konteks"
+        },
+        {
+          "k": "C",
+          "teks": "menyalin ringkasan buku sejarah ke buku catatan setiap pertemuan"
+        },
+        {
+          "k": "D",
+          "teks": "mengurutkan nama tokoh sejarah menurut abjad dalam waktu singkat"
+        },
+        {
+          "k": "E",
+          "teks": "menebak jawaban soal pilihan ganda sejarah dengan cepat dan tepat"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Berpikir historis meliputi kemampuan memahami kronologi, sebab-akibat, perubahan dan keberlanjutan, serta menilai sumber.",
+          "Menghafal tanggal dan nama tokoh tanpa konteks, atau menyalin ringkasan, tidak mengembangkan cara berpikir sejarah.",
+          "Kecepatan menebak jawaban bukan kompetensi keilmuan.",
+          "Jadi jawaban yang tepat adalah A."
+        ],
+        "rumusCepat": "Berpikir historis: kronologi, kausalitas, perubahan, sumber.",
+        "trik": "Pilih opsi yang mencerminkan cara berpikir khas mata pelajaran."
+      },
+      "versiSederhana": "Belajar sejarah bukan hanya menghafal tanggal, tetapi memahami kenapa peristiwa terjadi dan apa akibatnya."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-28",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Penelitian tindakan kelas dilakukan guru terutama untuk ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "memperbaiki pembelajaran di kelasnya sendiri secara sistematis"
+        },
+        {
+          "k": "B",
+          "teks": "menilai kinerja guru lain di sekolah tempatnya bertugas"
+        },
+        {
+          "k": "C",
+          "teks": "membuktikan teori pendidikan baru untuk jurnal internasional"
+        },
+        {
+          "k": "D",
+          "teks": "mengganti kewajiban mengajar di kelas selama satu semester"
+        },
+        {
+          "k": "E",
+          "teks": "menentukan peringkat sekolah di tingkat kabupaten atau kota"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Penelitian tindakan kelas adalah upaya guru memperbaiki pembelajarannya melalui siklus perencanaan, tindakan, pengamatan, dan refleksi.",
+          "Menilai guru lain, membuktikan teori besar, mengganti tugas mengajar, dan menentukan peringkat sekolah bukan tujuannya.",
+          "Jadi jawaban yang tepat adalah A."
+        ],
+        "rumusCepat": "Siklus PTK: rencana → tindakan → amati → refleksi.",
+        "trik": "PTK selalu tentang kelas guru itu sendiri."
+      },
+      "versiSederhana": "Penelitian tindakan kelas adalah cara guru mencoba memperbaiki cara mengajarnya di kelasnya sendiri."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-29",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Rekan guru menawarkan diri mengamati pembelajaran Bu Tari dan memberi masukan. Sikap Bu Tari yang paling profesional adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menolak karena khawatir kekurangannya diketahui rekan guru"
+        },
+        {
+          "k": "B",
+          "teks": "menerima, tetapi menyiapkan pembelajaran khusus agar terlihat sempurna"
+        },
+        {
+          "k": "C",
+          "teks": "menyepakati fokus pengamatan, menerima masukan dengan terbuka, lalu mencobanya"
+        },
+        {
+          "k": "D",
+          "teks": "meminta rekan hanya menuliskan hal-hal yang baik saja dalam catatannya"
+        },
+        {
+          "k": "E",
+          "teks": "menerima pengamatan tetapi tidak menindaklanjuti masukannya"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Pengamatan sejawat bermanfaat bila fokusnya jelas, pembelajarannya apa adanya, dan masukan ditindaklanjuti.",
+          "Menolak karena takut kehilangan kesempatan belajar.",
+          "Menyiapkan pembelajaran khusus atau hanya meminta pujian membuat masukan tidak jujur; tidak menindaklanjuti membuat pengamatan sia-sia.",
+          "Jadi jawaban yang tepat adalah C."
+        ],
+        "rumusCepat": "Pengamatan sejawat: fokus disepakati → amati apa adanya → masukan → tindak lanjut.",
+        "trik": "Profesionalisme = terbuka terhadap masukan dan menindaklanjutinya."
+      },
+      "versiSederhana": "Kalau ada rekan yang mau mengamati cara kita mengajar, terima dengan terbuka dan coba saran yang diberikan."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-c-30",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Seorang guru menemukan bahan ajar daring yang menarik untuk dipakai di kelas. Sikap yang paling tepat sesuai etika profesi adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "langsung memakai dan mengakui bahan itu sebagai buatan sendiri"
+        },
+        {
+          "k": "B",
+          "teks": "membagikannya ke semua guru tanpa memeriksa isinya terlebih dahulu"
+        },
+        {
+          "k": "C",
+          "teks": "menghapus nama pembuat agar tampilan bahan terlihat lebih rapi"
+        },
+        {
+          "k": "D",
+          "teks": "menjual bahan itu kepada peserta didik sebagai modul wajib kelas"
+        },
+        {
+          "k": "E",
+          "teks": "memeriksa kebenaran isi dan izin pakainya, lalu mencantumkan sumber"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Guru profesional memeriksa akurasi bahan, menghormati hak cipta dan lisensi, serta mencantumkan sumber.",
+          "Mengakui karya orang lain dan menghapus nama pembuat melanggar etika dan hak cipta.",
+          "Membagikan tanpa memeriksa berisiko menyebarkan kesalahan; menjual bahan orang lain kepada peserta didik tidak etis.",
+          "Jadi jawaban yang tepat adalah E."
+        ],
+        "rumusCepat": "Bahan daring: cek isi → cek izin → cantumkan sumber.",
+        "trik": "Pilih opsi yang menghormati hak cipta dan akurasi."
+      },
+      "versiSederhana": "Bahan dari internet boleh dipakai bila isinya benar, boleh digunakan, dan sumbernya disebutkan."
+    }
+  ]
+}

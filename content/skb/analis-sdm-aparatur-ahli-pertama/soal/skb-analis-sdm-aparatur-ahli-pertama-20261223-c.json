@@ -1,0 +1,1257 @@
+{
+  "batch": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-23"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf G; kompetensi dari content/skb/analis-sdm-aparatur-ahli-pertama/jabatan.json",
+  "soal": [
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-01",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Tujuan reformasi birokrasi yang berkaitan langsung dengan pengelolaan SDM aparatur adalah mewujudkan birokrasi yang ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "besar, berlapis, dan berorientasi prosedur"
+        },
+        {
+          "k": "B",
+          "teks": "bersih, akuntabel, dan melayani prima"
+        },
+        {
+          "k": "C",
+          "teks": "tertutup, kaku, dan berbasis senioritas"
+        },
+        {
+          "k": "D",
+          "teks": "mahal, lambat, dan berfokus pada kewenangan"
+        },
+        {
+          "k": "E",
+          "teks": "terpusat, seragam, dan tidak perlu evaluasi"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Reformasi birokrasi diarahkan pada birokrasi yang bersih, akuntabel, efektif, efisien, dan memberikan pelayanan publik yang prima; pengelolaan SDM aparatur menjadi salah satu pendorong utamanya.",
+          "Opsi lain menggambarkan masalah birokrasi yang justru hendak diperbaiki.",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": null,
+        "trik": "Reformasi birokrasi: bersih, akuntabel, melayani."
+      },
+      "versiSederhana": "Reformasi birokrasi bertujuan membuat pemerintahan jujur, bertanggung jawab, dan melayani dengan baik."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-02",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Instansi kesulitan merekrut dan mempertahankan pegawai dengan keahlian analisis data. Kebijakan pembangunan SDM aparatur yang paling relevan adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menghapus kebutuhan analisis data dari rencana strategis instansi saat ini"
+        },
+        {
+          "k": "B",
+          "teks": "mewajibkan semua pegawai mempelajari analisis data tanpa pemetaan"
+        },
+        {
+          "k": "C",
+          "teks": "menyerahkan semua analisis data kepada konsultan tanpa transfer ilmu"
+        },
+        {
+          "k": "D",
+          "teks": "pengembangan talenta digital lewat pelatihan, karier, dan rekrutmen terarah"
+        },
+        {
+          "k": "E",
+          "teks": "menunggu lulusan baru melamar sendiri tanpa rencana kebutuhan"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Kebutuhan talenta digital dijawab dengan kombinasi pengembangan pegawai yang ada, jalur karier yang menarik, dan rekrutmen sesuai kebutuhan.",
+          "Menghapus kebutuhan dari rencana strategis menghindari masalah.",
+          "Mewajibkan semua tanpa pemetaan tidak efisien; ketergantungan penuh pada konsultan dan sikap menunggu tidak membangun kapasitas.",
+          "Jadi jawaban yang tepat adalah D."
+        ],
+        "rumusCepat": "Talenta langka → kembangkan internal + jalur karier + rekrut terarah.",
+        "trik": "Pilih kebijakan yang membangun kapasitas internal."
+      },
+      "versiSederhana": "Untuk mendapat ahli data, latih pegawai yang ada, beri jalur karier yang jelas, dan rekrut sesuai kebutuhan."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-03",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Birokrasi berorientasi hasil menuntut perubahan cara mengelola kinerja pegawai. Perubahan yang paling sesuai adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "kinerja dinilai dari jumlah jam lembur yang tercatat setiap bulan"
+        },
+        {
+          "k": "B",
+          "teks": "kinerja dinilai dari kontribusi pada hasil, bukan banyaknya kegiatan"
+        },
+        {
+          "k": "C",
+          "teks": "kinerja dinilai dari banyaknya rapat yang dihadiri pegawai"
+        },
+        {
+          "k": "D",
+          "teks": "kinerja dinilai dari kelengkapan absensi tanpa melihat hasil kerja"
+        },
+        {
+          "k": "E",
+          "teks": "kinerja dinilai dari jumlah dokumen yang ditandatangani atasan"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Orientasi hasil berarti kinerja diukur dari kontribusi terhadap sasaran dan manfaat bagi organisasi dan masyarakat, bukan dari aktivitas atau kehadiran semata.",
+          "Jam lembur, jumlah rapat, absensi, dan jumlah dokumen mengukur aktivitas atau kepatuhan, bukan hasil.",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": "Orientasi hasil: ukur outcome, bukan aktivitas.",
+        "trik": "Bedakan \"sibuk\" dari \"berhasil\"."
+      },
+      "versiSederhana": "Kinerja dinilai dari hasil kerja yang berguna, bukan dari seberapa sibuk pegawai terlihat."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-04",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Kewajiban pejabat fungsional Analis SDM Aparatur untuk terus memperbarui pengetahuan dan keterampilan sesuai perkembangan bidangnya disebut ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "pemberhentian sementara jabatan"
+        },
+        {
+          "k": "B",
+          "teks": "pengunduran diri dari jabatan"
+        },
+        {
+          "k": "C",
+          "teks": "cuti di luar tanggungan negara"
+        },
+        {
+          "k": "D",
+          "teks": "penurunan jenjang jabatan"
+        },
+        {
+          "k": "E",
+          "teks": "pengembangan profesi berkelanjutan"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Pejabat fungsional diharapkan mengembangkan profesinya secara berkelanjutan, misalnya melalui pelatihan, kajian, dan karya tulis di bidangnya.",
+          "Pemberhentian sementara, pengunduran diri, cuti di luar tanggungan, dan penurunan jabatan bukan bentuk pengembangan.",
+          "Jadi jawaban yang tepat adalah E."
+        ],
+        "rumusCepat": null,
+        "trik": "Jabatan fungsional = keahlian yang terus dikembangkan."
+      },
+      "versiSederhana": "Analis SDM wajib terus belajar agar keahliannya tetap mutakhir."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-05",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Saat menganalisis data kinerja seluruh pegawai, seorang Analis SDM diminta rekannya membocorkan nilai pegawai tertentu untuk bahan gosip. Sikap yang paling sesuai dengan etika profesi adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menolak karena data pegawai hanya dipakai untuk kepentingan dinas"
+        },
+        {
+          "k": "B",
+          "teks": "memberikan sebagian data saja agar hubungan dengan rekan tetap baik"
+        },
+        {
+          "k": "C",
+          "teks": "memberikan data bila rekan berjanji tidak menyebarkannya ke orang lain"
+        },
+        {
+          "k": "D",
+          "teks": "mengunggah seluruh data agar semua pegawai bisa membandingkan nilainya"
+        },
+        {
+          "k": "E",
+          "teks": "memberikan data bila pegawai yang bersangkutan sedang bermasalah"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Analis SDM mengelola data pribadi dan kinerja pegawai; data itu wajib dijaga kerahasiaannya dan dipakai hanya untuk keperluan kedinasan yang sah.",
+          "Memberikan sebagian, dengan janji, atau dengan alasan pegawai bermasalah tetap melanggar kerahasiaan.",
+          "Mengunggah seluruh data memperluas pelanggaran.",
+          "Jadi jawaban yang tepat adalah A."
+        ],
+        "rumusCepat": "Data pegawai: rahasia, hanya untuk tujuan dinas yang sah.",
+        "trik": "Tidak ada pengecualian untuk rasa ingin tahu pribadi."
+      },
+      "versiSederhana": "Data nilai pegawai tidak boleh dibocorkan kepada siapa pun untuk kepentingan pribadi."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-06",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Seorang Analis SDM Aparatur Ahli Pertama ingin naik ke jenjang Ahli Muda. Selain memenuhi syarat kinerja dan administrasi, hal yang umumnya harus dibuktikan adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "kedekatan dengan pejabat pembina kepegawaian"
+        },
+        {
+          "k": "B",
+          "teks": "jumlah tahun masa kerja saja tanpa penilaian lain"
+        },
+        {
+          "k": "C",
+          "teks": "rekomendasi dari pegawai yang pangkatnya lebih tinggi"
+        },
+        {
+          "k": "D",
+          "teks": "kompetensi untuk jenjang tujuan melalui uji kompetensi"
+        },
+        {
+          "k": "E",
+          "teks": "kepemilikan kendaraan dinas di instansi tempat bekerja"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Kenaikan jenjang jabatan fungsional mensyaratkan kinerja yang baik dan kompetensi yang sesuai dengan jenjang tujuan, yang umumnya dibuktikan melalui uji kompetensi.",
+          "Kedekatan, masa kerja semata, atau rekomendasi senior bukan dasar sistem merit.",
+          "Kendaraan dinas tidak berkaitan dengan syarat kenaikan jenjang.",
+          "Jadi jawaban yang tepat adalah D."
+        ],
+        "rumusCepat": null,
+        "trik": "Naik jenjang: kinerja + kompetensi jenjang tujuan."
+      },
+      "versiSederhana": "Untuk naik jenjang, analis harus menunjukkan kinerja yang baik dan lulus uji kemampuan untuk jenjang berikutnya."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-07",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Pegawai Pemerintah dengan Perjanjian Kerja (PPPK) diangkat berdasarkan ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "surat rekomendasi tokoh masyarakat setempat"
+        },
+        {
+          "k": "B",
+          "teks": "keputusan lisan pimpinan unit kerja tanpa dokumen"
+        },
+        {
+          "k": "C",
+          "teks": "hubungan keluarga dengan pejabat di instansi"
+        },
+        {
+          "k": "D",
+          "teks": "perjanjian kerja untuk jangka waktu tertentu"
+        },
+        {
+          "k": "E",
+          "teks": "daftar hadir sebagai tenaga sukarela bertahun-tahun"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "PPPK adalah pegawai ASN yang diangkat berdasarkan perjanjian kerja untuk jangka waktu tertentu sesuai kebutuhan instansi dan ketentuan perundang-undangan.",
+          "Rekomendasi tokoh, keputusan lisan, hubungan keluarga, dan daftar hadir sukarela bukan dasar pengangkatan PPPK.",
+          "Jadi jawaban yang tepat adalah D."
+        ],
+        "rumusCepat": null,
+        "trik": "PPPK = ASN berdasarkan perjanjian kerja."
+      },
+      "versiSederhana": "PPPK diangkat dengan kontrak kerja untuk jangka waktu tertentu."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-08",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Dalam manajemen ASN, pengadaan pegawai baru oleh instansi seharusnya didasarkan pada ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "jumlah pelamar yang berminat pada tahun berjalan"
+        },
+        {
+          "k": "B",
+          "teks": "kebutuhan hasil analisis jabatan dan beban kerja"
+        },
+        {
+          "k": "C",
+          "teks": "keinginan setiap kepala unit untuk menambah stafnya"
+        },
+        {
+          "k": "D",
+          "teks": "jumlah lulusan perguruan tinggi di daerah tersebut"
+        },
+        {
+          "k": "E",
+          "teks": "besar ruangan kantor yang masih kosong di instansi"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Pengadaan ASN dilakukan untuk mengisi kebutuhan jabatan yang ditetapkan berdasarkan analisis jabatan dan analisis beban kerja, sejalan dengan rencana strategis.",
+          "Jumlah pelamar, keinginan kepala unit, jumlah lulusan, dan ruang kosong bukan dasar penetapan kebutuhan.",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": "Kebutuhan pegawai = hasil analisis jabatan + beban kerja.",
+        "trik": "Pengadaan mengikuti kebutuhan organisasi, bukan pasokan pelamar."
+      },
+      "versiSederhana": "Instansi merekrut pegawai sesuai kebutuhan jabatan yang dihitung dari beban kerja."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-09",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Seorang pegawai sudah delapan tahun di jabatan yang sama dan mulai kehilangan motivasi, sementara unit lain membutuhkan kompetensinya. Kebijakan manajemen ASN yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "membiarkannya karena masa jabatan panjang menunjukkan loyalitas yang tinggi"
+        },
+        {
+          "k": "B",
+          "teks": "memindahkannya ke unit mana pun sebagai hukuman atas turunnya motivasi"
+        },
+        {
+          "k": "C",
+          "teks": "mutasi atau rotasi terencana yang sesuai kompetensi dan pengembangan kariernya"
+        },
+        {
+          "k": "D",
+          "teks": "menunggu sampai ia mengajukan pindah sendiri tanpa ada pembicaraan"
+        },
+        {
+          "k": "E",
+          "teks": "menurunkan pangkatnya agar ia terdorong untuk bekerja lebih giat"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Mutasi atau rotasi yang direncanakan berdasarkan kompetensi dan kebutuhan organisasi dapat memperluas pengalaman, memulihkan motivasi, dan mengisi kebutuhan unit lain.",
+          "Membiarkan atau menunggu tidak menyelesaikan masalah.",
+          "Mutasi sebagai hukuman dan penurunan pangkat tanpa dasar disiplin melanggar prinsip manajemen ASN.",
+          "Jadi jawaban yang tepat adalah C."
+        ],
+        "rumusCepat": "Mutasi: berbasis kompetensi, kebutuhan organisasi, dan pengembangan karier, bukan hukuman.",
+        "trik": "Pilih opsi yang menguntungkan pegawai dan organisasi."
+      },
+      "versiSederhana": "Pegawai yang terlalu lama di satu tempat bisa dipindah ke unit yang membutuhkan keahliannya agar berkembang."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-10",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Dalam manajemen SDM strategik, peran bagian SDM yang ideal adalah sebagai ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "juru arsip yang terutama menyimpan berkas kepegawaian"
+        },
+        {
+          "k": "B",
+          "teks": "pengawas yang bertugas mencari kesalahan setiap pegawai"
+        },
+        {
+          "k": "C",
+          "teks": "penyalur keluhan pegawai tanpa perlu menindaklanjutinya"
+        },
+        {
+          "k": "D",
+          "teks": "pelaksana teknis yang tidak terlibat dalam perencanaan"
+        },
+        {
+          "k": "E",
+          "teks": "mitra strategis pimpinan dalam mencapai tujuan organisasi"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Bagian SDM yang strategis terlibat dalam perencanaan organisasi dan menyediakan kebijakan serta analisis SDM yang mendukung tujuan.",
+          "Peran sebagai juru arsip, pengawas kesalahan, penyalur keluhan tanpa tindak lanjut, atau pelaksana yang tidak terlibat perencanaan bukan peran strategis.",
+          "Jadi jawaban yang tepat adalah E."
+        ],
+        "rumusCepat": null,
+        "trik": "Bagian SDM strategis = mitra pimpinan."
+      },
+      "versiSederhana": "Bagian SDM sebaiknya ikut merencanakan bersama pimpinan, bukan hanya mengurus berkas."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-11",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Analis SDM melakukan analisis lingkungan dan menemukan bahwa banyak instansi lain juga merekrut tenaga ahli TI dengan tawaran karier lebih menarik. Dalam analisis SWOT bagi strategi SDM instansi, temuan ini termasuk ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "ancaman (threat)"
+        },
+        {
+          "k": "B",
+          "teks": "kekuatan (strength)"
+        },
+        {
+          "k": "C",
+          "teks": "kelemahan (weakness)"
+        },
+        {
+          "k": "D",
+          "teks": "peluang (opportunity)"
+        },
+        {
+          "k": "E",
+          "teks": "visi (vision)"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Persaingan memperebutkan tenaga ahli dari pihak luar adalah faktor eksternal yang dapat menghambat, sehingga termasuk ancaman.",
+          "Kekuatan dan kelemahan adalah faktor internal; peluang adalah faktor eksternal yang menguntungkan; visi bukan komponen SWOT.",
+          "Jadi jawaban yang tepat adalah A."
+        ],
+        "rumusCepat": "SWOT: S/W internal, O/T eksternal.",
+        "trik": "Faktor dari luar yang merugikan = ancaman."
+      },
+      "versiSederhana": "Persaingan dari instansi lain untuk merebut ahli TI adalah ancaman dari luar."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-12",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Kebijakan SDM disebut selaras secara horizontal apabila ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "kebijakan SDM disusun oleh setiap unit kerja secara mandiri tanpa koordinasi"
+        },
+        {
+          "k": "B",
+          "teks": "kebijakan SDM berbeda-beda di setiap unit sesuai selera kepala unit"
+        },
+        {
+          "k": "C",
+          "teks": "kebijakan SDM hanya mengatur satu fungsi, yaitu penggajian pegawai"
+        },
+        {
+          "k": "D",
+          "teks": "kebijakan rekrutmen, pengembangan, kinerja, dan penghargaan saling menguatkan"
+        },
+        {
+          "k": "E",
+          "teks": "kebijakan SDM ditetapkan sekali dan tidak pernah dievaluasi kembali"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Keselarasan horizontal berarti berbagai kebijakan SDM konsisten dan saling memperkuat, misalnya kompetensi yang dicari saat rekrutmen juga dikembangkan, dinilai, dan dihargai.",
+          "Keselarasan vertikal adalah keselarasan dengan strategi organisasi.",
+          "Kebijakan yang disusun tanpa koordinasi, berbeda menurut selera, hanya satu fungsi, atau tidak dievaluasi tidak selaras.",
+          "Jadi jawaban yang tepat adalah D."
+        ],
+        "rumusCepat": "Vertikal: dengan strategi organisasi. Horizontal: antarfungsi SDM.",
+        "trik": "Horizontal = antarkebijakan SDM saling mendukung."
+      },
+      "versiSederhana": "Kebijakan rekrutmen, pelatihan, penilaian, dan penghargaan harus saling mendukung satu sama lain."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-13",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Keterikatan pegawai (employee engagement) yang tinggi ditandai oleh pegawai yang ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "selalu hadir tetapi bekerja sekadarnya saja"
+        },
+        {
+          "k": "B",
+          "teks": "sering mengeluh tanpa memberi usulan perbaikan"
+        },
+        {
+          "k": "C",
+          "teks": "bekerja hanya bila diawasi langsung oleh atasan"
+        },
+        {
+          "k": "D",
+          "teks": "menunggu perintah untuk setiap pekerjaan kecil"
+        },
+        {
+          "k": "E",
+          "teks": "antusias, berdedikasi, dan mau berkontribusi lebih"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Pegawai yang terikat menunjukkan semangat, dedikasi, dan kesediaan memberi upaya lebih untuk tujuan organisasi.",
+          "Hadir tetapi bekerja sekadarnya, mengeluh tanpa usulan, bekerja bila diawasi, dan menunggu perintah menunjukkan keterikatan rendah.",
+          "Jadi jawaban yang tepat adalah E."
+        ],
+        "rumusCepat": null,
+        "trik": "Engagement = semangat + dedikasi + upaya lebih."
+      },
+      "versiSederhana": "Pegawai yang terikat bekerja dengan semangat dan mau berusaha lebih untuk organisasi."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-14",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Survei menunjukkan skor keterikatan pegawai turun tajam pada aspek \"pengakuan atas kerja\". Tindak lanjut yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menyimpan hasil survei agar tidak menurunkan semangat pimpinan"
+        },
+        {
+          "k": "B",
+          "teks": "menggali penyebabnya bersama pegawai lalu menyusun rencana aksi"
+        },
+        {
+          "k": "C",
+          "teks": "mengulang survei sampai skornya naik tanpa perubahan apa pun"
+        },
+        {
+          "k": "D",
+          "teks": "memberi hadiah uang sama rata kepada semua pegawai sekali saja"
+        },
+        {
+          "k": "E",
+          "teks": "menyalahkan pegawai karena terlalu banyak menuntut pengakuan"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Hasil survei bermanfaat bila ditindaklanjuti: gali penyebab melalui diskusi kelompok, lalu susun rencana aksi yang konkret, misalnya umpan balik rutin dan apresiasi berbasis kinerja.",
+          "Menyimpan hasil dan mengulang survei tanpa perubahan merusak kepercayaan pegawai.",
+          "Hadiah sekali yang sama rata tidak menyentuh penyebab; menyalahkan pegawai memperburuk keadaan.",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": "Survei → gali penyebab → rencana aksi → komunikasikan → ukur ulang.",
+        "trik": "Hasil survei harus ditindaklanjuti dan dikomunikasikan."
+      },
+      "versiSederhana": "Kalau pegawai merasa kurang dihargai, tanyakan penyebabnya dan buat rencana nyata untuk memperbaikinya."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-15",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Instansi ingin pengetahuan teknis para penyuluh di berbagai daerah dapat saling dibagikan secara rutin. Praktik manajemen pengetahuan yang paling sesuai adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "meminta setiap penyuluh menyimpan catatannya sendiri di laptop pribadi"
+        },
+        {
+          "k": "B",
+          "teks": "mengadakan satu seminar besar setiap lima tahun sekali di ibu kota"
+        },
+        {
+          "k": "C",
+          "teks": "membentuk komunitas praktik dengan forum berbagi dan repositori bersama"
+        },
+        {
+          "k": "D",
+          "teks": "melarang penyuluh berdiskusi agar tidak ada informasi yang keliru"
+        },
+        {
+          "k": "E",
+          "teks": "mengirim seluruh dokumen dalam bentuk cetak ke setiap kantor daerah"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Komunitas praktik mempertemukan orang dengan bidang kerja sama untuk berbagi pengalaman secara rutin, dan repositori bersama menyimpan pengetahuan agar mudah ditemukan.",
+          "Catatan pribadi tidak dapat diakses orang lain.",
+          "Seminar lima tahunan terlalu jarang; melarang diskusi mematikan berbagi; dokumen cetak sulit diperbarui dan dicari.",
+          "Jadi jawaban yang tepat adalah C."
+        ],
+        "rumusCepat": "Berbagi pengetahuan: komunitas praktik + repositori bersama.",
+        "trik": "Pilih yang rutin, kolaboratif, dan mudah diakses."
+      },
+      "versiSederhana": "Penyuluh bisa saling berbagi ilmu lewat komunitas rutin dan tempat penyimpanan dokumen bersama."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-16",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Instansi ingin memakai data untuk memperkirakan pegawai yang berisiko keluar (misalnya PPPK yang kontraknya akan berakhir dan pegawai talenta digital). Prinsip yang paling penting dalam analitik SDM ini adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "memakai data relevan secara etis dan rahasia untuk program retensi"
+        },
+        {
+          "k": "B",
+          "teks": "memakai data pribadi apa pun termasuk media sosial pegawai tanpa sepengetahuan mereka"
+        },
+        {
+          "k": "C",
+          "teks": "mengumumkan daftar pegawai berisiko keluar kepada seluruh pegawai di instansi"
+        },
+        {
+          "k": "D",
+          "teks": "menjadikan hasil prediksi sebagai dasar tunggal pemberhentian pegawai bersangkutan"
+        },
+        {
+          "k": "E",
+          "teks": "mengabaikan data dan mengandalkan perasaan atasan tentang siapa yang akan keluar"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Analitik SDM harus memakai data yang relevan dan sah, menjaga privasi, dan diarahkan untuk keputusan yang membantu, misalnya program retensi dan pengembangan.",
+          "Mengumpulkan data pribadi tanpa sepengetahuan pegawai dan mengumumkan daftar risiko melanggar privasi.",
+          "Prediksi bukan dasar tunggal tindakan merugikan; mengabaikan data kembali ke penilaian subjektif.",
+          "Jadi jawaban yang tepat adalah A."
+        ],
+        "rumusCepat": "Analitik SDM: relevan, etis, rahasia, untuk tindakan yang membantu.",
+        "trik": "Pilih opsi yang memakai data secara etis dan konstruktif."
+      },
+      "versiSederhana": "Data boleh dipakai untuk mencegah pegawai keluar, asalkan dipakai dengan etis dan privasinya dijaga."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-17",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Metode penilaian kompetensi yang memakai beberapa alat ukur, seperti simulasi, wawancara, dan diskusi kelompok, dengan beberapa asesor disebut ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "survei kepuasan pelanggan"
+        },
+        {
+          "k": "B",
+          "teks": "audit laporan keuangan"
+        },
+        {
+          "k": "C",
+          "teks": "assessment center"
+        },
+        {
+          "k": "D",
+          "teks": "rapat koordinasi bulanan"
+        },
+        {
+          "k": "E",
+          "teks": "pemeriksaan absensi"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Assessment center menilai kompetensi melalui berbagai metode dan beberapa asesor sehingga hasilnya lebih objektif.",
+          "Survei kepuasan, audit keuangan, rapat koordinasi, dan daftar absensi bukan metode penilaian kompetensi.",
+          "Jadi jawaban yang tepat adalah C."
+        ],
+        "rumusCepat": null,
+        "trik": "Multi-metode + multi-asesor = assessment center."
+      },
+      "versiSederhana": "Assessment center menilai kemampuan pegawai lewat beberapa tes dan beberapa penilai."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-18",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Sebelum menyusun program pelatihan tahunan, langkah yang paling tepat dilakukan Analis SDM adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menganalisis kebutuhan pelatihan dari kesenjangan kompetensi"
+        },
+        {
+          "k": "B",
+          "teks": "memilih pelatihan yang paling banyak diminati pegawai tahun lalu"
+        },
+        {
+          "k": "C",
+          "teks": "mengulang daftar pelatihan tahun sebelumnya tanpa evaluasi apa pun"
+        },
+        {
+          "k": "D",
+          "teks": "memilih pelatihan dengan lokasi paling menarik bagi peserta"
+        },
+        {
+          "k": "E",
+          "teks": "membagi anggaran pelatihan sama rata ke semua unit kerja"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Analisis kebutuhan pelatihan (TNA) mengidentifikasi kesenjangan antara kompetensi yang dibutuhkan dan yang dimiliki, sehingga pelatihan tepat sasaran.",
+          "Popularitas, pengulangan tanpa evaluasi, dan lokasi menarik tidak menjamin kebutuhan terpenuhi.",
+          "Pembagian anggaran sama rata mengabaikan perbedaan kebutuhan antarunit.",
+          "Jadi jawaban yang tepat adalah A."
+        ],
+        "rumusCepat": "Pelatihan tepat sasaran berawal dari TNA.",
+        "trik": "Program pelatihan harus berbasis kesenjangan kompetensi."
+      },
+      "versiSederhana": "Sebelum membuat program pelatihan, cari tahu dulu kemampuan apa yang masih kurang."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-19",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Seorang pejabat senior rutin mendampingi pegawai muda, berbagi pengalaman karier, dan memberi nasihat jangka panjang. Bentuk pengembangan ini paling tepat disebut ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "mentoring"
+        },
+        {
+          "k": "B",
+          "teks": "pelatihan klasikal"
+        },
+        {
+          "k": "C",
+          "teks": "penilaian kinerja"
+        },
+        {
+          "k": "D",
+          "teks": "sanksi disiplin"
+        },
+        {
+          "k": "E",
+          "teks": "rapat evaluasi"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Mentoring adalah hubungan pengembangan jangka panjang ketika orang yang lebih berpengalaman membimbing karier dan pertumbuhan orang lain.",
+          "Coaching lebih berfokus pada peningkatan kinerja atau keterampilan tertentu dalam jangka lebih pendek.",
+          "Pelatihan klasikal, penilaian kinerja, sanksi disiplin, dan rapat evaluasi bukan hubungan bimbingan.",
+          "Jadi jawaban yang tepat adalah A."
+        ],
+        "rumusCepat": "Mentoring: jangka panjang, karier. Coaching: tujuan kinerja spesifik.",
+        "trik": "Kata \"pengalaman karier\" dan \"jangka panjang\" menandai mentoring."
+      },
+      "versiSederhana": "Mentoring adalah bimbingan jangka panjang dari orang yang lebih berpengalaman."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-20",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Langkah pertama dalam menyusun rencana suksesi di instansi adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "memilih pegawai yang paling disukai pimpinan sebagai calon pengganti"
+        },
+        {
+          "k": "B",
+          "teks": "menunggu jabatan kosong lebih dulu baru mencari calon penggantinya"
+        },
+        {
+          "k": "C",
+          "teks": "mengumumkan nama calon pengganti kepada media sebelum ada penilaian"
+        },
+        {
+          "k": "D",
+          "teks": "memberi pelatihan yang sama kepada seluruh pegawai tanpa sasaran"
+        },
+        {
+          "k": "E",
+          "teks": "mengidentifikasi jabatan kritis yang perlu disiapkan penerusnya"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Rencana suksesi dimulai dari penetapan jabatan kritis atau jabatan target, lalu menentukan kriteria, menilai calon, dan mengembangkan mereka.",
+          "Memilih berdasarkan kesukaan pimpinan melanggar sistem merit; menunggu jabatan kosong bersifat reaktif.",
+          "Mengumumkan sebelum penilaian dan pelatihan tanpa sasaran tidak sesuai tahapan.",
+          "Jadi jawaban yang tepat adalah E."
+        ],
+        "rumusCepat": "Suksesi: jabatan kritis → kriteria → penilaian calon → pengembangan.",
+        "trik": "Mulai dari jabatan, bukan dari orang."
+      },
+      "versiSederhana": "Rencana suksesi dimulai dengan menentukan jabatan penting yang harus disiapkan penggantinya."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-21",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Dokumen yang berisi sasaran pengembangan seorang talenta, kegiatan pengembangan, dan tenggat waktunya disebut ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "daftar riwayat hidup pegawai"
+        },
+        {
+          "k": "B",
+          "teks": "laporan perjalanan dinas pegawai"
+        },
+        {
+          "k": "C",
+          "teks": "surat keterangan sehat jasmani"
+        },
+        {
+          "k": "D",
+          "teks": "rencana kerja dan anggaran unit"
+        },
+        {
+          "k": "E",
+          "teks": "rencana pengembangan individu"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Rencana pengembangan individu (individual development plan) memuat kompetensi yang akan dikembangkan, kegiatannya, waktu, dan ukuran keberhasilan.",
+          "Daftar riwayat hidup, laporan perjalanan dinas, surat keterangan sehat, dan rencana anggaran bukan rencana pengembangan.",
+          "Jadi jawaban yang tepat adalah E."
+        ],
+        "rumusCepat": null,
+        "trik": "IDP = sasaran + kegiatan + waktu + ukuran."
+      },
+      "versiSederhana": "Rencana pengembangan individu berisi apa yang mau dikembangkan, caranya, dan kapan target dicapai."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-22",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Dalam rapat penetapan kelompok talenta, beberapa pimpinan unit cenderung memberi nilai potensi tinggi kepada semua bawahannya. Langkah yang paling tepat untuk menjaga objektivitas adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menerima semua usulan pimpinan unit agar rapat cepat selesai"
+        },
+        {
+          "k": "B",
+          "teks": "mengadakan kalibrasi lintas unit dengan bukti dan kriteria yang sama"
+        },
+        {
+          "k": "C",
+          "teks": "mengurangi nilai semua pegawai secara merata sebesar sepuluh persen"
+        },
+        {
+          "k": "D",
+          "teks": "menyerahkan keputusan kepada pegawai untuk menilai dirinya sendiri"
+        },
+        {
+          "k": "E",
+          "teks": "memilih talenta secara acak agar tidak ada yang merasa dirugikan"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Kalibrasi membandingkan penilaian antarunit memakai kriteria dan bukti yang sama, sehingga bias penilai yang terlalu murah atau terlalu ketat dapat dikoreksi.",
+          "Menerima semua usulan mempertahankan bias; pengurangan merata tidak adil bagi yang dinilai tepat.",
+          "Penilaian diri saja dan pemilihan acak tidak objektif.",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": "Bias penilai → kalibrasi dengan kriteria dan bukti yang sama.",
+        "trik": "Pilih proses yang membandingkan bukti secara konsisten."
+      },
+      "versiSederhana": "Agar adil, pimpinan bersama-sama membandingkan penilaian memakai kriteria dan bukti yang sama."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-23",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Seorang talenta digital terbaik instansi mendapat tawaran dari instansi lain. Upaya retensi yang paling sesuai dengan manajemen talenta adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menahan berkas pindahnya agar ia tidak dapat pergi ke instansi lain"
+        },
+        {
+          "k": "B",
+          "teks": "mengancam memberi penilaian buruk bila ia tetap ingin pindah"
+        },
+        {
+          "k": "C",
+          "teks": "membiarkannya pergi tanpa berbicara karena masih ada pegawai lain"
+        },
+        {
+          "k": "D",
+          "teks": "menawarkan jalur karier, tugas menantang, dan pengembangan yang jelas"
+        },
+        {
+          "k": "E",
+          "teks": "menjanjikan jabatan tertentu tanpa melalui mekanisme seleksi resmi"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Retensi talenta paling efektif melalui jalur karier yang jelas, tugas bermakna dan menantang, pengembangan, serta pengakuan, sesuai ketentuan.",
+          "Menahan berkas dan mengancam penilaian buruk melanggar hak pegawai.",
+          "Membiarkan tanpa dialog kehilangan kesempatan; menjanjikan jabatan di luar mekanisme seleksi melanggar sistem merit.",
+          "Jadi jawaban yang tepat adalah D."
+        ],
+        "rumusCepat": "Retensi talenta: karier jelas, tantangan, pengembangan, pengakuan.",
+        "trik": "Hindari opsi yang memaksa atau melanggar sistem merit."
+      },
+      "versiSederhana": "Supaya pegawai terbaik bertahan, tawarkan karier yang jelas, tugas menantang, dan kesempatan berkembang."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-24",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Sebuah unit menyelesaikan 6.000 berkas per tahun. Waktu penyelesaian satu berkas 24 menit, dan jam kerja efektif satu pegawai ditetapkan 1.200 jam per tahun. Kebutuhan pegawai untuk tugas ini adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "5 orang"
+        },
+        {
+          "k": "B",
+          "teks": "20 orang"
+        },
+        {
+          "k": "C",
+          "teks": "2 orang"
+        },
+        {
+          "k": "D",
+          "teks": "1 orang"
+        },
+        {
+          "k": "E",
+          "teks": "4 orang"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Beban kerja = 6.000 × 24 menit = 144.000 menit = 2.400 jam per tahun.",
+          "Kebutuhan pegawai = beban kerja ÷ jam kerja efektif = 2.400 ÷ 1.200 = 2 orang.",
+          "Opsi lain muncul dari kesalahan satuan (menit dan jam tertukar) atau pembagian yang keliru.",
+          "Jadi jawaban yang tepat adalah C."
+        ],
+        "rumusCepat": "Kebutuhan pegawai = (volume × waktu per satuan) ÷ jam kerja efektif.",
+        "trik": "Samakan satuan menit ke jam sebelum membagi."
+      },
+      "versiSederhana": "6.000 berkas dikali 24 menit sama dengan 2.400 jam; dibagi 1.200 jam per orang, butuh 2 orang."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-25",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Analisis kelembagaan sebuah dinas dilakukan untuk menilai apakah struktur organisasinya sudah tepat. Dasar utama penilaian tersebut adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "jumlah ruangan yang masih tersedia di gedung kantor dinas"
+        },
+        {
+          "k": "B",
+          "teks": "keinginan pejabat lama untuk mempertahankan unitnya"
+        },
+        {
+          "k": "C",
+          "teks": "kesesuaian struktur dengan tugas, fungsi, dan beban kerjanya"
+        },
+        {
+          "k": "D",
+          "teks": "banyaknya jabatan struktural di dinas lain yang serupa"
+        },
+        {
+          "k": "E",
+          "teks": "jumlah kendaraan dinas yang dimiliki setiap unit kerja"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Struktur organisasi yang tepat mengikuti tugas, fungsi, dan beban kerja (prinsip struktur mengikuti strategi atau fungsi), sehingga tidak ada fungsi yang tumpang-tindih atau kosong.",
+          "Jumlah ruangan, keinginan pejabat, jumlah jabatan di instansi lain, dan kendaraan dinas bukan dasar penilaian struktur.",
+          "Jadi jawaban yang tepat adalah C."
+        ],
+        "rumusCepat": "Struktur mengikuti fungsi dan beban kerja.",
+        "trik": "Pilih dasar yang berkaitan dengan tugas dan fungsi."
+      },
+      "versiSederhana": "Struktur organisasi dinilai dari kecocokannya dengan tugas dan beban kerja yang harus dijalankan."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-26",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Instansi perlu menangani program percepatan layanan digital yang melibatkan keahlian dari beberapa bidang dalam waktu terbatas, tanpa membentuk unit struktural baru. Desain organisasi yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "membentuk eselon baru beserta seluruh subbagian pendukung secara permanen"
+        },
+        {
+          "k": "B",
+          "teks": "menyerahkan program kepada satu bidang tanpa melibatkan bidang yang lain"
+        },
+        {
+          "k": "C",
+          "teks": "menunda program sampai struktur organisasi direvisi melalui peraturan baru"
+        },
+        {
+          "k": "D",
+          "teks": "menugaskan seluruh pegawai instansi masuk program tanpa pembagian peran"
+        },
+        {
+          "k": "E",
+          "teks": "tim lintas fungsi berbasis proyek dengan sasaran dan masa kerja jelas"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Tim lintas fungsi berbasis proyek menggabungkan keahlian dari berbagai bidang untuk sasaran tertentu dalam waktu terbatas, tanpa menambah struktur permanen; pola ini sejalan dengan organisasi yang lincah.",
+          "Membentuk eselon permanen bertentangan dengan penyederhanaan birokrasi.",
+          "Menyerahkan pada satu bidang kehilangan keahlian lain; menunda revisi struktur memperlambat; melibatkan semua pegawai tanpa peran tidak efektif.",
+          "Jadi jawaban yang tepat adalah E."
+        ],
+        "rumusCepat": "Kebutuhan lintas fungsi sementara → tim proyek, bukan struktur baru.",
+        "trik": "Kata \"tanpa unit baru\" dan \"waktu terbatas\" mengarah ke tim proyek."
+      },
+      "versiSederhana": "Bentuk tim gabungan dari beberapa bidang untuk proyek itu, tanpa membuat unit baru yang permanen."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-27",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Standar pelayanan yang diumumkan kepada masyarakat sekurang-kurangnya perlu memuat informasi tentang ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "persyaratan, prosedur, waktu penyelesaian, dan biaya layanan"
+        },
+        {
+          "k": "B",
+          "teks": "nama lengkap dan alamat rumah setiap petugas layanan"
+        },
+        {
+          "k": "C",
+          "teks": "jumlah anggaran belanja pegawai instansi tahun berjalan"
+        },
+        {
+          "k": "D",
+          "teks": "daftar pegawai yang sedang mengikuti pendidikan lanjutan"
+        },
+        {
+          "k": "E",
+          "teks": "jadwal rapat internal pimpinan instansi setiap minggu"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Standar pelayanan memberi kepastian bagi masyarakat, antara lain tentang persyaratan, prosedur, jangka waktu, dan biaya atau tarif layanan.",
+          "Alamat rumah petugas adalah data pribadi; anggaran belanja pegawai, daftar pegawai tugas belajar, dan jadwal rapat internal bukan unsur standar pelayanan.",
+          "Jadi jawaban yang tepat adalah A."
+        ],
+        "rumusCepat": null,
+        "trik": "Standar pelayanan: syarat, prosedur, waktu, biaya."
+      },
+      "versiSederhana": "Masyarakat perlu tahu syarat, cara, lama, dan biaya layanan."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-28",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Instansi memindahkan proses izin manual yang berbelit langsung ke aplikasi daring tanpa mengubah alur kerjanya. Risiko yang paling mungkin terjadi adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "layanan otomatis menjadi lebih cepat tanpa perlu perbaikan apa pun"
+        },
+        {
+          "k": "B",
+          "teks": "jumlah langkah layanan otomatis berkurang setengahnya"
+        },
+        {
+          "k": "C",
+          "teks": "semua masalah tata laksana otomatis terselesaikan oleh aplikasi"
+        },
+        {
+          "k": "D",
+          "teks": "proses tetap berbelit, hanya berpindah ke layar"
+        },
+        {
+          "k": "E",
+          "teks": "biaya layanan bagi masyarakat otomatis turun menjadi nol rupiah"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Digitalisasi tanpa perbaikan proses (redesain) hanya memindahkan ketidakefisienan ke sistem digital. Alur kerja perlu disederhanakan lebih dulu.",
+          "Aplikasi tidak otomatis mempercepat, mengurangi langkah, menyelesaikan masalah tata laksana, atau menghapus biaya bila alurnya tidak diubah.",
+          "Jadi jawaban yang tepat adalah D."
+        ],
+        "rumusCepat": "Sederhanakan proses dulu, baru digitalkan.",
+        "trik": "Teknologi tidak memperbaiki proses yang buruk dengan sendirinya."
+      },
+      "versiSederhana": "Kalau alurnya berbelit lalu dipindah ke aplikasi, hasilnya tetap berbelit, hanya pindah ke layar."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-29",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Analis ingin mengukur keberhasilan penyederhanaan proses layanan izin. Indikator yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "jumlah pegawai yang hadir dalam rapat sosialisasi proses baru"
+        },
+        {
+          "k": "B",
+          "teks": "jumlah halaman dokumen SOP yang baru disusun oleh tim"
+        },
+        {
+          "k": "C",
+          "teks": "waktu siklus layanan dari permohonan lengkap sampai izin terbit"
+        },
+        {
+          "k": "D",
+          "teks": "jumlah spanduk sosialisasi yang dipasang di kantor layanan"
+        },
+        {
+          "k": "E",
+          "teks": "jumlah laporan kegiatan yang dikirim ke pimpinan setiap bulan"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Keberhasilan penyederhanaan proses paling tepat diukur dari hasilnya bagi pengguna, misalnya waktu siklus layanan yang lebih singkat.",
+          "Jumlah peserta rapat, halaman SOP, spanduk, dan laporan adalah ukuran kegiatan, bukan hasil.",
+          "Jadi jawaban yang tepat adalah C."
+        ],
+        "rumusCepat": "Ukur hasil proses (waktu siklus, kepuasan), bukan kegiatan pendukungnya.",
+        "trik": "Pilih indikator yang dirasakan pengguna layanan."
+      },
+      "versiSederhana": "Keberhasilan diukur dari seberapa cepat izin selesai, bukan dari banyaknya rapat atau spanduk."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-c-30",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "SOP layanan disusun tiga tahun lalu. Sejak itu aplikasi baru diterapkan dan dua unit digabung, tetapi SOP belum diubah. Langkah yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "tetap memakai SOP lama karena sudah ditandatangani pejabat berwenang"
+        },
+        {
+          "k": "B",
+          "teks": "memutakhirkan SOP agar sesuai dengan proses dan struktur saat ini"
+        },
+        {
+          "k": "C",
+          "teks": "membiarkan setiap petugas memakai caranya sendiri tanpa acuan tertulis"
+        },
+        {
+          "k": "D",
+          "teks": "menghapus SOP karena aplikasi baru sudah mengatur seluruh alur kerja"
+        },
+        {
+          "k": "E",
+          "teks": "menyalin SOP instansi lain tanpa menyesuaikan dengan kondisi instansi"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "SOP perlu dievaluasi berkala dan diperbarui bila ada perubahan proses, teknologi, atau struktur, agar tetap menjadi acuan yang benar.",
+          "Mempertahankan SOP usang menimbulkan ketidaksesuaian antara aturan dan praktik.",
+          "Tanpa acuan tertulis, pelaksanaan tidak konsisten; aplikasi tidak menggantikan SOP; menyalin SOP instansi lain tanpa penyesuaian tidak tepat.",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": "SOP: evaluasi berkala; perbarui bila proses, teknologi, atau struktur berubah.",
+        "trik": "Dokumen kerja harus mengikuti kondisi nyata."
+      },
+      "versiSederhana": "Kalau cara kerja dan struktur sudah berubah, SOP harus diperbarui agar tetap sesuai."
+    }
+  ]
+}
