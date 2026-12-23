@@ -5,7 +5,7 @@ import { TampilanPembahasan } from "@/components/soal/tampilan-pembahasan";
 import { TampilanSoal } from "@/components/soal/tampilan-soal";
 import { tampilanDari } from "@/lib/figural/model";
 import { getDb } from "@/db/client";
-import { topik } from "@/db/schema";
+import { jabatan, topik } from "@/db/schema";
 import { formatWaktu } from "@/lib/tampilan/format-waktu";
 import { LABEL_BENDERA, LABEL_STATUS } from "@/lib/tampilan/label-soal";
 import { requireAdmin } from "@/server/sesi";
@@ -26,18 +26,20 @@ export default async function HalamanTinjau({ searchParams }: PageProps<"/admin/
     status: ambil("status"),
     subtes: ambil("subtes"),
     topik: ambil("topik"),
+    jabatan: ambil("jabatan"),
     kesulitan: ambil("kesulitan"),
     bendera: ambil("bendera"),
   });
   const f = parsed.success ? parsed.data : filterTinjau.parse({});
   const db = getDb();
-  const [antrean, daftarTopik] = await Promise.all([
+  const [antrean, daftarTopik, daftarJabatan] = await Promise.all([
     antreanTinjau(db, admin, f),
     db
       .select({ id: topik.id, subtes: topik.subtesKode, nama: topik.nama })
       .from(topik)
       .where(isNull(topik.parentId))
       .orderBy(asc(topik.subtesKode), asc(topik.urutan)),
+    db.select({ id: jabatan.id, nama: jabatan.nama }).from(jabatan).orderBy(asc(jabatan.nama)),
   ]);
 
   const qsDasar = new URLSearchParams(
@@ -87,6 +89,23 @@ export default async function HalamanTinjau({ searchParams }: PageProps<"/admin/
             ))}
           </select>
         </label>
+        {daftarJabatan.length > 0 && (
+          <label className="flex flex-col gap-1 text-sm font-medium">
+            Jabatan (SKB)
+            <select
+              name="jabatan"
+              defaultValue={f.jabatan ?? ""}
+              className={`${pilihKelas} max-w-56`}
+            >
+              <option value="">Semua</option>
+              {daftarJabatan.map((j) => (
+                <option key={j.id} value={j.id}>
+                  {j.nama}
+                </option>
+              ))}
+            </select>
+          </label>
+        )}
         <label className="flex flex-col gap-1 text-sm font-medium">
           Kesulitan
           <select name="kesulitan" defaultValue={f.kesulitan ?? ""} className={pilihKelas}>

@@ -10,6 +10,18 @@ const jalankan = (
 const aturan = (lap: ReturnType<typeof jalankan>, tingkat: "galat" | "bendera") =>
   lap.temuan.filter((t) => t.tingkat === tingkat).map((t) => `${t.id ?? "-"}:${t.aturan}`);
 
+const jabatanPk = (path = "content/skb/pranata-komputer-ap/jabatan.json") => ({
+  path,
+  data: {
+    slug: "pranata-komputer-ap",
+    nama: "Pranata Komputer Ahli Pertama",
+    uraian: "Melaksanakan kegiatan teknologi informasi berbasis komputer.",
+    kompetensi: ["Jaringan komputer"],
+    dominanHitung: false,
+    sumber: ["Peraturan jabatan fungsional terkait"],
+  },
+});
+
 describe("validasiKonten", () => {
   it("konten valid lolos tanpa galat", () => {
     const lap = jalankan([{ path: "a.json", data: batch([soalTiu(), soalTkp()]) }]);
@@ -102,25 +114,44 @@ describe("validasiKonten", () => {
       jabatan: "pranata-komputer-ap",
       hitung: undefined,
     });
-    const tanpa = jalankan([{ path: "s.json", data: batch([skb]) }]);
+    const lokasi = "content/skb/pranata-komputer-ap/soal/s.json";
+    const tanpa = jalankan([{ path: lokasi, data: batch([skb]) }]);
     expect(aturan(tanpa, "galat")).toEqual(["skb-1:jabatan-tidak-ada"]);
 
-    const dengan = jalankan([{ path: "s.json", data: batch([skb]) }], {
-      jabatan: [
-        {
-          path: "content/skb/pranata-komputer-ap/jabatan.json",
-          data: {
-            slug: "pranata-komputer-ap",
-            nama: "Pranata Komputer Ahli Pertama",
-            uraian: "Melaksanakan kegiatan teknologi informasi berbasis komputer.",
-            kompetensi: ["Jaringan komputer"],
-            dominanHitung: false,
-            sumber: ["Peraturan jabatan fungsional terkait"],
-          },
-        },
-      ],
-    });
+    const dengan = jalankan([{ path: lokasi, data: batch([skb]) }], { jabatan: [jabatanPk()] });
     expect(aturan(dengan, "galat")).toEqual([]);
+  });
+
+  it("lokasi berkas SKB: jabatan.json di foldernya, soal SKB hanya di content/skb/<jabatan>/soal/", () => {
+    const skb = soalTiu({
+      id: "skb-1",
+      subtes: "SKB",
+      topik: undefined,
+      jabatan: "pranata-komputer-ap",
+      hitung: undefined,
+    });
+    const salahFolder = jalankan(
+      [{ path: "content/skb/guru-ahli-pertama/soal/s.json", data: batch([skb]) }],
+      { jabatan: [jabatanPk()] },
+    );
+    expect(aturan(salahFolder, "galat")).toEqual(["skb-1:lokasi"]);
+    expect(salahFolder.soal).toHaveLength(0);
+
+    const diFolderSoal = jalankan([{ path: "content/soal/TIU/s.json", data: batch([skb]) }], {
+      jabatan: [jabatanPk()],
+    });
+    expect(aturan(diFolderSoal, "galat")).toEqual(["skb-1:lokasi"]);
+
+    const skdDiSkb = jalankan([
+      { path: "content/skb/pranata-komputer-ap/soal/t.json", data: batch([soalTiu()]) },
+    ]);
+    expect(aturan(skdDiSkb, "galat")).toEqual(["tiu-deret-1:lokasi"]);
+
+    const jabatanSalah = jalankan([], {
+      jabatan: [jabatanPk("content/skb/pranata-komputer/jabatan.json")],
+    });
+    expect(aturan(jabatanSalah, "galat")).toEqual(["-:lokasi"]);
+    expect(jabatanSalah.jabatan).toHaveLength(0);
   });
 });
 

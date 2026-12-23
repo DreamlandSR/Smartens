@@ -1,0 +1,444 @@
+{
+  "batch": "skb-guru-ahli-pertama-20261223-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-23"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf G; kompetensi dari content/skb/guru-ahli-pertama/jabatan.json",
+  "soal": [
+    {
+      "id": "skb-guru-ahli-pertama-20261223-a-01",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Tujuan utama asesmen diagnostik yang dilakukan guru di awal pembelajaran adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menentukan nilai rapor peserta didik pada semester berjalan"
+        },
+        {
+          "k": "B",
+          "teks": "mengetahui kemampuan awal dan kebutuhan belajar peserta didik sebagai dasar merancang pembelajaran"
+        },
+        {
+          "k": "C",
+          "teks": "membagi peserta didik ke dalam kelompok tetap berdasarkan peringkat kelas"
+        },
+        {
+          "k": "D",
+          "teks": "memenuhi kelengkapan administrasi pembelajaran yang diminta sekolah"
+        },
+        {
+          "k": "E",
+          "teks": "membandingkan capaian belajar antarkelas pada jenjang yang sama"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Asesmen diagnostik dipakai untuk memetakan kemampuan awal, prasyarat, dan kebutuhan belajar peserta didik sebelum pembelajaran dirancang.",
+          "A keliru karena nilai rapor berasal dari asesmen sumatif, bukan diagnostik.",
+          "C keliru karena hasil diagnostik dipakai untuk menyesuaikan pembelajaran, bukan memberi label peringkat yang menetap.",
+          "D dan E bukan tujuan utama; asesmen diagnostik ditujukan untuk perbaikan pembelajaran peserta didik itu sendiri.",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": "Diagnostik = memetakan titik awal; formatif = memperbaiki selama proses; sumatif = mengukur capaian di akhir.",
+        "trik": "Pilih opsi yang menyebut tindak lanjut untuk merancang pembelajaran, bukan untuk nilai atau administrasi."
+      },
+      "versiSederhana": "Di awal pelajaran, guru mengecek dulu sejauh mana murid sudah paham supaya cara mengajarnya pas."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-a-02",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Asesmen yang dilakukan selama proses pembelajaran untuk memberi umpan balik kepada peserta didik dan guru agar pembelajaran dapat segera diperbaiki disebut asesmen ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "sumatif"
+        },
+        {
+          "k": "B",
+          "teks": "diagnostik"
+        },
+        {
+          "k": "C",
+          "teks": "penempatan"
+        },
+        {
+          "k": "D",
+          "teks": "formatif"
+        },
+        {
+          "k": "E",
+          "teks": "akhir semester"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Ciri kuncinya: dilakukan selama proses dan hasilnya dipakai sebagai umpan balik untuk perbaikan. Itu adalah asesmen formatif.",
+          "Asesmen sumatif dan ujian akhir semester mengukur capaian di akhir periode.",
+          "Asesmen diagnostik dan penempatan dilakukan di awal untuk memetakan kemampuan atau menempatkan peserta didik.",
+          "Jadi jawaban yang tepat adalah D."
+        ],
+        "rumusCepat": "Formatif = untuk belajar (assessment for learning); sumatif = atas hasil belajar (assessment of learning).",
+        "trik": "Kata kunci \"selama proses\" dan \"umpan balik\" hampir selalu menunjuk asesmen formatif."
+      },
+      "versiSederhana": "Kuis kecil di tengah pelajaran untuk melihat murid sudah paham atau belum itu namanya asesmen formatif."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-a-03",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Rumusan tujuan pembelajaran berikut yang paling dapat diukur adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Peserta didik memahami konsep pecahan."
+        },
+        {
+          "k": "B",
+          "teks": "Peserta didik mengetahui pentingnya menjaga kebersihan lingkungan."
+        },
+        {
+          "k": "C",
+          "teks": "Peserta didik dapat membandingkan dua pecahan berpenyebut berbeda dengan tepat."
+        },
+        {
+          "k": "D",
+          "teks": "Peserta didik menghayati nilai kerja sama dalam kelompok."
+        },
+        {
+          "k": "E",
+          "teks": "Peserta didik mengerti cara membaca puisi dengan baik."
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Tujuan yang dapat diukur memakai kata kerja operasional yang hasilnya bisa diamati, misalnya membandingkan, menyusun, atau menghitung, beserta kriteria keberhasilannya.",
+          "C memakai kata kerja \"membandingkan\" dengan objek yang jelas (dua pecahan berpenyebut berbeda) dan kriteria (dengan tepat).",
+          "A, B, D, dan E memakai kata kerja yang sulit diamati langsung (memahami, mengetahui, menghayati, mengerti).",
+          "Jadi jawaban yang tepat adalah C."
+        ],
+        "rumusCepat": "Tujuan terukur = kata kerja operasional + objek/konten + kriteria.",
+        "trik": "Coret opsi dengan kata kerja \"memahami/mengetahui/mengerti/menghayati\"; sisanya biasanya jawaban."
+      },
+      "versiSederhana": "Tujuan belajar yang baik menyebut hal yang bisa dilihat murid lakukan, bukan sekadar \"paham\"."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-a-04",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Hasil asesmen awal di kelas Bu Rina menunjukkan sepertiga peserta didik belum menguasai materi prasyarat, sedangkan sebagian lainnya sudah melampaui target. Tindakan yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menyiapkan kegiatan berjenjang: penguatan prasyarat bagi yang belum siap dan pengayaan bagi yang sudah melampaui, dengan tujuan pembelajaran yang sama"
+        },
+        {
+          "k": "B",
+          "teks": "mengulang seluruh materi prasyarat untuk semua peserta didik agar kelas berangkat dari titik yang sama"
+        },
+        {
+          "k": "C",
+          "teks": "melanjutkan materi sesuai jadwal karena waktu pembelajaran terbatas"
+        },
+        {
+          "k": "D",
+          "teks": "meminta peserta didik yang belum siap belajar sendiri di rumah"
+        },
+        {
+          "k": "E",
+          "teks": "menurunkan tujuan pembelajaran untuk seluruh kelas"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Kondisi kelas yang beragam ditangani dengan pembelajaran berdiferensiasi: tujuan tetap sama, tetapi dukungan dan kegiatan disesuaikan dengan kesiapan peserta didik.",
+          "B membuat peserta didik yang sudah melampaui target kehilangan waktu belajar.",
+          "C mengabaikan hasil asesmen sehingga sepertiga kelas akan tertinggal.",
+          "D memindahkan tanggung jawab guru kepada peserta didik tanpa dukungan.",
+          "E merugikan peserta didik yang sebenarnya mampu mencapai tujuan.",
+          "Jadi jawaban yang tepat adalah A."
+        ],
+        "rumusCepat": "Diferensiasi: tujuan sama, jalan (konten/proses/produk) disesuaikan kesiapan.",
+        "trik": "Jawaban terbaik biasanya memakai hasil asesmen dan melayani dua kelompok sekaligus."
+      },
+      "versiSederhana": "Murid yang belum siap dibantu dulu, murid yang sudah bisa diberi tantangan, tapi tujuannya tetap sama."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-a-05",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Seorang peserta didik sering mengganggu teman saat diskusi kelompok. Langkah awal yang paling tepat dilakukan guru adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menegur peserta didik itu di depan kelas agar menjadi pelajaran bagi yang lain"
+        },
+        {
+          "k": "B",
+          "teks": "mengeluarkannya dari kelompok dan memintanya mengerjakan tugas sendiri"
+        },
+        {
+          "k": "C",
+          "teks": "langsung melaporkannya kepada orang tua agar diberi hukuman di rumah"
+        },
+        {
+          "k": "D",
+          "teks": "membiarkannya karena perilaku seperti itu wajar dan akan hilang sendiri"
+        },
+        {
+          "k": "E",
+          "teks": "berbicara empat mata untuk mencari penyebabnya, lalu menyepakati aturan dan memberinya peran yang jelas di kelompok"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Pengelolaan kelas yang baik mencari penyebab perilaku dan membangun kesepakatan, bukan mempermalukan atau menyingkirkan peserta didik.",
+          "E memahami penyebab (bisa bosan, kesulitan, atau ingin perhatian), lalu memberi struktur melalui aturan dan peran.",
+          "A mempermalukan peserta didik dan dapat memperburuk perilaku.",
+          "B dan C melompat ke sanksi sebelum guru memahami masalahnya.",
+          "D mengabaikan gangguan yang merugikan teman sekelompok.",
+          "Jadi jawaban yang tepat adalah E."
+        ],
+        "rumusCepat": "Urutan menangani perilaku: pahami penyebab → sepakati aturan → beri peran/struktur → pantau → libatkan pihak lain bila perlu.",
+        "trik": "Hindari opsi yang mempermalukan, menghukum lebih dulu, atau mengabaikan."
+      },
+      "versiSederhana": "Ajak murid bicara berdua, cari tahu kenapa ia begitu, lalu buat kesepakatan dan beri tugas yang jelas."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-a-06",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Kegiatan berikut yang paling mencerminkan pembelajaran berpusat pada peserta didik adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Guru menjelaskan materi selama satu jam pelajaran, lalu peserta didik mencatat."
+        },
+        {
+          "k": "B",
+          "teks": "Peserta didik merancang percobaan sederhana untuk menguji dugaan mereka, lalu mempresentasikan temuannya."
+        },
+        {
+          "k": "C",
+          "teks": "Peserta didik menyalin ringkasan materi dari papan tulis ke buku catatan."
+        },
+        {
+          "k": "D",
+          "teks": "Guru membacakan soal dan jawabannya agar peserta didik menghafal pola soal."
+        },
+        {
+          "k": "E",
+          "teks": "Peserta didik mengerjakan lembar kerja yang langkahnya sudah ditentukan rinci dan jawabannya seragam."
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Pembelajaran berpusat pada peserta didik menempatkan mereka sebagai pelaku aktif: merumuskan, mencoba, dan membangun pemahaman sendiri dengan guru sebagai fasilitator.",
+          "B melibatkan peserta didik merancang, menguji, dan mengomunikasikan temuan.",
+          "A, C, dan D menempatkan peserta didik sebagai penerima pasif.",
+          "E aktif secara fisik, tetapi langkah dan hasilnya sudah ditentukan sehingga ruang berpikir peserta didik sangat sempit.",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": "Tanyakan: siapa yang paling banyak berpikir dan mengambil keputusan dalam kegiatan itu?",
+        "trik": "Pilih kegiatan yang memberi peserta didik kesempatan merancang, menyelidiki, atau mempresentasikan."
+      },
+      "versiSederhana": "Pembelajaran yang berpusat pada murid berarti murid yang aktif mencari tahu, guru membimbing."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-a-07",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Guru membagikan rubrik penilaian kepada peserta didik sebelum mereka mengerjakan tugas proyek. Manfaat utama langkah ini adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "mempercepat guru dalam memberi nilai akhir"
+        },
+        {
+          "k": "B",
+          "teks": "memastikan semua peserta didik mendapat nilai yang sama"
+        },
+        {
+          "k": "C",
+          "teks": "peserta didik mengetahui kriteria keberhasilan sejak awal sehingga dapat merencanakan dan menilai kerjanya sendiri"
+        },
+        {
+          "k": "D",
+          "teks": "mengurangi kemungkinan peserta didik bertanya kepada guru"
+        },
+        {
+          "k": "E",
+          "teks": "memenuhi format laporan nilai yang diminta sekolah"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Rubrik yang dibagikan di awal membuat kriteria keberhasilan transparan, sehingga peserta didik tahu target mutu dan bisa melakukan penilaian diri selama mengerjakan.",
+          "A dan E mungkin terjadi, tetapi bukan manfaat utama bagi pembelajaran.",
+          "B keliru: rubrik justru membedakan tingkat capaian.",
+          "D bukan tujuan; pertanyaan peserta didik tetap penting.",
+          "Jadi jawaban yang tepat adalah C."
+        ],
+        "rumusCepat": "Kriteria jelas di awal → peserta didik bisa menilai diri → mutu hasil meningkat.",
+        "trik": "Manfaat \"utama\" dalam soal pedagogik biasanya manfaat bagi belajar peserta didik, bukan kemudahan administrasi guru."
+      },
+      "versiSederhana": "Kalau murid tahu dari awal apa yang dinilai, mereka bisa mengerjakan tugas dengan lebih terarah."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-a-08",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Di akhir pelajaran, sebagian besar peserta didik salah menjawab kartu keluar (exit ticket) tentang konsep yang baru diajarkan. Tindakan guru yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "mencatat nilai kartu keluar sebagai nilai harian dan melanjutkan ke materi berikutnya"
+        },
+        {
+          "k": "B",
+          "teks": "memberi tugas rumah tambahan dengan soal yang sama sebanyak-banyaknya"
+        },
+        {
+          "k": "C",
+          "teks": "menyimpulkan bahwa materi itu memang terlalu sulit sehingga dilewati saja"
+        },
+        {
+          "k": "D",
+          "teks": "menganalisis pola jawaban untuk menemukan miskonsepsi, lalu mengubah strategi dan mengajarkan ulang bagian itu"
+        },
+        {
+          "k": "E",
+          "teks": "menegur peserta didik karena kurang memperhatikan selama pelajaran"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Kartu keluar adalah asesmen formatif; hasilnya dipakai untuk memperbaiki pembelajaran berikutnya.",
+          "D memakai data untuk menemukan sumber kesalahan dan merefleksikan strategi mengajar.",
+          "A memperlakukan asesmen formatif sebagai nilai dan mengabaikan masalah belajar.",
+          "B mengulang latihan tanpa memperbaiki pemahaman yang keliru.",
+          "C dan E menyalahkan materi atau peserta didik tanpa refleksi.",
+          "Jadi jawaban yang tepat adalah D."
+        ],
+        "rumusCepat": "Data formatif → diagnosis miskonsepsi → ubah strategi → ajarkan ulang → cek lagi.",
+        "trik": "Saat banyak peserta didik salah, jawaban terbaik hampir selalu berisi refleksi guru, bukan hukuman atau melewatkan materi."
+      },
+      "versiSederhana": "Kalau banyak murid salah, guru mencari tahu letak salah pahamnya lalu mengajar ulang dengan cara lain."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-a-09",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Tujuan pembelajaran Pak Dimas adalah \"peserta didik dapat menganalisis penyebab banjir di lingkungan sekitar\". Asesmennya berupa sepuluh soal pilihan ganda tentang definisi istilah. Evaluasi yang paling tepat atas rancangan ini adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Rancangan sudah tepat karena soal pilihan ganda mudah dikoreksi dan objektif."
+        },
+        {
+          "k": "B",
+          "teks": "Asesmen belum selaras dengan tujuan; perlu tugas yang menuntut analisis, misalnya mengkaji kasus banjir di sekitar sekolah dengan data dan alasan."
+        },
+        {
+          "k": "C",
+          "teks": "Tujuan pembelajaran perlu diturunkan menjadi \"menyebutkan definisi\" agar cocok dengan asesmen."
+        },
+        {
+          "k": "D",
+          "teks": "Jumlah soal perlu ditambah menjadi dua puluh agar hasilnya lebih akurat."
+        },
+        {
+          "k": "E",
+          "teks": "Asesmen sebaiknya diganti dengan ulangan lisan tentang istilah yang sama."
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Rancangan pembelajaran yang baik menyelaraskan tujuan, kegiatan, dan asesmen. Tujuan berlevel menganalisis harus diukur dengan tugas yang menuntut analisis.",
+          "Soal definisi hanya mengukur ingatan, jadi tidak memberi bukti bahwa peserta didik mampu menganalisis.",
+          "A keliru: kemudahan koreksi tidak menjamin kesesuaian dengan tujuan.",
+          "C menurunkan mutu tujuan demi mengikuti asesmen yang kurang tepat.",
+          "D dan E mengubah jumlah atau bentuk soal, tetapi tetap mengukur hal yang sama (ingatan).",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": "Keselarasan: kata kerja tujuan = kata kerja yang dituntut tugas asesmen.",
+        "trik": "Bandingkan level berpikir di tujuan dan di asesmen; bila berbeda, jawaban yang memperbaiki asesmen adalah yang tepat."
+      },
+      "versiSederhana": "Kalau tujuannya murid bisa menganalisis, ujiannya juga harus meminta murid menganalisis, bukan menghafal istilah."
+    },
+    {
+      "id": "skb-guru-ahli-pertama-20261223-a-10",
+      "subtes": "SKB",
+      "jabatan": "guru-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Seorang peserta didik kelas IV menunjukkan kesulitan membaca yang menetap: lambat mengeja dan sering tertukar huruf, padahal pemahamannya baik saat teks dibacakan. Tindakan guru yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menyatakan bahwa peserta didik itu menyandang disleksia dan mencatatnya di rapor"
+        },
+        {
+          "k": "B",
+          "teks": "menempatkannya di bangku belakang agar tidak tertekan saat kelas membaca"
+        },
+        {
+          "k": "C",
+          "teks": "memberi nilai lebih rendah pada semua tugas tertulis karena kemampuannya memang kurang"
+        },
+        {
+          "k": "D",
+          "teks": "meminta orang tua memberi les membaca dan menunggu hingga kemampuannya membaik"
+        },
+        {
+          "k": "E",
+          "teks": "memberi akomodasi seperti teks dibacakan atau waktu tambahan dengan tujuan yang sama, mencatat pengamatan, dan berkoordinasi dengan orang tua serta pihak yang berwenang untuk asesmen lanjutan"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Guru perlu menjamin peserta didik tetap dapat mencapai tujuan belajar melalui akomodasi yang wajar, sekaligus mengumpulkan data dan merujuk ke pihak yang berwenang.",
+          "A keliru: guru tidak berwenang menetapkan diagnosis.",
+          "B menjauhkan peserta didik dari dukungan.",
+          "C menilai kesulitan membaca, bukan capaian tujuan pembelajaran yang sebenarnya.",
+          "D memindahkan tanggung jawab dan menunda dukungan di kelas.",
+          "Jadi jawaban yang tepat adalah E."
+        ],
+        "rumusCepat": "Pembelajaran inklusif: akomodasi tanpa menurunkan tujuan + dokumentasi + kolaborasi + rujukan.",
+        "trik": "Waspadai opsi saat guru mendiagnosis sendiri atau menurunkan nilai karena hambatan peserta didik."
+      },
+      "versiSederhana": "Bantu murid dengan cara lain, misalnya teks dibacakan, sambil mencatat pengamatan dan bekerja sama dengan orang tua serta tenaga ahli."
+    }
+  ]
+}

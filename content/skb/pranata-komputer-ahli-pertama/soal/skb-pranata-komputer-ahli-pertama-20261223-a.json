@@ -1,0 +1,437 @@
+{
+  "batch": "skb-pranata-komputer-ahli-pertama-20261223-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-23"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf G; kompetensi dari content/skb/pranata-komputer-ahli-pertama/jabatan.json",
+  "soal": [
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-a-01",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Dalam basis data relasional, fungsi utama primary key pada sebuah tabel adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "mengidentifikasi setiap baris data secara unik"
+        },
+        {
+          "k": "B",
+          "teks": "mengurutkan data secara otomatis dari yang terkecil"
+        },
+        {
+          "k": "C",
+          "teks": "menghubungkan tabel ke basis data lain di server berbeda"
+        },
+        {
+          "k": "D",
+          "teks": "mengenkripsi kolom yang berisi data sensitif"
+        },
+        {
+          "k": "E",
+          "teks": "membatasi jumlah baris yang dapat disimpan"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Primary key adalah kolom atau gabungan kolom yang nilainya unik dan tidak boleh kosong, sehingga setiap baris dapat dibedakan.",
+          "B keliru: urutan tampilan ditentukan klausa ORDER BY atau indeks, bukan fungsi utama primary key.",
+          "C mendekati peran foreign key, itu pun di dalam basis data yang sama.",
+          "D dan E bukan fungsi primary key.",
+          "Jadi jawaban yang tepat adalah A."
+        ],
+        "rumusCepat": "Primary key: unik + tidak NULL + satu per tabel. Foreign key: merujuk primary key tabel lain.",
+        "trik": "Kata kunci primary key adalah \"unik\"."
+      },
+      "versiSederhana": "Primary key itu seperti nomor induk: tiap data punya nomor sendiri yang tidak sama dengan data lain."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-a-02",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Perangkat jaringan yang meneruskan paket antarjaringan yang berbeda berdasarkan alamat IP tujuan adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "hub"
+        },
+        {
+          "k": "B",
+          "teks": "switch"
+        },
+        {
+          "k": "C",
+          "teks": "router"
+        },
+        {
+          "k": "D",
+          "teks": "repeater"
+        },
+        {
+          "k": "E",
+          "teks": "access point"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Router bekerja di lapisan jaringan (lapisan 3 model OSI) dan memilih jalur paket antarjaringan berdasarkan alamat IP.",
+          "Switch umumnya meneruskan frame di dalam satu jaringan lokal berdasarkan alamat MAC (lapisan 2).",
+          "Hub dan repeater hanya memperkuat atau menyebarkan sinyal tanpa memilih tujuan.",
+          "Access point menghubungkan perangkat nirkabel ke jaringan lokal.",
+          "Jadi jawaban yang tepat adalah C."
+        ],
+        "rumusCepat": "Lapisan 1: hub/repeater; lapisan 2: switch (MAC); lapisan 3: router (IP).",
+        "trik": "\"Antarjaringan\" dan \"alamat IP\" menunjuk router."
+      },
+      "versiSederhana": "Router itu pengatur jalan antarjaringan: ia menentukan paket data dikirim lewat mana."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-a-03",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Dalam manajemen layanan TI, katalog layanan berisi ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "daftar seluruh perangkat keras beserta nomor serinya"
+        },
+        {
+          "k": "B",
+          "teks": "catatan semua gangguan yang pernah terjadi"
+        },
+        {
+          "k": "C",
+          "teks": "kode sumber aplikasi yang dikembangkan instansi"
+        },
+        {
+          "k": "D",
+          "teks": "daftar layanan TI yang tersedia beserta deskripsi, cakupan, dan cara pengguna memintanya"
+        },
+        {
+          "k": "E",
+          "teks": "jadwal piket petugas meja layanan"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Katalog layanan adalah sumber informasi resmi tentang layanan TI yang tersedia bagi pengguna: apa layanannya, untuk siapa, tingkat layanannya, dan cara memintanya.",
+          "A adalah inventaris aset, B adalah catatan insiden, C adalah repositori kode, dan E adalah jadwal operasional.",
+          "Jadi jawaban yang tepat adalah D."
+        ],
+        "rumusCepat": "Katalog layanan = \"menu\" layanan TI untuk pengguna.",
+        "trik": "Bedakan katalog layanan (apa yang ditawarkan) dari inventaris aset (apa yang dimiliki)."
+      },
+      "versiSederhana": "Katalog layanan itu seperti daftar menu: pengguna bisa melihat layanan TI apa saja yang tersedia dan cara memintanya."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-a-04",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Tabel pesanan pada sistem pengadaan menyimpan nama dan alamat penyedia secara berulang di setiap baris pesanan. Saat alamat seorang penyedia berubah, petugas harus mengubah banyak baris dan sering ada yang terlewat. Perbaikan rancangan yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menambah kolom catatan untuk mencatat alamat terbaru"
+        },
+        {
+          "k": "B",
+          "teks": "memisahkan data penyedia ke tabel tersendiri dan merujuknya dari tabel pesanan melalui foreign key"
+        },
+        {
+          "k": "C",
+          "teks": "membuat salinan cadangan tabel setiap kali alamat berubah"
+        },
+        {
+          "k": "D",
+          "teks": "mengganti tipe kolom alamat menjadi teks yang lebih panjang"
+        },
+        {
+          "k": "E",
+          "teks": "menyimpan alamat penyedia di berkas spreadsheet terpisah"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Masalah ini adalah anomali pembaruan akibat redundansi data. Solusinya adalah normalisasi: data penyedia disimpan sekali di tabel penyedia, lalu tabel pesanan cukup menyimpan id penyedia sebagai foreign key.",
+          "A dan D tidak menghilangkan duplikasi.",
+          "C hanya cadangan dan tidak memperbaiki rancangan.",
+          "E memecah data ke luar basis data sehingga integritasnya tidak terjaga.",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": "Data yang berulang di banyak baris → pisahkan ke tabel sendiri → hubungkan dengan foreign key.",
+        "trik": "Soal tentang anomali pembaruan, penyisipan, atau penghapusan hampir selalu dijawab dengan normalisasi."
+      },
+      "versiSederhana": "Simpan data penyedia di satu tempat saja; tabel pesanan cukup menunjuk ke data itu."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-a-05",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Tabel pegawai memiliki kolom nip, nama, dan unit. Perintah SQL yang tepat untuk menampilkan jumlah pegawai di setiap unit adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "SELECT unit, COUNT(*) FROM pegawai;"
+        },
+        {
+          "k": "B",
+          "teks": "SELECT unit, COUNT(*) FROM pegawai WHERE COUNT(*) > 0;"
+        },
+        {
+          "k": "C",
+          "teks": "SELECT unit, COUNT(*) FROM pegawai ORDER BY unit;"
+        },
+        {
+          "k": "D",
+          "teks": "SELECT unit, SUM(nip) FROM pegawai GROUP BY unit;"
+        },
+        {
+          "k": "E",
+          "teks": "SELECT unit, COUNT(*) FROM pegawai GROUP BY unit;"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Menghitung per kelompok memerlukan fungsi agregat COUNT(*) bersama klausa GROUP BY pada kolom pengelompokan.",
+          "A dan C tidak memakai GROUP BY, sehingga di kebanyakan sistem basis data perintahnya galat atau tidak menghasilkan jumlah per unit.",
+          "B keliru karena fungsi agregat tidak boleh dipakai di WHERE; untuk menyaring hasil agregat dipakai HAVING.",
+          "D menjumlahkan nilai NIP, bukan menghitung banyaknya pegawai.",
+          "Jadi jawaban yang tepat adalah E."
+        ],
+        "rumusCepat": "Agregat per kelompok: SELECT kolom, AGREGAT() ... GROUP BY kolom; saring hasil agregat dengan HAVING.",
+        "trik": "Ada kata \"setiap/per\" dan fungsi agregat? Cari opsi yang memakai GROUP BY."
+      },
+      "versiSederhana": "Untuk menghitung jumlah pegawai di tiap unit, data dikelompokkan dulu per unit dengan GROUP BY."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-a-06",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Sebuah unit kerja mendapat blok alamat 192.168.10.0/26. Jumlah alamat host yang dapat dipakai perangkat dalam blok tersebut adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "62"
+        },
+        {
+          "k": "B",
+          "teks": "64"
+        },
+        {
+          "k": "C",
+          "teks": "30"
+        },
+        {
+          "k": "D",
+          "teks": "126"
+        },
+        {
+          "k": "E",
+          "teks": "254"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Prefiks /26 berarti 26 bit untuk jaringan, sehingga tersisa 32 − 26 = 6 bit untuk host.",
+          "Jumlah alamat dalam blok = 2^6 = 64.",
+          "Dua alamat tidak dapat dipakai host: alamat jaringan (192.168.10.0) dan alamat broadcast (192.168.10.63).",
+          "Host yang dapat dipakai = 64 − 2 = 62.",
+          "Jadi jawaban yang tepat adalah A."
+        ],
+        "rumusCepat": "Host terpakai = 2^(32 − prefiks) − 2.",
+        "trik": "Hafalkan pola: /24 = 254, /25 = 126, /26 = 62, /27 = 30, /28 = 14."
+      },
+      "versiSederhana": "Dari 64 alamat, dua dipakai untuk penanda jaringan dan broadcast, jadi sisa 62 untuk perangkat."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-a-07",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Pengguna melaporkan aplikasi layanan daring instansi tiba-tiba tidak dapat diakses. Langkah pertama yang paling tepat bagi pranata komputer adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "segera memasang ulang sistem operasi server agar bersih dari masalah"
+        },
+        {
+          "k": "B",
+          "teks": "mengganti seluruh konfigurasi jaringan dengan konfigurasi baru"
+        },
+        {
+          "k": "C",
+          "teks": "mencatat insiden, memastikan cakupan gangguan, dan memeriksa status server, layanan, serta jaringan sebelum mengubah apa pun"
+        },
+        {
+          "k": "D",
+          "teks": "menunggu laporan dari lebih banyak pengguna untuk memastikan gangguan nyata"
+        },
+        {
+          "k": "E",
+          "teks": "mematikan semua server lain agar beban jaringan berkurang"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Penanganan insiden dimulai dari pencatatan dan identifikasi: seberapa luas gangguannya dan komponen mana yang bermasalah. Setelah itu baru diagnosis dan pemulihan.",
+          "A, B, dan E adalah perubahan besar tanpa diagnosis dan berisiko memperparah gangguan atau menghapus jejak penyebab.",
+          "D menunda penanganan layanan publik.",
+          "Jadi jawaban yang tepat adalah C."
+        ],
+        "rumusCepat": "Insiden: catat → identifikasi cakupan → diagnosis → pulihkan → tutup dan dokumentasikan.",
+        "trik": "Hindari opsi yang langsung melakukan perubahan besar tanpa pemeriksaan."
+      },
+      "versiSederhana": "Saat aplikasi mati, catat dulu masalahnya dan cari tahu bagian mana yang rusak sebelum mengubah apa pun."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-a-08",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Tujuan utama audit teknologi informasi di sebuah instansi adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "mencari pegawai yang melakukan kesalahan agar diberi sanksi"
+        },
+        {
+          "k": "B",
+          "teks": "menggantikan peran tim pengembang dalam memperbaiki aplikasi"
+        },
+        {
+          "k": "C",
+          "teks": "memastikan semua perangkat komputer berumur kurang dari lima tahun"
+        },
+        {
+          "k": "D",
+          "teks": "memberikan keyakinan bahwa pengendalian TI memadai untuk menjaga keamanan, keandalan, dan kepatuhan terhadap ketentuan"
+        },
+        {
+          "k": "E",
+          "teks": "menghitung ulang anggaran pengadaan perangkat TI"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Audit TI menilai apakah pengendalian atas sistem dan pengelolaan TI sudah dirancang dan dijalankan dengan memadai, lalu memberi rekomendasi perbaikan.",
+          "A keliru: fokus audit adalah pengendalian dan proses, bukan mencari kesalahan orang.",
+          "B keliru: auditor menjaga independensi dan tidak mengerjakan perbaikan sendiri.",
+          "C dan E bukan tujuan utama audit TI.",
+          "Jadi jawaban yang tepat adalah D."
+        ],
+        "rumusCepat": "Audit TI = penilaian independen atas pengendalian TI → temuan → rekomendasi.",
+        "trik": "Kata kunci tujuan audit: \"keyakinan\", \"pengendalian\", dan \"kepatuhan\"."
+      },
+      "versiSederhana": "Audit TI memeriksa apakah cara instansi mengelola TI sudah aman dan sesuai aturan, lalu memberi saran perbaikan."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-a-09",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Dalam analisis kebutuhan sistem informasi perizinan, pernyataan berikut yang termasuk kebutuhan nonfungsional adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "Pemohon dapat mengunggah dokumen persyaratan dalam format PDF."
+        },
+        {
+          "k": "B",
+          "teks": "Petugas dapat menyetujui atau menolak permohonan disertai alasan."
+        },
+        {
+          "k": "C",
+          "teks": "Sistem mengirim notifikasi kepada pemohon saat status permohonan berubah."
+        },
+        {
+          "k": "D",
+          "teks": "Pemohon dapat mengunduh surat izin yang telah terbit."
+        },
+        {
+          "k": "E",
+          "teks": "Halaman permohonan harus tampil paling lama 3 detik saat diakses 500 pengguna bersamaan."
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Kebutuhan fungsional menjelaskan apa yang dilakukan sistem (fitur). Kebutuhan nonfungsional menjelaskan mutu sistem, misalnya kinerja, keamanan, ketersediaan, dan kemudahan penggunaan.",
+          "E menetapkan batas kinerja (waktu tanggap dan beban pengguna), jadi termasuk kebutuhan nonfungsional.",
+          "A, B, C, dan D semuanya fitur yang dilakukan sistem, jadi termasuk kebutuhan fungsional.",
+          "Jadi jawaban yang tepat adalah E."
+        ],
+        "rumusCepat": "Fungsional = \"sistem dapat …\" (fitur); nonfungsional = \"seberapa baik\" (cepat, aman, tersedia, mudah).",
+        "trik": "Cari opsi yang memuat ukuran mutu seperti waktu, beban, persentase ketersediaan, atau standar keamanan."
+      },
+      "versiSederhana": "Kebutuhan nonfungsional itu soal kualitas, misalnya seberapa cepat sistem merespons, bukan fitur apa yang ada."
+    },
+    {
+      "id": "skb-pranata-komputer-ahli-pertama-20261223-a-10",
+      "subtes": "SKB",
+      "jabatan": "pranata-komputer-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Instansi ingin menyusun strategi cadangan (backup) data kepegawaian agar tetap dapat dipulihkan bila server utama rusak atau gedung terkena bencana. Rencana yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menyimpan satu salinan cadangan di folder lain pada server yang sama"
+        },
+        {
+          "k": "B",
+          "teks": "menyimpan minimal tiga salinan data pada dua jenis media berbeda, satu salinan di lokasi terpisah, dan menguji pemulihan secara berkala"
+        },
+        {
+          "k": "C",
+          "teks": "mencadangkan data setahun sekali ke diska eksternal yang disimpan di ruang server"
+        },
+        {
+          "k": "D",
+          "teks": "mengandalkan RAID pada server utama sebagai pengganti cadangan"
+        },
+        {
+          "k": "E",
+          "teks": "mencetak seluruh data kepegawaian setiap bulan sebagai arsip"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Praktik yang umum dipakai adalah pola 3-2-1: tiga salinan data, dua jenis media, dan satu salinan di luar lokasi. Cadangan juga harus diuji pemulihannya.",
+          "A dan C tetap hilang bila server atau gedung yang sama rusak, dan C terlalu jarang.",
+          "D keliru: RAID melindungi dari kerusakan diska, tetapi tidak dari penghapusan, ransomware, atau bencana lokasi.",
+          "E tidak praktis untuk pemulihan sistem.",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": "Cadangan 3-2-1 + uji pemulihan berkala.",
+        "trik": "Cadangan yang baik harus terpisah lokasi dan pernah diuji pulih; RAID bukan cadangan."
+      },
+      "versiSederhana": "Simpan beberapa salinan data di tempat dan media berbeda, termasuk di luar gedung, lalu coba pulihkan secara berkala."
+    }
+  ]
+}

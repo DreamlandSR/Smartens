@@ -1,0 +1,22 @@
+{
+  "slug": "guru-ahli-pertama",
+  "nama": "Guru Ahli Pertama",
+  "uraian": "Pendidik profesional yang merencanakan, melaksanakan, dan menilai pembelajaran, serta membimbing dan mengembangkan potensi peserta didik pada satuan pendidikan. SKB resmi guru disusun per mata pelajaran oleh instansi pembina; latihan Smartens berfokus pada kompetensi pedagogik dan profesional yang berlaku umum lintas mata pelajaran.",
+  "kompetensi": [
+    "Pedagogik: memahami karakteristik dan kebutuhan belajar peserta didik",
+    "Pedagogik: merancang pembelajaran (tujuan, alur, kegiatan, dan media)",
+    "Pedagogik: melaksanakan pembelajaran yang berpusat pada peserta didik",
+    "Pedagogik: asesmen dan evaluasi proses serta hasil belajar",
+    "Pedagogik: pembelajaran berdiferensiasi dan pengembangan potensi peserta didik",
+    "Pedagogik: pengelolaan kelas dan lingkungan belajar yang aman",
+    "Profesional: penguasaan kurikulum, capaian pembelajaran, dan struktur keilmuan mata pelajaran",
+    "Profesional: refleksi praktik mengajar dan pengembangan keprofesian berkelanjutan"
+  ],
+  "dominanHitung": false,
+  "sumber": [
+    "Undang-Undang Nomor 14 Tahun 2005 tentang Guru dan Dosen, Pasal 10 (kompetensi pedagogik, kepribadian, sosial, dan profesional)",
+    "Peraturan Menteri PANRB Nomor 21 Tahun 2024 tentang Jabatan Fungsional Guru",
+    "BKN, Surat Nomor B/1625/M.SM.01.00/2021 tanggal 10 November 2021, Lampiran I: Daftar Materi Pokok Jabatan Fungsional (materi pokok SKB dengan CAT), butir Guru Ahli Pertama (kompetensi pedagogik dan profesional)",
+    "Kepmen PANRB 674/2026, Lampiran I huruf E dan huruf G"
+  ]
+}

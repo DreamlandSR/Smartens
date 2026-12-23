@@ -1,0 +1,24 @@
+{
+  "slug": "pranata-komputer-ahli-pertama",
+  "nama": "Pranata Komputer Ahli Pertama",
+  "uraian": "Pejabat fungsional yang melaksanakan kegiatan teknologi informasi berbasis komputer di instansi pemerintah: tata kelola dan layanan TI, infrastruktur dan jaringan, basis data, sistem informasi, serta pengolahan data, pada jenjang keahlian pertama.",
+  "kompetensi": [
+    "Manajemen layanan TI: konsep dasar, katalog layanan, dan operasional layanan",
+    "Konsep dan desain basis data",
+    "Implementasi basis data (SQL dan pengelolaan data)",
+    "Konsep dasar dan cakupan audit TI",
+    "Rancangan, implementasi, dan pengembangan jaringan komputer",
+    "Komponen, instalasi, dan pemeliharaan infrastruktur TI",
+    "Analisis kebutuhan sistem informasi",
+    "Konsep dan implementasi sistem informasi",
+    "Teknik pengolahan data",
+    "Konsep dan implementasi sistem informasi geografis",
+    "Konsep dan implementasi multimedia"
+  ],
+  "dominanHitung": false,
+  "sumber": [
+    "Peraturan Menteri PANRB Nomor 32 Tahun 2020 tentang Jabatan Fungsional Pranata Komputer",
+    "BKN, Surat Nomor B/1625/M.SM.01.00/2021 tanggal 10 November 2021, Lampiran I: Daftar Materi Pokok Jabatan Fungsional (materi pokok SKB dengan CAT), butir Pranata Komputer Ahli Pertama",
+    "Kepmen PANRB 674/2026, Lampiran I huruf G"
+  ]
+}

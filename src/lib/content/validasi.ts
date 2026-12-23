@@ -80,6 +80,11 @@ export function validasiKonten(input: {
       galat(b.path, "jabatan-ganda", `jabatan ${r.data.slug} sudah ada`);
       continue;
     }
+    const lokasiJabatan = `content/skb/${r.data.slug}/jabatan.json`;
+    if (b.path.replaceAll("\\", "/") !== lokasiJabatan) {
+      galat(b.path, "lokasi", `berkas jabatan ${r.data.slug} harus berada di ${lokasiJabatan}`);
+      continue;
+    }
     jabatan.push({ berkas: b.path, jabatan: r.data });
   }
   const jabatanAda = new Set(jabatan.map((j) => j.jabatan.slug));
@@ -109,11 +114,19 @@ export function validasiKonten(input: {
       idTerpakai.set(s.id, b.path);
       let ok = true;
 
+      const diFolderSkb = b.path.replaceAll("\\", "/").startsWith("content/skb/");
       if (s.subtes === "SKB") {
+        const folder = `content/skb/${s.jabatan}/soal/`;
         if (!jabatanAda.has(s.jabatan!)) {
           galat(b.path, "jabatan-tidak-ada", `jabatan ${s.jabatan} belum punya jabatan.json`, s.id);
           ok = false;
+        } else if (!b.path.replaceAll("\\", "/").startsWith(folder)) {
+          galat(b.path, "lokasi", `soal SKB ${s.jabatan} harus berada di ${folder}`, s.id);
+          ok = false;
         }
+      } else if (diFolderSkb) {
+        galat(b.path, "lokasi", "folder content/skb/ hanya untuk soal SKB", s.id);
+        ok = false;
       } else if (!topikAda.has(`${s.subtes}/${s.topik}`)) {
         galat(
           b.path,

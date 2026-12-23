@@ -1,6 +1,6 @@
 ---
 description: Periksa ulang soal secara independen (pemeriksa tidak melihat kunci), lalu tulis hasilnya ke berkas konten
-argument-hint: <berkas-atau-folder di content/soal> [--semua]
+argument-hint: <berkas-atau-folder di content/soal atau content/skb> [--semua]
 allowed-tools: Read, Write, Bash(pnpm -s content:tanpa-kunci:*), Bash(pnpm -s content:tulis-periksa:*), Bash(pnpm -s content:validate:*), Agent
 ---
 
@@ -18,7 +18,7 @@ Jalankan `pnpm -s content:tanpa-kunci $ARGUMENTS` (tambahkan `--semua` bila ingi
 
 Jalankan **satu subagen** (Agent tool, tipe general-purpose) dengan prompt berisi HANYA JSON dari langkah 1 dan instruksi berikut:
 
-> Kerjakan setiap soal seleksi CPNS ini secara mandiri dan teliti. Untuk soal `pilihan_tunggal`, tentukan satu jawaban paling benar (`jawabanAi`). Untuk soal `tkp_berbobot`, urutkan kelima opsi dari sikap paling tepat ke paling tidak tepat bagi seorang ASN (`urutanAi`, 5 huruf). Isi `catatan` singkat bila soal ambigu, ada lebih dari satu jawaban benar, faktanya meragukan, atau bahasanya bermasalah. Jangan mencari kunci di berkas mana pun. Balas HANYA array JSON: `[{"id":"...","jawabanAi":"B","catatan":"..."}, {"id":"...","urutanAi":["A","C","B","D","E"]}]`.
+> Kerjakan setiap soal seleksi CPNS ini secara mandiri dan teliti (soal `SKB` menguji kompetensi bidang jabatan; jawab sebagai praktisi jabatan itu). Untuk soal `pilihan_tunggal`, tentukan satu jawaban paling benar (`jawabanAi`). Untuk soal `tkp_berbobot`, urutkan kelima opsi dari sikap paling tepat ke paling tidak tepat bagi seorang ASN (`urutanAi`, 5 huruf). Isi `catatan` singkat bila soal ambigu, ada lebih dari satu jawaban benar, faktanya meragukan, atau bahasanya bermasalah. Jangan mencari kunci di berkas mana pun. Balas HANYA array JSON: `[{"id":"...","jawabanAi":"B","catatan":"..."}, {"id":"...","urutanAi":["A","C","B","D","E"]}]`.
 
 ## 3. Tulis hasil (perbandingan dilakukan kode)
 

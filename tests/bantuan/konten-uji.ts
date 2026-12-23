@@ -7,17 +7,22 @@ import { bacaSemuaKonten } from "@/lib/content/baca-berkas";
 export const TANGGAL_BATCH_UJI = "20261217";
 /** Batch figural tetap (90 soal: serial, analogi, penalaran matriks; 2026-12-21). */
 export const TANGGAL_FIGURAL_UJI = "20261221";
+/** Jabatan SKB + batch contoh tetap (3 jabatan × 10 soal; 2026-12-23). */
+export const TANGGAL_SKB_UJI = "20261223";
 
-export async function bacaKontenUji(opsi: { figural?: boolean } = {}) {
+export async function bacaKontenUji(opsi: { figural?: boolean; skb?: boolean } = {}) {
   const berkas = await bacaSemuaKonten();
+  const bagian = (p: string) => p.split(/[\\/]/);
   return {
     ...berkas,
     soal: berkas.soal.filter(
       (b) =>
         b.path.includes(`-${TANGGAL_BATCH_UJI}-`) ||
         (opsi.figural &&
-          b.path.split(/[\\/]/).includes("figural") &&
-          b.path.includes(`-${TANGGAL_FIGURAL_UJI}-`)),
+          bagian(b.path).includes("figural") &&
+          b.path.includes(`-${TANGGAL_FIGURAL_UJI}-`)) ||
+        (opsi.skb && bagian(b.path).includes("skb") && b.path.includes(`-${TANGGAL_SKB_UJI}-`)),
     ),
+    jabatan: opsi.skb ? berkas.jabatan : [],
   };
 }

@@ -13,6 +13,7 @@ import {
 import { getAuth } from "@/server/auth";
 import { bentukBersarang } from "@/lib/form-bersarang";
 import { setujuiMateri } from "@/server/belajar";
+import { setujuiJabatan } from "@/server/jabatan";
 import { setujuiSubtopik, ubahSubtopik } from "@/server/kisi-kisi";
 import { simpanPengaturan } from "@/server/pengaturan";
 import { requireAdmin } from "@/server/sesi";
@@ -214,4 +215,11 @@ export async function aksiUbahSubtopik(_: HasilAksi, fd: FormData): Promise<Hasi
   }
   revalidatePath("/admin/kisi-kisi");
   return { sukses: "Nama disimpan." };
+}
+
+// ─── Jabatan SKB (T-23) ─────────────────────────────────────────────────────
+export async function aksiSetujuiJabatan(fd: FormData): Promise<void> {
+  const admin = await requireAdmin();
+  await setujuiJabatan(getDb(), admin, z.uuid().parse(fd.get("id")));
+  revalidatePath("/admin/jabatan");
 }

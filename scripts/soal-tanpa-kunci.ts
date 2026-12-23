@@ -14,7 +14,8 @@ async function kumpulkan(p: string): Promise<string[]> {
   for (const e of await readdir(p, { withFileTypes: true })) {
     const q = path.join(p, e.name);
     if (e.isDirectory()) hasil.push(...(await kumpulkan(q)));
-    else if (e.name.endsWith(".json")) hasil.push(q);
+    // jabatan.json di content/skb/<jabatan>/ bukan berkas soal.
+    else if (e.name.endsWith(".json") && e.name !== "jabatan.json") hasil.push(q);
   }
   return hasil.sort();
 }
