@@ -57,15 +57,24 @@ const materiDeret = {
   },
 };
 
+const BERKAS_SKD = "content/soal/a.json";
+const BERKAS_SKB = "content/skb/pranata-komputer-ap/soal/a.json";
+
+/** Soal SKB wajib berada di content/skb/<jabatan>/soal/, jadi dipisah ke berkasnya sendiri. */
 function konten(soalList: Record<string, unknown>[]) {
-  const s: BerkasKonten[] = [{ path: "content/soal/a.json", data: batch(soalList) }];
+  const skd = soalList.filter((x) => x.subtes !== "SKB");
+  const skb = soalList.filter((x) => x.subtes === "SKB");
+  const s: BerkasKonten[] = [
+    ...(skd.length ? [{ path: BERKAS_SKD, data: batch(skd) }] : []),
+    ...(skb.length ? [{ path: BERKAS_SKB, data: batch(skb, { batch: "batch-skb" }) }] : []),
+  ];
   return validasiKonten({ kisiKisi, soal: s, materi: [materiDeret], jabatan: [jabatanPk] });
 }
 
 const impor = (soalList: Record<string, unknown>[], dryRun = false) =>
   imporKonten(
     db,
-    { kisiKisi, seleksi, laporan: konten(soalList), berkas: ["content/soal/a.json"] },
+    { kisiKisi, seleksi, laporan: konten(soalList), berkas: [BERKAS_SKD, BERKAS_SKB] },
     { dryRun },
   );
 
@@ -112,7 +121,7 @@ describe("imporKonten", () => {
 
     const runs = await db.select().from(importRun);
     expect(runs).toHaveLength(1);
-    expect(runs[0]).toMatchObject({ baru: 3, file: ["content/soal/a.json"] });
+    expect(runs[0]).toMatchObject({ baru: 3, file: [BERKAS_SKD, BERKAS_SKB] });
   });
 
   it("idempoten: impor ulang tanpa perubahan tidak menulis ulang isi", async () => {

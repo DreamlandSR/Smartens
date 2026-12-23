@@ -66,6 +66,8 @@ Aturan isi (orisinal, acuan Kepmen 674/2026, tanpa menyalin soal buku/bimbel/uji
 
 Soal TIU figural (serial, analogi, penalaran matriks) tidak ditulis AI: `pnpm figural:generate <topik> <jumlah>` membangkitkan gambar, opsi, kunci, dan pembahasan dasar dari seed. `/bahas-figural <berkas>` boleh memperhalus pembahasannya; validator membangkitkan ulang setiap soal dari seed dan menolak berkas bila gambar, opsi, atau kuncinya berubah. Lalu impor seperti soal lain.
 
+Soal SKB: jabatan didefinisikan di `content/skb/<jabatan>/jabatan.json` (uraian tugas, kompetensi, minimal satu sumber publik). `/buat-soal-skb <slug-jabatan> <mudah|sedang|sulit|campur> <jumlah>` menulis batch ke `content/skb/<jabatan>/soal/`; periksa dengan `/periksa-soal`, impor seperti biasa, lalu setujui jabatannya di `/admin/jabatan` dan tinjau soalnya di `/admin/tinjau` (filter Jabatan).
+
 Materi belajar: `/buat-materi <TWK|TIU|TKP> <slug-topik> [jumlah-kartu]` menulis `content/materi/<subtes>/<topik>.json` (ringkasan, versi sederhana, kartu hafalan; Markdown tanpa HTML). Setelah `pnpm content:import`, materi berstatus **draf** sampai disetujui di `/admin/materi`.
 
 ## Struktur

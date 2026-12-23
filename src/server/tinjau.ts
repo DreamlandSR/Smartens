@@ -5,7 +5,7 @@
  */
 import { and, asc, desc, eq, isNull, sql, type SQL } from "drizzle-orm";
 import { z } from "zod";
-import { auditLog, importRun, laporanSoal, soal, subtes, topik } from "@/db/schema";
+import { auditLog, importRun, jabatan, laporanSoal, soal, subtes, topik } from "@/db/schema";
 import type { Db } from "@/db/types";
 import { isiSoalSchema, type IsiSoal } from "@/lib/content/schema";
 import { pastikanAdmin, type Pengguna } from "./akses";
@@ -17,6 +17,7 @@ export const filterTinjau = z.object({
   status: z.enum(["perlu_ditinjau", "terverifikasi", "ditolak"]).default("perlu_ditinjau"),
   subtes: z.enum(["TWK", "TIU", "TKP", "SKB"]).optional(),
   topik: z.uuid().optional(),
+  jabatan: z.uuid().optional(),
   kesulitan: z.enum(["mudah", "sedang", "sulit"]).optional(),
   bendera: z.enum(["ada", "tidak"]).optional(),
 });
@@ -28,6 +29,7 @@ export async function antreanTinjau(db: Db, aktor: Aktor, f: FilterTinjau) {
   const syarat: SQL[] = [eq(soal.status, f.status)];
   if (f.subtes) syarat.push(eq(soal.subtesKode, f.subtes));
   if (f.topik) syarat.push(eq(soal.topikId, f.topik));
+  if (f.jabatan) syarat.push(eq(soal.jabatanId, f.jabatan));
   if (f.kesulitan) syarat.push(eq(soal.kesulitan, f.kesulitan));
   if (f.bendera === "ada") syarat.push(sql`cardinality(${soal.bendera}) > 0`);
   if (f.bendera === "tidak") syarat.push(sql`cardinality(${soal.bendera}) = 0`);
@@ -36,7 +38,8 @@ export async function antreanTinjau(db: Db, aktor: Aktor, f: FilterTinjau) {
     .select({
       id: soal.id,
       subtes: soal.subtesKode,
-      topik: topik.nama,
+      // Soal SKB tidak punya topik: tampilkan nama jabatannya.
+      topik: sql<string | null>`coalesce(${topik.nama}, ${jabatan.nama})`,
       kesulitan: soal.kesulitan,
       pertanyaan: soal.pertanyaan,
       bendera: soal.bendera,
@@ -44,6 +47,7 @@ export async function antreanTinjau(db: Db, aktor: Aktor, f: FilterTinjau) {
     })
     .from(soal)
     .leftJoin(topik, eq(topik.id, soal.topikId))
+    .leftJoin(jabatan, eq(jabatan.id, soal.jabatanId))
     .where(and(...syarat))
     .orderBy(
       desc(sql`(cardinality(${soal.bendera}) > 0 or ${laporanTerbuka} > 0)`),
@@ -56,9 +60,10 @@ export async function antreanTinjau(db: Db, aktor: Aktor, f: FilterTinjau) {
 export async function ambilSoalAdmin(db: Db, aktor: Aktor, id: string) {
   pastikanAdmin(aktor);
   const [s] = await db
-    .select({ soal, topikNama: topik.nama, subtesNama: subtes.nama })
+    .select({ soal, topikNama: topik.nama, jabatanNama: jabatan.nama, subtesNama: subtes.nama })
     .from(soal)
     .leftJoin(topik, eq(topik.id, soal.topikId))
+    .leftJoin(jabatan, eq(jabatan.id, soal.jabatanId))
     .innerJoin(subtes, eq(subtes.kode, soal.subtesKode))
     .where(eq(soal.id, id));
   if (!s) return null;
@@ -67,7 +72,12 @@ export async function ambilSoalAdmin(db: Db, aktor: Aktor, id: string) {
     .from(laporanSoal)
     .where(and(eq(laporanSoal.soalId, id), isNull(laporanSoal.selesaiPada)))
     .orderBy(desc(laporanSoal.dibuatPada));
-  return { ...s.soal, topikNama: s.topikNama, subtesNama: s.subtesNama, laporan };
+  return {
+    ...s.soal,
+    topikNama: s.topikNama ?? s.jabatanNama,
+    subtesNama: s.subtesNama,
+    laporan,
+  };
 }
 
 async function ubahStatus(

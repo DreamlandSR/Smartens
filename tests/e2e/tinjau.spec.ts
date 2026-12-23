@@ -101,9 +101,9 @@ test("tinjauan: filter, pintasan keyboard, setujui, tolak, edit", async ({ page,
   // Isi bergantung pada spec lain (latihan mengirim laporan); cukup pastikan halaman tampil.
   await expect(page.getByRole("heading", { name: "Laporan soal dari peserta" })).toBeVisible();
   await page.goto("/admin/impor");
-  // 30 soal batch uji + 90 soal figural
+  // 30 soal batch uji + 90 soal figural + 30 soal SKB contoh
   await expect(
-    page.getByRole("table").getByRole("cell", { name: "120", exact: true }),
+    page.getByRole("table").getByRole("cell", { name: "150", exact: true }),
   ).toBeVisible();
 });
 

@@ -5,7 +5,7 @@
 import { and, asc, eq, isNotNull, isNull, ne, sql } from "drizzle-orm";
 import { alias } from "drizzle-orm/pg-core";
 import { z } from "zod";
-import { auditLog, kartu, materi, soal, subtes, topik } from "@/db/schema";
+import { auditLog, jabatan, kartu, materi, soal, subtes, topik } from "@/db/schema";
 import type { Db } from "@/db/types";
 import { pastikanAdmin, type Pengguna } from "./akses";
 
@@ -79,9 +79,16 @@ export type BarisKelengkapan = Awaited<ReturnType<typeof kelengkapanKonten>>[num
 export async function soalTanpaVersiSederhana(db: Db, aktor: Aktor) {
   pastikanAdmin(aktor);
   return db
-    .select({ id: soal.id, subtes: soal.subtesKode, topik: topik.nama, status: soal.status })
+    .select({
+      id: soal.id,
+      subtes: soal.subtesKode,
+      // Soal SKB tidak punya topik: tampilkan nama jabatannya.
+      topik: sql<string | null>`coalesce(${topik.nama}, ${jabatan.nama})`,
+      status: soal.status,
+    })
     .from(soal)
     .leftJoin(topik, eq(topik.id, soal.topikId))
+    .leftJoin(jabatan, eq(jabatan.id, soal.jabatanId))
     .where(and(ne(soal.status, "ditolak"), tanpaVersiSederhana))
     .orderBy(asc(soal.id))
     .limit(100);

@@ -170,7 +170,7 @@ Target R1: ≥ 500 soal terverifikasi.
 - User story: semua R1
 - Kriteria penerimaan:
   - [x] Repo GitHub + Vercel + Neon `staging` + peran DB; env Preview diset di Vercel (staging jalan dan dicek admin, 19 Des)
-  - [ ] Neon `main` (produksi): `peran.sql`, migrasi, hak akses, seed; env Production di Vercel
+  - [x] Neon `production`: peran, `peran.sql`, migrasi, hak akses, seed, impor, admin; env Production di Vercel (pemilik, 23 Des)
   - [x] Skill `review-standar-website` dijalankan; temuan kritis diperbaiki (`docs/REVIEW-R1.md`)
   - [ ] UAT admin di staging (ponsel + laptop); ≥ 500 soal terverifikasi
   - [ ] Checklist Fase 6 (HTTPS, header, privasi, backup, rollback); deploy produksi setelah persetujuan eksplisit
@@ -234,7 +234,7 @@ Target R1: ≥ 500 soal terverifikasi.
 - Kriteria penerimaan:
   - [x] Skill `review-standar-website` dijalankan untuk T-16 … T-21; tidak ada temuan Kritis/Tinggi (`docs/REVIEW-R2.md`)
   - [ ] Konten belajar: materi + kartu disetujui untuk topik resmi; soal figural ditinjau
-  - [ ] UAT fitur R2 di staging (ponsel + laptop)
+  - [x] UAT fitur oleh pemilik; dinyatakan sesuai (23 Des)
   - [ ] Deploy produksi setelah persetujuan eksplisit (bergantung pada T-15)
 - Catatan: R2 tidak menambah migrasi DB. Perbaikan CI e2e (image Playwright) ada di branch `fix/ci-e2e-kontainer`. Daftar UAT R2 di `docs/RILIS.md`.
 
@@ -242,10 +242,11 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-23: Jabatan & konten SKB
 
-- Status: todo · User story: US-16
+- Status: review · User story: US-16
 - Kriteria penerimaan:
-  - [ ] `content/skb/<jabatan>/jabatan.json` untuk Guru, Pranata Komputer AP, Analis SDM Aparatur AP
-  - [ ] Perintah `/buat-soal-skb`; validasi + impor; tinjauan memakai antrean yang sama (filter jabatan)
+  - [x] `content/skb/<jabatan>/jabatan.json` untuk Guru, Pranata Komputer AP, Analis SDM Aparatur AP
+  - [x] Perintah `/buat-soal-skb`; validasi + impor; tinjauan memakai antrean yang sama (filter jabatan)
+- Catatan: kompetensi tiap jabatan diambil dari daftar materi pokok SKB BKN (Surat B/1625/M.SM.01.00/2021, Lampiran I) dan peraturan JF terkait (PermenPANRB 21/2024 Guru, 32/2020 Pranata Komputer, 37/2020 Analis SDM Aparatur); uraiannya ditulis sendiri. Ketiganya tidak dominan hitungan, jadi 100 soal/90 menit (Kepmen Lampiran I huruf G). Validator mewajibkan `content/skb/<slug>/jabatan.json` dan soal SKB hanya di `content/skb/<jabatan>/soal/`. `/admin/jabatan`: stok soal per jabatan, tautan antrean tinjau per jabatan, setujui jabatan (audit `jabatan.setujui`; impor tidak menurunkan status). Batch contoh 10 soal per jabatan (`perlu_ditinjau`, belum melalui `/periksa-soal`). `/periksa-soal` kini menerima folder `content/skb/`. Soal SKB tidak muncul di latihan/peta cakupan SKD; latihan dan simulasi SKB menyusul di T-24.
 
 ## T-24: Latihan & simulasi SKB
 

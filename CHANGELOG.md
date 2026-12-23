@@ -6,6 +6,8 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 
 ### Ditambahkan
 
+- T-23: jabatan SKB (Guru, Pranata Komputer, dan Analis SDM Aparatur Ahli Pertama) di `content/skb/` beserta kompetensi dan sumber publiknya; perintah `/buat-soal-skb`; validator memeriksa lokasi berkas jabatan dan soal SKB; `/admin/jabatan` (stok soal per jabatan, setujui jabatan) dan filter Jabatan di antrean tinjau; 30 soal SKB contoh.
+
 - T-22: laporan review R2 (`docs/REVIEW-R2.md`, tanpa temuan Kritis/Tinggi) dan daftar UAT R2 di `docs/RILIS.md`.
 
 - T-21: `/admin/kisi-kisi` (laporan konten belum lengkap per topik, soal tanpa versi sederhana, setujui/ubah nama subtopik turunan) dan `/admin/pengaturan` (ubah komposisi, durasi, bobot, ambang batas, dan campuran kesulitan beserta rujukan peraturan; tercatat di log audit).

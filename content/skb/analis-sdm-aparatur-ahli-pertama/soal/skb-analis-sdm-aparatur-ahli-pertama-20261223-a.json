@@ -1,0 +1,439 @@
+{
+  "batch": "skb-analis-sdm-aparatur-ahli-pertama-20261223-a",
+  "dibuat": {
+    "alat": "claude-code",
+    "model": "claude-opus-5-5",
+    "tanggal": "2026-12-23"
+  },
+  "acuan": "Kepmen PANRB 674/2026, Lampiran I huruf G; kompetensi dari content/skb/analis-sdm-aparatur-ahli-pertama/jabatan.json",
+  "soal": [
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-a-01",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Dalam manajemen ASN, sistem merit adalah kebijakan dan manajemen ASN yang didasarkan pada ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "masa kerja dan usia pegawai"
+        },
+        {
+          "k": "B",
+          "teks": "kualifikasi, kompetensi, dan kinerja secara adil dan wajar tanpa diskriminasi"
+        },
+        {
+          "k": "C",
+          "teks": "kedekatan pegawai dengan pimpinan unit kerja"
+        },
+        {
+          "k": "D",
+          "teks": "jumlah anggaran yang tersedia di instansi"
+        },
+        {
+          "k": "E",
+          "teks": "asal daerah pegawai agar sebaran merata"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Sistem merit menempatkan, mengembangkan, dan mempromosikan pegawai berdasarkan kualifikasi, kompetensi, dan kinerja, secara adil dan tanpa membedakan latar belakang seperti politik, ras, agama, asal usul, jenis kelamin, atau kondisi disabilitas.",
+          "A, C, dan E bertentangan dengan prinsip merit karena tidak berbasis kemampuan dan kinerja.",
+          "D adalah kendala pelaksanaan, bukan dasar sistem merit.",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": "Merit = kualifikasi + kompetensi + kinerja, adil dan tanpa diskriminasi.",
+        "trik": "Opsi yang menyebut kedekatan, asal daerah, atau senioritas semata hampir pasti salah untuk soal merit."
+      },
+      "versiSederhana": "Sistem merit artinya pegawai dinilai dari kemampuan dan hasil kerjanya, bukan dari kenalan atau asal-usulnya."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-a-02",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Dalam standar kompetensi jabatan ASN, kompetensi dikelompokkan menjadi ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "kognitif, afektif, dan psikomotor"
+        },
+        {
+          "k": "B",
+          "teks": "kepemimpinan, keuangan, dan komunikasi"
+        },
+        {
+          "k": "C",
+          "teks": "dasar, lanjutan, dan ahli"
+        },
+        {
+          "k": "D",
+          "teks": "teknis, manajerial, dan sosial kultural"
+        },
+        {
+          "k": "E",
+          "teks": "akademik, nonakademik, dan pengalaman kerja"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Standar kompetensi jabatan ASN memuat tiga kelompok kompetensi: teknis (sesuai bidang tugas jabatan), manajerial (mengelola diri, tim, dan unit), serta sosial kultural (bekerja dalam masyarakat yang majemuk).",
+          "A adalah ranah taksonomi belajar, bukan pengelompokan kompetensi jabatan ASN.",
+          "B, C, dan E tidak sesuai dengan standar kompetensi jabatan ASN.",
+          "Jadi jawaban yang tepat adalah D."
+        ],
+        "rumusCepat": "Kompetensi jabatan ASN: Teknis – Manajerial – Sosial kultural.",
+        "trik": "Ingat singkatan \"TMS\"."
+      },
+      "versiSederhana": "Kompetensi ASN dibagi tiga: kemampuan teknis bidang kerja, kemampuan mengelola, dan kemampuan bergaul di masyarakat yang beragam."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-a-03",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "mudah",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Pendekatan human capital dalam pengelolaan SDM memandang pegawai sebagai ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "aset yang nilainya dapat ditingkatkan melalui investasi dalam pengembangan"
+        },
+        {
+          "k": "B",
+          "teks": "beban biaya yang harus ditekan serendah mungkin"
+        },
+        {
+          "k": "C",
+          "teks": "faktor produksi yang mudah digantikan teknologi"
+        },
+        {
+          "k": "D",
+          "teks": "pelaksana perintah yang tidak perlu dilibatkan dalam keputusan"
+        },
+        {
+          "k": "E",
+          "teks": "sumber daya yang nilainya tetap sepanjang masa kerja"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Human capital memandang pengetahuan, keterampilan, dan pengalaman pegawai sebagai modal organisasi. Investasi seperti pelatihan, penugasan, dan pembinaan karier meningkatkan nilainya.",
+          "B, C, D, dan E mencerminkan pandangan lama yang menganggap pegawai sebagai biaya atau alat yang nilainya tidak berkembang.",
+          "Jadi jawaban yang tepat adalah A."
+        ],
+        "rumusCepat": "Human capital: pegawai = aset → pengembangan = investasi.",
+        "trik": "Cari kata \"aset\" dan \"investasi\"."
+      },
+      "versiSederhana": "Pegawai dianggap modal berharga yang makin bernilai bila terus dikembangkan."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-a-04",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Sebuah dinas ingin menentukan jumlah pegawai yang benar-benar dibutuhkan untuk setiap jabatan di unit pelayanannya. Dasar penghitungan yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "jumlah pelamar pada seleksi tahun sebelumnya"
+        },
+        {
+          "k": "B",
+          "teks": "rata-rata jumlah pegawai di dinas sejenis di daerah lain"
+        },
+        {
+          "k": "C",
+          "teks": "analisis jabatan dan analisis beban kerja"
+        },
+        {
+          "k": "D",
+          "teks": "permintaan tertulis dari setiap kepala seksi"
+        },
+        {
+          "k": "E",
+          "teks": "jumlah ruang kerja yang tersedia di kantor"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Kebutuhan pegawai dihitung dari uraian tugas jabatan (analisis jabatan) dan volume serta waktu penyelesaian pekerjaan (analisis beban kerja).",
+          "A dan E tidak berkaitan dengan beban pekerjaan.",
+          "B bisa menjadi pembanding, tetapi kondisi tiap instansi berbeda.",
+          "D bersifat subjektif bila tidak didukung data beban kerja.",
+          "Jadi jawaban yang tepat adalah C."
+        ],
+        "rumusCepat": "Kebutuhan pegawai ≈ total beban kerja jabatan ÷ waktu kerja efektif satu pegawai.",
+        "trik": "Untuk soal penyusunan kebutuhan pegawai, jawaban yang berbasis data hampir selalu memuat analisis jabatan dan beban kerja."
+      },
+      "versiSederhana": "Jumlah pegawai yang dibutuhkan dihitung dari banyaknya pekerjaan dan uraian tugas tiap jabatan."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-a-05",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Hasil penilaian kompetensi menunjukkan seorang pegawai berada pada level 2 untuk kompetensi \"pengambilan keputusan\", sedangkan jabatannya mensyaratkan level 3. Tindak lanjut yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "memindahkan pegawai ke jabatan lain tanpa analisis lebih lanjut"
+        },
+        {
+          "k": "B",
+          "teks": "mengabaikan hasil penilaian karena kinerjanya selama ini cukup baik"
+        },
+        {
+          "k": "C",
+          "teks": "memberikan teguran tertulis karena kompetensinya belum memenuhi syarat"
+        },
+        {
+          "k": "D",
+          "teks": "menunggu penilaian ulang tahun depan untuk melihat perkembangan"
+        },
+        {
+          "k": "E",
+          "teks": "menyusun rencana pengembangan sesuai kesenjangan, misalnya pelatihan, coaching, dan penugasan yang menantang"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Manajemen SDM berbasis kompetensi memakai kesenjangan antara kompetensi dimiliki dan dipersyaratkan sebagai dasar pengembangan pegawai.",
+          "E menutup kesenjangan dengan bentuk pengembangan yang sesuai.",
+          "A dan C bersifat reaktif dan tidak berbasis pengembangan.",
+          "B dan D membiarkan kesenjangan tanpa tindakan.",
+          "Jadi jawaban yang tepat adalah E."
+        ],
+        "rumusCepat": "Kesenjangan kompetensi → rencana pengembangan (pelatihan, coaching, mentoring, penugasan) → evaluasi.",
+        "trik": "Jawaban terbaik untuk kesenjangan kompetensi adalah pengembangan, bukan sanksi atau menunggu."
+      },
+      "versiSederhana": "Kalau kemampuan pegawai belum sesuai kebutuhan jabatan, ia dibantu berkembang lewat pelatihan dan bimbingan."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-a-06",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Dalam pemetaan talenta dengan kotak sembilan (nine box), pegawai yang berkinerja tinggi dan berpotensi tinggi sebaiknya ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "dibiarkan di posisinya agar kinerja unit tetap stabil"
+        },
+        {
+          "k": "B",
+          "teks": "dimasukkan ke kelompok rencana suksesi dan diberi program pengembangan percepatan"
+        },
+        {
+          "k": "C",
+          "teks": "diberi pembinaan kinerja karena berisiko meninggalkan organisasi"
+        },
+        {
+          "k": "D",
+          "teks": "dipindahkan ke unit yang kinerjanya rendah sebagai hukuman bagi unit tersebut"
+        },
+        {
+          "k": "E",
+          "teks": "diprioritaskan untuk pelatihan dasar jabatan"
+        }
+      ],
+      "kunci": "B",
+      "pembahasan": {
+        "langkah": [
+          "Kotak sembilan memetakan pegawai berdasarkan kinerja dan potensi. Pegawai pada kotak kinerja tinggi–potensi tinggi adalah kandidat utama suksesi yang perlu dikembangkan dan dipertahankan.",
+          "A menyia-nyiakan potensi.",
+          "C cocok untuk pegawai berkinerja rendah, bukan kelompok ini.",
+          "D tidak berdasar dan tidak berorientasi pengembangan.",
+          "E tidak sesuai karena pegawai ini sudah jauh melampaui kebutuhan pelatihan dasar.",
+          "Jadi jawaban yang tepat adalah B."
+        ],
+        "rumusCepat": "Kinerja tinggi + potensi tinggi → talent pool suksesi + pengembangan percepatan + retensi.",
+        "trik": "Ingat dua sumbu kotak sembilan: kinerja (saat ini) dan potensi (masa depan)."
+      },
+      "versiSederhana": "Pegawai yang hasil kerjanya bagus dan berpotensi besar disiapkan untuk menjadi calon pemimpin."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-a-07",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Ciri utama manajemen SDM strategik di instansi pemerintah adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "berfokus pada urusan administrasi kepegawaian sehari-hari"
+        },
+        {
+          "k": "B",
+          "teks": "dijalankan terpisah dari perencanaan organisasi agar lebih netral"
+        },
+        {
+          "k": "C",
+          "teks": "mengutamakan penghematan belanja pegawai di atas segalanya"
+        },
+        {
+          "k": "D",
+          "teks": "kebijakan dan program SDM diselaraskan dengan visi, misi, dan sasaran strategis organisasi"
+        },
+        {
+          "k": "E",
+          "teks": "hanya melibatkan unit kepegawaian tanpa peran pimpinan"
+        }
+      ],
+      "kunci": "D",
+      "pembahasan": {
+        "langkah": [
+          "Manajemen SDM strategik memastikan perencanaan pegawai, pengembangan, kinerja, dan karier mendukung pencapaian sasaran strategis organisasi.",
+          "A adalah fungsi administratif, bukan strategik.",
+          "B dan E justru memutus keterkaitan dengan strategi organisasi.",
+          "C bisa menjadi pertimbangan, tetapi bukan ciri utama.",
+          "Jadi jawaban yang tepat adalah D."
+        ],
+        "rumusCepat": "SDM strategik = keselarasan kebijakan SDM dengan strategi organisasi.",
+        "trik": "Kata kunci \"strategik\" adalah \"selaras dengan visi, misi, dan sasaran\"."
+      },
+      "versiSederhana": "Pengelolaan pegawai yang strategis berarti semua program kepegawaian diarahkan untuk mendukung tujuan besar organisasi."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-a-08",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sedang",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Hasil analisis kelembagaan menemukan dua bidang di sebuah dinas menjalankan fungsi yang hampir sama sehingga sering terjadi duplikasi pekerjaan. Rekomendasi yang paling tepat adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "mengkaji ulang dan menata pembagian fungsi kedua bidang agar tidak tumpang tindih, termasuk kemungkinan penggabungan"
+        },
+        {
+          "k": "B",
+          "teks": "menambah pegawai di kedua bidang agar beban kerja terbagi"
+        },
+        {
+          "k": "C",
+          "teks": "membiarkan keduanya bersaing agar kinerja meningkat"
+        },
+        {
+          "k": "D",
+          "teks": "meminta kedua bidang membuat laporan terpisah setiap minggu"
+        },
+        {
+          "k": "E",
+          "teks": "memindahkan kepala kedua bidang tanpa mengubah fungsinya"
+        }
+      ],
+      "kunci": "A",
+      "pembahasan": {
+        "langkah": [
+          "Tumpang tindih fungsi adalah masalah desain organisasi. Penyelesaiannya adalah penataan ulang pembagian tugas dan fungsi agar jelas, efektif, dan efisien.",
+          "B menambah biaya tanpa menyelesaikan duplikasi.",
+          "C dan D membiarkan inefisiensi berlanjut.",
+          "E mengganti orang, bukan memperbaiki desain fungsi.",
+          "Jadi jawaban yang tepat adalah A."
+        ],
+        "rumusCepat": "Masalah struktur (tumpang tindih fungsi) diselesaikan dengan penataan struktur, bukan menambah orang.",
+        "trik": "Bedakan masalah desain organisasi dari masalah individu; pilih solusi yang menyasar penyebabnya."
+      },
+      "versiSederhana": "Kalau dua bidang mengerjakan hal yang sama, pembagian tugasnya diatur ulang supaya tidak dobel."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-a-09",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Layanan izin di sebuah instansi memerlukan 12 langkah, tiga di antaranya berupa paraf berulang dari pejabat yang sama, sehingga waktu layanan rata-rata mencapai 20 hari. Langkah analis yang paling tepat untuk memperbaiki tata laksana adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "menambah petugas loket agar antrean pemohon lebih pendek"
+        },
+        {
+          "k": "B",
+          "teks": "membuat surat edaran agar pejabat mempercepat paraf"
+        },
+        {
+          "k": "C",
+          "teks": "memetakan proses bisnis, menghapus langkah yang tidak bernilai tambah, menetapkan SOP baru, dan mengukur waktu layanan sesudahnya"
+        },
+        {
+          "k": "D",
+          "teks": "memindahkan layanan ke aplikasi daring tanpa mengubah alur langkahnya"
+        },
+        {
+          "k": "E",
+          "teks": "menaikkan tunjangan pegawai layanan agar lebih termotivasi"
+        }
+      ],
+      "kunci": "C",
+      "pembahasan": {
+        "langkah": [
+          "Perbaikan tata laksana dimulai dari pemetaan proses bisnis untuk menemukan langkah yang berulang atau tidak bernilai tambah, lalu menyederhanakannya, membakukannya dalam SOP, dan mengukur hasilnya.",
+          "A dan E tidak menyentuh penyebab utama, yaitu alur yang berbelit.",
+          "B bersifat imbauan dan tidak menghapus langkah berulang.",
+          "D memindahkan alur yang buruk ke aplikasi, sehingga masalahnya tetap ada.",
+          "Jadi jawaban yang tepat adalah C."
+        ],
+        "rumusCepat": "Perbaikan proses: petakan → hapus pemborosan → bakukan (SOP) → ukur → perbaiki terus.",
+        "trik": "Digitalisasi tanpa penyederhanaan proses bukan jawaban terbaik."
+      },
+      "versiSederhana": "Gambar dulu alur layanannya, buang langkah yang tidak perlu, lalu buat aturan kerja baru dan ukur hasilnya."
+    },
+    {
+      "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-a-10",
+      "subtes": "SKB",
+      "jabatan": "analis-sdm-aparatur-ahli-pertama",
+      "kesulitan": "sulit",
+      "tipe": "pilihan_tunggal",
+      "pertanyaan": "Di sebuah unit, atasan hanya memberi nilai kinerja kepada pegawai di akhir tahun tanpa pernah membahas target atau memberi umpan balik sebelumnya. Perbaikan yang paling sesuai dengan prinsip manajemen kinerja adalah ...",
+      "opsi": [
+        {
+          "k": "A",
+          "teks": "memperketat sanksi bagi pegawai yang nilainya rendah di akhir tahun"
+        },
+        {
+          "k": "B",
+          "teks": "menyamakan nilai seluruh pegawai agar tidak terjadi kecemburuan"
+        },
+        {
+          "k": "C",
+          "teks": "mengganti penilaian atasan dengan penilaian oleh rekan kerja saja"
+        },
+        {
+          "k": "D",
+          "teks": "menambah jumlah indikator penilaian akhir tahun"
+        },
+        {
+          "k": "E",
+          "teks": "menetapkan ekspektasi kinerja bersama di awal, melakukan dialog dan umpan balik berkala, lalu menilai berdasarkan bukti kinerja"
+        }
+      ],
+      "kunci": "E",
+      "pembahasan": {
+        "langkah": [
+          "Manajemen kinerja adalah siklus: perencanaan ekspektasi, pemantauan dan dialog berkala, lalu penilaian berbasis bukti serta tindak lanjut pengembangan.",
+          "E memperbaiki inti masalah, yaitu tidak adanya penetapan target dan umpan balik selama tahun berjalan.",
+          "A dan D hanya memperberat penilaian akhir tanpa memperbaiki proses.",
+          "B menghapus diferensiasi kinerja.",
+          "C mengubah penilai tanpa menyelesaikan ketiadaan dialog kinerja.",
+          "Jadi jawaban yang tepat adalah E."
+        ],
+        "rumusCepat": "Siklus kinerja: rencanakan → pantau dan dialog → nilai → tindak lanjuti.",
+        "trik": "Pilih opsi yang memuat penetapan ekspektasi di awal dan umpan balik berkala."
+      },
+      "versiSederhana": "Atasan dan pegawai perlu sepakat target sejak awal, lalu rutin membicarakan perkembangan, baru dinilai di akhir."
+    }
+  ]
+}

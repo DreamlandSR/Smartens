@@ -25,8 +25,9 @@ async function main() {
     await migrate(db as never, { migrationsFolder: path.join(process.cwd(), "src/db/migrations") });
     const { kisiKisi, seleksi } = await muatKontenDasar();
     await seedDasar(db, kisiKisi, seleksi);
-    // Batch percobaan dari content/ sebagai data tinjauan (+ batch figural, lihat di bawah).
-    const berkas = await bacaKontenUji({ figural: true });
+    // Batch percobaan dari content/ sebagai data tinjauan (+ batch figural, lihat di bawah,
+    // + 3 jabatan SKB dengan 10 soal contoh masing-masing untuk /admin/jabatan).
+    const berkas = await bacaKontenUji({ figural: true, skb: true });
     const laporan = validasiKonten({ kisiKisi, ...berkas });
     await imporKonten(db, {
       kisiKisi,

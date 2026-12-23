@@ -6,6 +6,7 @@ const MENU = [
   { href: "/admin/tinjau", label: "Tinjau soal" },
   { href: "/admin/materi", label: "Materi" },
   { href: "/admin/kisi-kisi", label: "Kisi-kisi" },
+  { href: "/admin/jabatan", label: "Jabatan" },
   { href: "/admin/laporan", label: "Laporan" },
   { href: "/admin/impor", label: "Impor" },
   { href: "/admin/undangan", label: "Undangan" },
