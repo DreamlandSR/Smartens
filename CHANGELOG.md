@@ -6,6 +6,8 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/id-ID/1.1.0/).
 
 ### Ditambahkan
 
+- T-25: laporan review R3 (`docs/REVIEW-R3.md`, tanpa temuan Kritis/Tinggi) dan daftar UAT R3 di `docs/RILIS.md`.
+
 - Konten SKB putaran 1: 270 soal orisinal baru (90 per jabatan, batch b–d) sehingga Guru, Pranata Komputer, dan Analis SDM Aparatur Ahli Pertama masing-masing memiliki 100 soal; status awal `perlu_ditinjau`, belum melalui `/periksa-soal`. Data uji SKB tetap memakai batch a saja.
 
 - T-24: latihan dan simulasi SKB per jabatan — `/skb` (pilih jabatan sasaran), `/skb/[jabatan]` (kompetensi, latihan, simulasi SKB 80/100 soal, 90 menit atau 120 diperpanjang, benar 5, layar CAT yang sama), `/skb/[jabatan]/latihan`; menu SKB, saran SKB di beranda, nama jabatan di riwayat dan hasil simulasi.

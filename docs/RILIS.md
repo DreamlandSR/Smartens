@@ -84,6 +84,20 @@ R2 tidak menambah migrasi DB. Sebelum UAT, impor konten terbaru ke staging
 - [ ] Peserta: `/beranda` streak bertambah setelah latihan; lencana "langkah pertama" muncul
 - [ ] Akun: unduh data berisi kartu, aktivitas harian, dan lencana
 
+### UAT R3 (SKB)
+
+R3 tidak menambah migrasi DB. Impor konten terbaru (`pnpm content:import`, termasuk `content/skb/`),
+lalu:
+
+- [ ] Admin: `/admin/jabatan` menampilkan 3 jabatan dengan stok soal; setujui minimal satu jabatan
+- [ ] Admin: `/admin/tinjau` dengan filter Jabatan; verifikasi soal sampai jabatan itu punya ≥ 100 soal terverifikasi
+- [ ] Peserta: `/skb` hanya menampilkan jabatan yang disetujui; "Jadikan sasaran" lalu "Hapus sasaran"; saran SKB muncul di beranda
+- [ ] Peserta: latihan SKB per jabatan (filter kesulitan, pembahasan setelah menjawab, laporkan soal)
+- [ ] Peserta: simulasi SKB (100 soal, 90 menit; coba juga opsi 120 menit) di layar CAT yang sama
+- [ ] Peserta: hasil SKB (skor benar 5, tanpa ambang batas, nama jabatan) dan riwayat di halaman jabatan
+- [ ] Akun: unduh data berisi jabatan sasaran
+- [ ] Tampilan 360 px dan mode gelap di halaman SKB
+
 ## 4. Produksi (setelah persetujuan)
 
 1. Cadangan: di Neon, buat branch **`cadangan-pra-rilis-<tanggal>`** dari `main` (salinan instan).

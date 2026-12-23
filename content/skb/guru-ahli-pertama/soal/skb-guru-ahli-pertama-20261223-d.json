@@ -47,7 +47,12 @@
         "rumusCepat": null,
         "trik": "Pilih langkah yang membangun keterhubungan sosial secara wajar."
       },
-      "versiSederhana": "Murid baru akan lebih cepat nyaman kalau punya teman yang menemani dan diajak bekerja bersama."
+      "versiSederhana": "Murid baru akan lebih cepat nyaman kalau punya teman yang menemani dan diajak bekerja bersama.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-02",
@@ -89,7 +94,12 @@
         "rumusCepat": "Bahasa pertama sebagai jembatan + dukungan visual.",
         "trik": "Pilih opsi yang memudahkan pemahaman tanpa mengucilkan."
       },
-      "versiSederhana": "Kalau murid belum lancar bahasa Indonesia, pakai kalimat sederhana, gambar, dan sedikit bahasa daerah agar mereka paham."
+      "versiSederhana": "Kalau murid belum lancar bahasa Indonesia, pakai kalimat sederhana, gambar, dan sedikit bahasa daerah agar mereka paham.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-03",
@@ -131,7 +141,12 @@
         "rumusCepat": "Diagnostik terbaik mengungkap cara berpikir.",
         "trik": "Cari opsi yang menghasilkan bukti langsung dari peserta didik."
       },
-      "versiSederhana": "Beri soal singkat dan minta murid menjelaskan caranya, supaya guru tahu apa yang sudah dan belum dipahami."
+      "versiSederhana": "Beri soal singkat dan minta murid menjelaskan caranya, supaya guru tahu apa yang sudah dan belum dipahami.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-04",
@@ -174,7 +189,12 @@
         "rumusCepat": "Pahami penyebab → sesuaikan cara, tujuan tetap.",
         "trik": "Adil = memberi kesempatan yang setara, bukan perlakuan yang sama persis."
       },
-      "versiSederhana": "Kalau murid sibuk membantu orang tua, guru bisa menyesuaikan tugas dan memberi waktu mengerjakannya di sekolah."
+      "versiSederhana": "Kalau murid sibuk membantu orang tua, guru bisa menyesuaikan tugas dan memberi waktu mengerjakannya di sekolah.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-05",
@@ -216,7 +236,12 @@
         "rumusCepat": null,
         "trik": "Penutup = rangkum + refleksi + jembatan ke materi berikutnya."
       },
-      "versiSederhana": "Di akhir pelajaran, ajak murid merangkum, merenungkan yang dipelajari, dan tahu materi berikutnya."
+      "versiSederhana": "Di akhir pelajaran, ajak murid merangkum, merenungkan yang dipelajari, dan tahu materi berikutnya.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-06",
@@ -258,7 +283,12 @@
         "rumusCepat": "Media efektif: sesuai tujuan, tersedia, dan terjangkau.",
         "trik": "Pilih media yang konkret dan dapat diakses semua peserta didik."
       },
-      "versiSederhana": "Tanpa proyektor pun bisa belajar: bawa tumbuhan asli dan buat kartu gambar sendiri."
+      "versiSederhana": "Tanpa proyektor pun bisa belajar: bawa tumbuhan asli dan buat kartu gambar sendiri.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-07",
@@ -300,7 +330,12 @@
         "rumusCepat": "Sikap dikembangkan lewat pengalaman dan pembiasaan.",
         "trik": "Untuk tujuan sikap, cari kegiatan yang mempraktikkan sikap itu."
       },
-      "versiSederhana": "Untuk belajar menghargai pendapat orang lain, murid perlu berlatih langsung dalam diskusi."
+      "versiSederhana": "Untuk belajar menghargai pendapat orang lain, murid perlu berlatih langsung dalam diskusi.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-08",
@@ -342,7 +377,12 @@
         "rumusCepat": "Tujuan baik: kata kerja terukur + konten spesifik + kondisi.",
         "trik": "Hindari kata kerja kabur seperti \"memahami\" dan \"menghayati\"."
       },
-      "versiSederhana": "Tujuan belajar sebaiknya menyebut dengan jelas apa yang bisa dilakukan murid dan bisa dicek."
+      "versiSederhana": "Tujuan belajar sebaiknya menyebut dengan jelas apa yang bisa dilakukan murid dan bisa dicek.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-09",
@@ -384,7 +424,12 @@
         "rumusCepat": null,
         "trik": "Kontekstual = terkait kehidupan nyata."
       },
-      "versiSederhana": "Belajar kontekstual artinya pelajaran dihubungkan dengan kehidupan sehari-hari murid."
+      "versiSederhana": "Belajar kontekstual artinya pelajaran dihubungkan dengan kehidupan sehari-hari murid.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-10",
@@ -426,7 +471,12 @@
         "rumusCepat": "Strategi pemahaman: contohkan → latih bersama → latih mandiri.",
         "trik": "Lancar membaca ≠ paham; latih strategi berpikir saat membaca."
       },
-      "versiSederhana": "Ajari murid cara bertanya pada diri sendiri saat membaca agar mereka bisa menemukan inti bacaan."
+      "versiSederhana": "Ajari murid cara bertanya pada diri sendiri saat membaca agar mereka bisa menemukan inti bacaan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-11",
@@ -468,7 +518,12 @@
         "rumusCepat": "Teknologi = alat untuk tujuan, bukan tujuan.",
         "trik": "Pilih penggunaan yang menghasilkan tindak lanjut pembelajaran."
       },
-      "versiSederhana": "Kuis daring berguna kalau hasilnya dipakai guru untuk tahu bagian mana yang belum dipahami murid."
+      "versiSederhana": "Kuis daring berguna kalau hasilnya dipakai guru untuk tahu bagian mana yang belum dipahami murid.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-12",
@@ -510,7 +565,12 @@
         "rumusCepat": "Inkuiri: hipotesis diuji, data yang memutuskan.",
         "trik": "Dalam inkuiri, kesalahan hipotesis adalah bahan belajar."
       },
-      "versiSederhana": "Biarkan murid mencoba dugaannya; saat hasilnya berbeda, bimbing mereka memahami kenapa."
+      "versiSederhana": "Biarkan murid mencoba dugaannya; saat hasilnya berbeda, bimbing mereka memahami kenapa.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-13",
@@ -552,7 +612,12 @@
         "rumusCepat": null,
         "trik": "Penilaian diri → refleksi dan kemandirian belajar."
       },
-      "versiSederhana": "Penilaian diri membantu murid melihat kemajuannya sendiri dan tahu apa yang perlu diperbaiki."
+      "versiSederhana": "Penilaian diri membantu murid melihat kemajuannya sendiri dan tahu apa yang perlu diperbaiki.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-14",
@@ -594,7 +659,12 @@
         "rumusCepat": "Kisi-kisi: tujuan × materi × level kognitif × jumlah soal.",
         "trik": "Soal yang baik berangkat dari kisi-kisi."
       },
-      "versiSederhana": "Sebelum membuat soal, guru membuat peta dulu: tujuan apa yang diuji, materinya apa, dan berapa soal."
+      "versiSederhana": "Sebelum membuat soal, guru membuat peta dulu: tujuan apa yang diuji, materinya apa, dan berapa soal.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-15",
@@ -636,7 +706,12 @@
         "rumusCepat": "Peer assessment: kriteria jelas + latihan umpan balik.",
         "trik": "Pilih opsi yang membuat penilaian objektif dan aman."
       },
-      "versiSederhana": "Murid bisa saling menilai dengan baik kalau punya kriteria yang jelas dan tahu cara memberi masukan yang sopan."
+      "versiSederhana": "Murid bisa saling menilai dengan baik kalau punya kriteria yang jelas dan tahu cara memberi masukan yang sopan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-16",
@@ -678,7 +753,12 @@
         "rumusCepat": "Laporan ke orang tua: bukti → kemajuan → kesulitan → rencana bersama.",
         "trik": "Hindari label dan perbandingan; tawarkan kerja sama."
       },
-      "versiSederhana": "Saat bertemu orang tua, tunjukkan hasil kerja anak, kemajuannya, kesulitannya, dan rencana membantu bersama."
+      "versiSederhana": "Saat bertemu orang tua, tunjukkan hasil kerja anak, kemajuannya, kesulitannya, dan rencana membantu bersama.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-17",
@@ -720,7 +800,12 @@
         "rumusCepat": null,
         "trik": "Berjenjang = tujuan sama, kerumitan berbeda."
       },
-      "versiSederhana": "Tugas berjenjang artinya semua murid belajar hal yang sama, tetapi tingkat kesulitan tugasnya disesuaikan."
+      "versiSederhana": "Tugas berjenjang artinya semua murid belajar hal yang sama, tetapi tingkat kesulitan tugasnya disesuaikan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-18",
@@ -762,7 +847,12 @@
         "rumusCepat": "Akomodasi: ubah akses, bukan tujuan.",
         "trik": "Pilih penyesuaian yang membuka akses belajar."
       },
-      "versiSederhana": "Murid yang penglihatannya kurang dibantu dengan tulisan lebih besar dan duduk dekat papan."
+      "versiSederhana": "Murid yang penglihatannya kurang dibantu dengan tulisan lebih besar dan duduk dekat papan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-19",
@@ -804,7 +894,12 @@
         "rumusCepat": null,
         "trik": "Pos-pos kegiatan berbeda → stasiun belajar."
       },
-      "versiSederhana": "Stasiun belajar adalah beberapa meja kegiatan berbeda yang bisa dikunjungi murid sesuai kebutuhannya."
+      "versiSederhana": "Stasiun belajar adalah beberapa meja kegiatan berbeda yang bisa dikunjungi murid sesuai kebutuhannya.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-20",
@@ -846,7 +941,12 @@
         "rumusCepat": "Pendalaman > penambahan jumlah.",
         "trik": "Tantangan berarti tingkat berpikir lebih tinggi, bukan jumlah lebih banyak."
       },
-      "versiSederhana": "Murid yang cepat selesai diberi tugas yang lebih dalam, misalnya menganalisis atau membuat sesuatu yang baru."
+      "versiSederhana": "Murid yang cepat selesai diberi tugas yang lebih dalam, misalnya menganalisis atau membuat sesuatu yang baru.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-21",
@@ -888,7 +988,12 @@
         "rumusCepat": null,
         "trik": "Tata letak mengikuti jenis kegiatan."
       },
-      "versiSederhana": "Untuk diskusi kelompok, susun meja berkelompok supaya murid bisa saling berhadapan."
+      "versiSederhana": "Untuk diskusi kelompok, susun meja berkelompok supaya murid bisa saling berhadapan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-22",
@@ -930,7 +1035,12 @@
         "rumusCepat": "Konflik: tenangkan → dengarkan kedua pihak → selesaikan bersama.",
         "trik": "Pilih opsi yang adil dan mendidik."
       },
-      "versiSederhana": "Kalau ada murid bertengkar, tenangkan dulu, dengarkan keduanya, lalu bantu mereka mencari jalan keluar."
+      "versiSederhana": "Kalau ada murid bertengkar, tenangkan dulu, dengarkan keduanya, lalu bantu mereka mencari jalan keluar.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-23",
@@ -972,7 +1082,12 @@
         "rumusCepat": null,
         "trik": "Keselamatan dulu: aturan → contoh → pengawasan."
       },
-      "versiSederhana": "Sebelum praktik di laboratorium, guru harus menjelaskan aturan keselamatan dan cara memakai alat."
+      "versiSederhana": "Sebelum praktik di laboratorium, guru harus menjelaskan aturan keselamatan dan cara memakai alat.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-24",
@@ -1014,7 +1129,12 @@
         "rumusCepat": "Inklusif: rancang akses sejak awal, libatkan setara.",
         "trik": "Pilih opsi yang melibatkan, bukan mengecualikan."
       },
-      "versiSederhana": "Atur permainan supaya murid pengguna kursi roda juga bisa ikut bermain bersama teman-temannya."
+      "versiSederhana": "Atur permainan supaya murid pengguna kursi roda juga bisa ikut bermain bersama teman-temannya.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-25",
@@ -1056,7 +1176,12 @@
         "rumusCepat": null,
         "trik": "Contoh + bukan contoh → ciri esensial konsep."
       },
-      "versiSederhana": "Dengan melihat contoh dan yang bukan contoh, murid bisa tahu ciri utama suatu konsep."
+      "versiSederhana": "Dengan melihat contoh dan yang bukan contoh, murid bisa tahu ciri utama suatu konsep.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-26",
@@ -1098,7 +1223,12 @@
         "rumusCepat": "Kurikulum spiral: konsep diulang dengan kedalaman meningkat.",
         "trik": "Pilih opsi yang memperhatikan kesinambungan antarjenjang."
       },
-      "versiSederhana": "Materi pecahan dipelajari bertahap dari kelas ke kelas, jadi guru harus memastikan dasarnya kuat untuk jenjang berikutnya."
+      "versiSederhana": "Materi pecahan dipelajari bertahap dari kelas ke kelas, jadi guru harus memastikan dasarnya kuat untuk jenjang berikutnya.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-27",
@@ -1140,7 +1270,12 @@
         "rumusCepat": null,
         "trik": "Kejujuran akademik dan sikap kritis lebih penting daripada gengsi."
       },
-      "versiSederhana": "Kalau buku ternyata salah, guru memeriksa, mengakuinya, dan menjelaskan yang benar."
+      "versiSederhana": "Kalau buku ternyata salah, guru memeriksa, mengakuinya, dan menjelaskan yang benar.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-28",
@@ -1181,7 +1316,12 @@
         "rumusCepat": null,
         "trik": "Data peserta didik: hanya untuk yang berhak dan seperlunya."
       },
-      "versiSederhana": "Nilai dan masalah pribadi murid tidak boleh disebar sembarangan, termasuk di grup percakapan."
+      "versiSederhana": "Nilai dan masalah pribadi murid tidak boleh disebar sembarangan, termasuk di grup percakapan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-29",
@@ -1223,7 +1363,12 @@
         "rumusCepat": "Pemberian terkait penilaian → tolak dengan santun.",
         "trik": "Integritas: tidak ada pemberian yang terkait dengan nilai."
       },
-      "versiSederhana": "Hadiah dari orang tua yang berharap nilai dibantu harus ditolak dengan sopan."
+      "versiSederhana": "Hadiah dari orang tua yang berharap nilai dibantu harus ditolak dengan sopan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-d-30",
@@ -1265,7 +1410,12 @@
         "rumusCepat": "Praktik baik: langkah + bukti + kendala → dibagikan.",
         "trik": "Pilih cara berbagi yang dapat diuji dan disesuaikan orang lain."
       },
-      "versiSederhana": "Kalau berhasil dengan cara baru, catat langkah dan hasilnya, lalu bagikan ke sesama guru."
+      "versiSederhana": "Kalau berhasil dengan cara baru, catat langkah dan hasilnya, lalu bagikan ke sesama guru.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-23"
+      }
     }
   ]
 }

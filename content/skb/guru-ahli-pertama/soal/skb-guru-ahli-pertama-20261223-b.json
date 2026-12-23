@@ -47,7 +47,12 @@
         "rumusCepat": "Urutan konkret → gambar → simbol.",
         "trik": "Untuk anak kelas awal, pilih opsi yang menyebut benda nyata atau pengalaman langsung."
       },
-      "versiSederhana": "Anak kecil lebih cepat paham kalau bisa melihat dan memegang bendanya dulu, baru kemudian belajar lambangnya."
+      "versiSederhana": "Anak kecil lebih cepat paham kalau bisa melihat dan memegang bendanya dulu, baru kemudian belajar lambangnya.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-02",
@@ -89,7 +94,12 @@
         "rumusCepat": "Kenali peserta didik dari sumber langsung: amati, tanya, dengarkan.",
         "trik": "Hindari opsi yang berisi label atau data latar belakang keluarga yang tidak relevan."
       },
-      "versiSederhana": "Cara terbaik mengenal murid adalah bertanya, mengamati, dan mengobrol langsung dengan mereka."
+      "versiSederhana": "Cara terbaik mengenal murid adalah bertanya, mengamati, dan mengobrol langsung dengan mereka.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-03",
@@ -132,7 +142,12 @@
         "rumusCepat": "Perubahan perilaku → pahami penyebab (bicara empatik) → rujuk bila perlu.",
         "trik": "Langkah pertama yang baik biasanya mendengarkan, bukan menghukum."
       },
-      "versiSederhana": "Kalau murid tiba-tiba berubah, ajak bicara baik-baik dulu untuk tahu masalahnya."
+      "versiSederhana": "Kalau murid tiba-tiba berubah, ajak bicara baik-baik dulu untuk tahu masalahnya.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-04",
@@ -174,7 +189,12 @@
         "rumusCepat": "Beragam cara penyajian + pantau pemahaman, bukan label tetap.",
         "trik": "Waspadai opsi yang memberi label permanen pada peserta didik."
       },
-      "versiSederhana": "Murid belajar dengan cara berbeda-beda, jadi guru sebaiknya menjelaskan dengan beberapa cara dan terus mengecek siapa yang sudah paham."
+      "versiSederhana": "Murid belajar dengan cara berbeda-beda, jadi guru sebaiknya menjelaskan dengan beberapa cara dan terus mengecek siapa yang sudah paham.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-05",
@@ -215,7 +235,12 @@
         "rumusCepat": "Tujuan → asesmen → kegiatan (keselarasan konstruktif).",
         "trik": "Dalam soal perancangan, \"tujuan\" hampir selalu menjadi titik awal."
       },
-      "versiSederhana": "Guru harus tahu dulu murid diharapkan bisa apa; dari situ baru dipilih kegiatan dan cara menilainya."
+      "versiSederhana": "Guru harus tahu dulu murid diharapkan bisa apa; dari situ baru dipilih kegiatan dan cara menilainya.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-06",
@@ -257,7 +282,12 @@
         "rumusCepat": "Formatif = sepanjang proses, untuk menyesuaikan pembelajaran.",
         "trik": "Formatif tersebar di tengah proses, bukan di awal atau akhir saja."
       },
-      "versiSederhana": "Guru sebaiknya mengecek pemahaman murid beberapa kali selama pelajaran, supaya bisa langsung menyesuaikan cara mengajar."
+      "versiSederhana": "Guru sebaiknya mengecek pemahaman murid beberapa kali selama pelajaran, supaya bisa langsung menyesuaikan cara mengajar.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-07",
@@ -299,7 +329,12 @@
         "rumusCepat": "Media dipilih berdasarkan tujuan dan karakteristik peserta didik.",
         "trik": "Opsi yang menyebut \"tujuan\" dan \"peserta didik\" sekaligus biasanya paling tepat."
       },
-      "versiSederhana": "Video dipilih karena cocok dengan materi dan murid, bukan karena terkenal atau keren."
+      "versiSederhana": "Video dipilih karena cocok dengan materi dan murid, bukan karena terkenal atau keren.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-08",
@@ -341,7 +376,12 @@
         "rumusCepat": "Pengetahuan awal → contoh → terbimbing → mandiri → refleksi.",
         "trik": "Cari urutan dengan bantuan guru yang berkurang bertahap."
       },
-      "versiSederhana": "Mulai dari yang sudah diketahui murid, beri contoh, latih bersama, lalu biarkan mereka mencoba sendiri."
+      "versiSederhana": "Mulai dari yang sudah diketahui murid, beri contoh, latih bersama, lalu biarkan mereka mencoba sendiri.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-09",
@@ -383,7 +423,12 @@
         "rumusCepat": "Berpusat pada peserta didik: peserta didik aktif, guru memfasilitasi.",
         "trik": "Kata \"fasilitator\" dan \"membimbing\" menjadi penanda jawaban."
       },
-      "versiSederhana": "Guru tidak sekadar ceramah, tetapi menyiapkan kegiatan dan membantu murid menemukan pemahamannya sendiri."
+      "versiSederhana": "Guru tidak sekadar ceramah, tetapi menyiapkan kegiatan dan membantu murid menemukan pemahamannya sendiri.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-10",
@@ -426,7 +471,12 @@
         "rumusCepat": "Kerja kelompok efektif = peran jelas + tanggung jawab individu.",
         "trik": "Pilih opsi yang membuat setiap anggota punya peran dan dinilai."
       },
-      "versiSederhana": "Supaya semua ikut bekerja, beri setiap anggota tugas sendiri dan nilai juga kerja masing-masing."
+      "versiSederhana": "Supaya semua ikut bekerja, beri setiap anggota tugas sendiri dan nilai juga kerja masing-masing.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-11",
@@ -468,7 +518,12 @@
         "rumusCepat": "Berpikir tingkat tinggi: menganalisis, mengevaluasi, mencipta; penanda: \"mengapa\", \"bagaimana jika\".",
         "trik": "Cari pertanyaan yang meminta alasan atau prediksi, bukan sekadar menyebutkan."
       },
-      "versiSederhana": "Pertanyaan yang bagus membuat murid berpikir dan menjelaskan alasannya, bukan hanya mengingat."
+      "versiSederhana": "Pertanyaan yang bagus membuat murid berpikir dan menjelaskan alasannya, bukan hanya mengingat.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-12",
@@ -510,7 +565,12 @@
         "rumusCepat": "Data tak sesuai → telusuri penyebab, jangan diubah.",
         "trik": "Pilih tanggapan yang menjaga kejujuran data dan mengajak berpikir."
       },
-      "versiSederhana": "Kalau hasil praktik beda dari buku, cari tahu bersama kenapa bisa beda; jangan mengubah datanya."
+      "versiSederhana": "Kalau hasil praktik beda dari buku, cari tahu bersama kenapa bisa beda; jangan mengubah datanya.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-13",
@@ -552,7 +612,12 @@
         "rumusCepat": "Diagnostik: awal. Formatif: selama proses. Sumatif: akhir.",
         "trik": "Kata \"akhir\" dan \"ketercapaian\" menandai sumatif."
       },
-      "versiSederhana": "Asesmen sumatif itu penilaian di akhir untuk melihat apakah murid sudah mencapai tujuan belajar."
+      "versiSederhana": "Asesmen sumatif itu penilaian di akhir untuk melihat apakah murid sudah mencapai tujuan belajar.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-14",
@@ -593,7 +658,12 @@
         "rumusCepat": "Umpan balik efektif: spesifik, berkaitan dengan tujuan, dan bisa ditindaklanjuti.",
         "trik": "Pilih umpan balik yang menyebut bagian karya dan langkah perbaikan."
       },
-      "versiSederhana": "Komentar yang baik memberi tahu murid apa yang sudah bagus dan apa yang harus diperbaiki secara jelas."
+      "versiSederhana": "Komentar yang baik memberi tahu murid apa yang sudah bagus dan apa yang harus diperbaiki secara jelas.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-15",
@@ -635,7 +705,12 @@
         "rumusCepat": "Keterampilan → unjuk kerja → rubrik.",
         "trik": "Untuk menilai keterampilan, cari instrumen pengamatan berkriteria."
       },
-      "versiSederhana": "Untuk menilai cara murid presentasi, guru perlu daftar kriteria yang jelas, bukan soal tertulis."
+      "versiSederhana": "Untuk menilai cara murid presentasi, guru perlu daftar kriteria yang jelas, bukan soal tertulis.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-16",
@@ -677,7 +752,12 @@
         "rumusCepat": "Analisis butir: banyak gagal di satu butir → periksa butirnya dulu.",
         "trik": "Data yang janggal pada satu soal mengarah pada kualitas soal, bukan pada peserta didik."
       },
-      "versiSederhana": "Kalau hampir semua murid salah di satu soal saja, mungkin soalnya yang bermasalah; cek dulu soalnya."
+      "versiSederhana": "Kalau hampir semua murid salah di satu soal saja, mungkin soalnya yang bermasalah; cek dulu soalnya.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-17",
@@ -719,7 +799,12 @@
         "rumusCepat": "Diferensiasi: konten, proses, produk, lingkungan belajar.",
         "trik": "Ingat empat unsur yang bisa didiferensiasi."
       },
-      "versiSederhana": "Guru bisa menyesuaikan materi, cara belajar, bentuk tugas, dan suasana kelas sesuai kebutuhan murid."
+      "versiSederhana": "Guru bisa menyesuaikan materi, cara belajar, bentuk tugas, dan suasana kelas sesuai kebutuhan murid.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-18",
@@ -761,7 +846,12 @@
         "rumusCepat": "Pengayaan = lebih dalam/kompleks, bukan lebih banyak.",
         "trik": "Bedakan \"lebih menantang\" dari \"lebih banyak\"."
       },
-      "versiSederhana": "Murid yang sudah paham diberi tugas yang lebih menantang, bukan disuruh menunggu atau mengulang hal yang sama."
+      "versiSederhana": "Murid yang sudah paham diberi tugas yang lebih menantang, bukan disuruh menunggu atau mengulang hal yang sama.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-19",
@@ -803,7 +893,12 @@
         "rumusCepat": "Gunakan minat peserta didik sebagai jembatan ke materi.",
         "trik": "Pilih opsi yang memanfaatkan minat, bukan melawannya."
       },
-      "versiSederhana": "Kalau murid suka sepak bola, pakai contoh sepak bola agar ia tertarik belajar matematika."
+      "versiSederhana": "Kalau murid suka sepak bola, pakai contoh sepak bola agar ia tertarik belajar matematika.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-20",
@@ -845,7 +940,12 @@
         "rumusCepat": "Produk boleh beragam; kriteria tetap pada tujuan pembelajaran.",
         "trik": "Dalam diferensiasi, cari opsi yang menjaga tujuan dan kriteria tetap sama."
       },
-      "versiSederhana": "Bentuk tugasnya boleh beda, tetapi yang dinilai tetap sama: apakah murid paham siklus air."
+      "versiSederhana": "Bentuk tugasnya boleh beda, tetapi yang dinilai tetap sama: apakah murid paham siklus air.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-21",
@@ -887,7 +987,12 @@
         "rumusCepat": "Kelas tertib = aturan disepakati + rutinitas jelas + konsisten.",
         "trik": "Kata \"disepakati\" dan \"konsisten\" sering menjadi kunci."
       },
-      "versiSederhana": "Buat aturan kelas bersama murid sejak awal, lalu jalankan dengan konsisten."
+      "versiSederhana": "Buat aturan kelas bersama murid sejak awal, lalu jalankan dengan konsisten.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-22",
@@ -929,7 +1034,12 @@
         "rumusCepat": "Perundungan: dengarkan → lindungi korban → tindak lanjut sesuai prosedur.",
         "trik": "Utamakan keamanan korban dan prosedur resmi."
       },
-      "versiSederhana": "Kalau ada murid dirundung, guru harus mendengarkan, melindunginya, dan menindaklanjuti dengan serius."
+      "versiSederhana": "Kalau ada murid dirundung, guru harus mendengarkan, melindunginya, dan menindaklanjuti dengan serius.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-23",
@@ -971,7 +1081,12 @@
         "rumusCepat": "Gangguan ringan → intervensi minimal (dekati, isyarat, sebut nama).",
         "trik": "Pilih respons yang proporsional dan tidak menghentikan pelajaran."
       },
-      "versiSederhana": "Untuk gangguan kecil, cukup dekati atau beri isyarat agar mereka berhenti, tanpa menghentikan pelajaran."
+      "versiSederhana": "Untuk gangguan kecil, cukup dekati atau beri isyarat agar mereka berhenti, tanpa menghentikan pelajaran.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-24",
@@ -1014,7 +1129,12 @@
         "rumusCepat": "Kegiatan luar kelas: nilai risiko → aturan & pengawasan → izin.",
         "trik": "Utamakan keselamatan tanpa menghapus kegiatannya."
       },
-      "versiSederhana": "Sebelum mengajak murid ke sungai, guru harus memastikan keselamatan, pengawasan, dan izin orang tua."
+      "versiSederhana": "Sebelum mengajak murid ke sungai, guru harus memastikan keselamatan, pengawasan, dan izin orang tua.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-25",
@@ -1055,7 +1175,12 @@
         "rumusCepat": "Capaian pembelajaran → tujuan pembelajaran → alur → kegiatan.",
         "trik": "Capaian = target kompetensi akhir fase."
       },
-      "versiSederhana": "Capaian pembelajaran adalah target kemampuan yang harus dimiliki murid di akhir suatu tahap."
+      "versiSederhana": "Capaian pembelajaran adalah target kemampuan yang harus dimiliki murid di akhir suatu tahap.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-26",
@@ -1098,7 +1223,12 @@
         "rumusCepat": "Kuasai prasyarat dulu; perkalian = penjumlahan berulang.",
         "trik": "Cari opsi yang memperhatikan urutan prasyarat materi."
       },
-      "versiSederhana": "Murid harus lancar menjumlah dulu, karena perkalian itu sebenarnya penjumlahan yang diulang-ulang."
+      "versiSederhana": "Murid harus lancar menjumlah dulu, karena perkalian itu sebenarnya penjumlahan yang diulang-ulang.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-27",
@@ -1140,7 +1270,12 @@
         "rumusCepat": "Paham = bisa menjelaskan dan menerapkan, bukan hanya mengulang.",
         "trik": "Pilih opsi yang menuntut penjelasan dan penerapan."
       },
-      "versiSederhana": "Murid dikatakan paham kalau bisa menjelaskan kejadian sehari-hari dengan konsep yang dipelajari."
+      "versiSederhana": "Murid dikatakan paham kalau bisa menjelaskan kejadian sehari-hari dengan konsep yang dipelajari.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-28",
@@ -1181,7 +1316,12 @@
         "rumusCepat": "Refleksi: apa yang berhasil, apa yang belum, apa yang akan diubah.",
         "trik": "Refleksi selalu berujung pada perbaikan praktik."
       },
-      "versiSederhana": "Setelah mengajar, guru melihat kembali apa yang sudah baik dan apa yang perlu diperbaiki."
+      "versiSederhana": "Setelah mengajar, guru melihat kembali apa yang sudah baik dan apa yang perlu diperbaiki.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-29",
@@ -1223,7 +1363,12 @@
         "rumusCepat": "Siklus pengembangan: belajar → praktik → refleksi → perbaikan, sebaiknya bersama rekan.",
         "trik": "Pilih opsi yang aktif, kolaboratif, dan berulang."
       },
-      "versiSederhana": "Belajar bersama rekan guru, mencoba di kelas, lalu mengevaluasi hasilnya adalah cara terbaik berkembang."
+      "versiSederhana": "Belajar bersama rekan guru, mencoba di kelas, lalu mengevaluasi hasilnya adalah cara terbaik berkembang.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-guru-ahli-pertama-20261223-b-30",
@@ -1265,7 +1410,12 @@
         "rumusCepat": "Keputusan berbasis data: bandingkan sebelum dan sesudah.",
         "trik": "Pilih opsi yang menggunakan data hasil belajar, bukan kesan."
       },
-      "versiSederhana": "Untuk tahu cara baru berhasil atau tidak, bandingkan hasil belajar murid sebelum dan sesudah."
+      "versiSederhana": "Untuk tahu cara baru berhasil atau tidak, bandingkan hasil belajar murid sebelum dan sesudah.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-23"
+      }
     }
   ]
 }

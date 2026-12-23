@@ -46,7 +46,12 @@
         "rumusCepat": null,
         "trik": "Fungsi ASN: pelaksana kebijakan, pelayan publik, perekat bangsa."
       },
-      "versiSederhana": "ASN bertugas menjalankan kebijakan, melayani masyarakat, dan menjaga persatuan bangsa."
+      "versiSederhana": "ASN bertugas menjalankan kebijakan, melayani masyarakat, dan menjaga persatuan bangsa.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-02",
@@ -88,7 +93,12 @@
         "rumusCepat": "Transformasi digital = teknologi + proses + SDM.",
         "trik": "SDM harus berubah bersama prosesnya."
       },
-      "versiSederhana": "Kalau layanan jadi digital, pegawai perlu kemampuan digital dan perannya disesuaikan dengan cara kerja baru."
+      "versiSederhana": "Kalau layanan jadi digital, pegawai perlu kemampuan digital dan perannya disesuaikan dengan cara kerja baru.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-03",
@@ -130,7 +140,12 @@
         "rumusCepat": "Budaya = teladan + sistem + konsekuensi.",
         "trik": "Pilih opsi yang mengubah sistem, bukan sekadar simbol."
       },
-      "versiSederhana": "Budaya jujur tumbuh dari contoh pimpinan, aturan yang adil dan terbuka, serta sanksi yang konsisten."
+      "versiSederhana": "Budaya jujur tumbuh dari contoh pimpinan, aturan yang adil dan terbuka, serta sanksi yang konsisten.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-04",
@@ -171,7 +186,12 @@
         "rumusCepat": null,
         "trik": "Fungsional = keahlian/keterampilan; struktural = memimpin unit."
       },
-      "versiSederhana": "Jabatan fungsional dijalankan berdasarkan keahlian tertentu, bukan untuk memimpin unit."
+      "versiSederhana": "Jabatan fungsional dijalankan berdasarkan keahlian tertentu, bukan untuk memimpin unit.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-05",
@@ -213,7 +233,12 @@
         "rumusCepat": "Integritas analisis: data + metode + transparansi.",
         "trik": "Pilih opsi yang menjaga objektivitas hasil."
       },
-      "versiSederhana": "Hasil kajian harus sesuai data, walaupun ada pihak yang berharap hasil lain."
+      "versiSederhana": "Hasil kajian harus sesuai data, walaupun ada pihak yang berharap hasil lain.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-06",
@@ -255,7 +280,12 @@
         "rumusCepat": "Laporan kebijakan: masalah → data/analisis → opsi → rekomendasi.",
         "trik": "Pilih struktur yang mengarah ke keputusan."
       },
-      "versiSederhana": "Laporan yang baik menjelaskan masalah, datanya, pilihan yang ada, lalu sarannya."
+      "versiSederhana": "Laporan yang baik menjelaskan masalah, datanya, pilihan yang ada, lalu sarannya.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-07",
@@ -296,7 +326,12 @@
         "rumusCepat": null,
         "trik": "Kinerja dikelola sepanjang tahun lewat dialog dan umpan balik."
       },
-      "versiSederhana": "Atasan dan pegawai rutin berbincang tentang kemajuan kerja dan bantuan yang dibutuhkan."
+      "versiSederhana": "Atasan dan pegawai rutin berbincang tentang kemajuan kerja dan bantuan yang dibutuhkan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-08",
@@ -338,7 +373,12 @@
         "rumusCepat": "Disiplin: pemeriksaan → sanksi proporsional dan bertahap.",
         "trik": "Pilih penanganan yang prosedural dan proporsional."
       },
-      "versiSederhana": "Pegawai yang sering terlambat diperiksa dulu, lalu diberi sanksi sesuai beratnya pelanggaran."
+      "versiSederhana": "Pegawai yang sering terlambat diperiksa dulu, lalu diberi sanksi sesuai beratnya pelanggaran.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-09",
@@ -379,7 +419,12 @@
         "rumusCepat": "Penghargaan berbasis kinerja + kriteria transparan.",
         "trik": "Hubungkan imbalan dengan hasil yang terukur."
       },
-      "versiSederhana": "Penghargaan sebaiknya diberikan kepada yang kinerjanya terbukti baik, dengan kriteria yang jelas."
+      "versiSederhana": "Penghargaan sebaiknya diberikan kepada yang kinerjanya terbukti baik, dengan kriteria yang jelas.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-10",
@@ -421,7 +466,12 @@
         "rumusCepat": "Data tidak sinkron → telusuri → perbaiki berbasis dokumen → cegah berulang.",
         "trik": "Perbaikan data harus berdasar dokumen sah dan sistematis."
       },
-      "versiSederhana": "Cari tahu kenapa datanya berbeda, perbaiki sesuai dokumen resmi, dan buat jadwal pemutakhiran rutin."
+      "versiSederhana": "Cari tahu kenapa datanya berbeda, perbaiki sesuai dokumen resmi, dan buat jadwal pemutakhiran rutin.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-11",
@@ -462,7 +512,12 @@
         "rumusCepat": null,
         "trik": "Vertikal = sejalan dengan strategi organisasi."
       },
-      "versiSederhana": "Kebijakan SDM harus mendukung visi dan strategi organisasi."
+      "versiSederhana": "Kebijakan SDM harus mendukung visi dan strategi organisasi.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-12",
@@ -504,7 +559,12 @@
         "rumusCepat": "Anggaran terbatas → prioritaskan dampak strategis terbesar.",
         "trik": "Pilih alokasi berbasis prioritas, bukan pemerataan."
       },
-      "versiSederhana": "Kalau anggaran berkurang, gunakan untuk jabatan paling penting dan kekurangan kemampuan yang paling besar."
+      "versiSederhana": "Kalau anggaran berkurang, gunakan untuk jabatan paling penting dan kekurangan kemampuan yang paling besar.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-13",
@@ -546,7 +606,12 @@
         "rumusCepat": "Manajemen perubahan: libatkan, komunikasikan, dukung, bertahap.",
         "trik": "Penolakan diatasi dengan keterlibatan dan transparansi."
       },
-      "versiSederhana": "Ajak pegawai terlibat, jelaskan alasan dan cara penilaiannya, lalu terapkan sedikit demi sedikit."
+      "versiSederhana": "Ajak pegawai terlibat, jelaskan alasan dan cara penilaiannya, lalu terapkan sedikit demi sedikit.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-14",
@@ -587,7 +652,12 @@
         "rumusCepat": null,
         "trik": "Orientasi = adaptasi cepat ke tugas dan budaya."
       },
-      "versiSederhana": "Orientasi membantu pegawai baru cepat mengenal pekerjaan dan lingkungan kantornya."
+      "versiSederhana": "Orientasi membantu pegawai baru cepat mengenal pekerjaan dan lingkungan kantornya.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-15",
@@ -629,7 +699,12 @@
         "rumusCepat": "Kelelahan sistemik → perbaiki perencanaan dan distribusi beban kerja.",
         "trik": "Selesaikan sumber beban, bukan gejalanya."
       },
-      "versiSederhana": "Kalau pegawai kelelahan karena pekerjaan menumpuk di akhir tahun, atur ulang jadwal kerja agar beban lebih merata."
+      "versiSederhana": "Kalau pegawai kelelahan karena pekerjaan menumpuk di akhir tahun, atur ulang jadwal kerja agar beban lebih merata.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-16",
@@ -671,7 +746,12 @@
         "rumusCepat": "Nilai pelatihan = penerapan di tempat kerja.",
         "trik": "Pilih opsi yang memastikan keterampilan dipakai."
       },
-      "versiSederhana": "Setelah dilatih, pegawai perlu diberi tugas yang memakai keterampilan baru itu agar pelatihannya bermanfaat."
+      "versiSederhana": "Setelah dilatih, pegawai perlu diberi tugas yang memakai keterampilan baru itu agar pelatihannya bermanfaat.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-17",
@@ -712,7 +792,12 @@
         "rumusCepat": null,
         "trik": "Kompetensi diukur melalui perilaku yang dapat diamati."
       },
-      "versiSederhana": "Indikator perilaku adalah contoh tindakan yang menunjukkan seseorang menguasai kompetensi tertentu."
+      "versiSederhana": "Indikator perilaku adalah contoh tindakan yang menunjukkan seseorang menguasai kompetensi tertentu.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-18",
@@ -754,7 +839,12 @@
         "rumusCepat": "Kebutuhan cepat dan spesifik → belajar sambil bekerja dengan pembimbing.",
         "trik": "Pilih metode yang dekat dengan tugas nyata."
       },
-      "versiSederhana": "Cara paling cepat adalah belajar langsung mengerjakan tugas sambil dibimbing pegawai berpengalaman."
+      "versiSederhana": "Cara paling cepat adalah belajar langsung mengerjakan tugas sambil dibimbing pegawai berpengalaman.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-19",
@@ -795,7 +885,12 @@
         "rumusCepat": null,
         "trik": "Rotasi = perluasan pengalaman lintas fungsi."
       },
-      "versiSederhana": "Rotasi pekerjaan membuat pegawai mengenal banyak bagian organisasi dan kemampuannya bertambah."
+      "versiSederhana": "Rotasi pekerjaan membuat pegawai mengenal banyak bagian organisasi dan kemampuannya bertambah.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-20",
@@ -837,7 +932,12 @@
         "rumusCepat": "Masalah kolektif → periksa sistem (mutu pelatihan, dukungan penerapan), bukan individu.",
         "trik": "Pola yang sama pada banyak orang menunjuk penyebab sistemik."
       },
-      "versiSederhana": "Kalau semua pegawai tetap lemah setelah dilatih, mungkin pelatihannya kurang tepat atau mereka tidak diberi kesempatan menerapkannya."
+      "versiSederhana": "Kalau semua pegawai tetap lemah setelah dilatih, mungkin pelatihannya kurang tepat atau mereka tidak diberi kesempatan menerapkannya.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "D",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-21",
@@ -878,7 +978,12 @@
         "rumusCepat": null,
         "trik": "Manajemen talenta: kriteria jelas, transparan, setara."
       },
-      "versiSederhana": "Aturan pemilihan talenta harus tertulis dan diumumkan agar semua pegawai tahu dan adil."
+      "versiSederhana": "Aturan pemilihan talenta harus tertulis dan diumumkan agar semua pegawai tahu dan adil.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-22",
@@ -920,7 +1025,12 @@
         "rumusCepat": "Kinerja tinggi + potensi manajerial rendah → kembangkan di jalur keahlian.",
         "trik": "Bedakan jalur keahlian dari jalur kepemimpinan."
       },
-      "versiSederhana": "Pegawai yang sangat ahli tetapi tidak cocok memimpin tetap dihargai dan dikembangkan sebagai ahli."
+      "versiSederhana": "Pegawai yang sangat ahli tetapi tidak cocok memimpin tetap dihargai dan dikembangkan sebagai ahli.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-23",
@@ -961,7 +1071,12 @@
         "rumusCepat": null,
         "trik": "Talent review: berkala dan dinamis."
       },
-      "versiSederhana": "Pemetaan talenta perlu diperbarui secara rutin karena kemampuan pegawai bisa berubah."
+      "versiSederhana": "Pemetaan talenta perlu diperbarui secara rutin karena kemampuan pegawai bisa berubah.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-24",
@@ -1002,7 +1117,12 @@
         "rumusCepat": null,
         "trik": "Analisis jabatan → uraian tugas + syarat jabatan."
       },
-      "versiSederhana": "Analisis jabatan menghasilkan penjelasan tugas suatu jabatan dan syarat untuk mendudukinya."
+      "versiSederhana": "Analisis jabatan menghasilkan penjelasan tugas suatu jabatan dan syarat untuk mendudukinya.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-25",
@@ -1044,7 +1164,12 @@
         "rumusCepat": "Evaluasi jabatan menilai jabatannya; penilaian kinerja menilai orangnya.",
         "trik": "Bedakan bobot jabatan dari kinerja pegawai."
       },
-      "versiSederhana": "Evaluasi jabatan menilai seberapa berat suatu jabatan untuk menentukan kelasnya, bukan menilai orangnya."
+      "versiSederhana": "Evaluasi jabatan menilai seberapa berat suatu jabatan untuk menentukan kelasnya, bukan menilai orangnya.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-26",
@@ -1086,7 +1211,12 @@
         "rumusCepat": "Matriks: koordinasi lintas fungsi naik, risiko dua atasan.",
         "trik": "Ciri khas matriks = dua garis pelaporan."
       },
-      "versiSederhana": "Kalau pegawai punya dua atasan, risikonya perintah dan prioritas saling bertabrakan."
+      "versiSederhana": "Kalau pegawai punya dua atasan, risikonya perintah dan prioritas saling bertabrakan.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "E",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-27",
@@ -1128,7 +1258,12 @@
         "rumusCepat": "Struktur proporsional terhadap beban kerja (tipologi organisasi).",
         "trik": "Satu ukuran tidak cocok untuk semua wilayah."
       },
-      "versiSederhana": "Besar kecilnya struktur kantor di tiap wilayah disesuaikan dengan banyaknya layanan di wilayah itu."
+      "versiSederhana": "Besar kecilnya struktur kantor di tiap wilayah disesuaikan dengan banyaknya layanan di wilayah itu.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "A",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-28",
@@ -1169,7 +1304,12 @@
         "rumusCepat": null,
         "trik": "Menunggu, memeriksa ganda, dan mengulang = pemborosan."
       },
-      "versiSederhana": "Berkas yang menunggu tanpa dikerjakan hanya membuang waktu dan perlu dikurangi."
+      "versiSederhana": "Berkas yang menunggu tanpa dikerjakan hanya membuang waktu dan perlu dikurangi.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "C",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-29",
@@ -1211,7 +1351,12 @@
         "rumusCepat": "Pemohon berpindah-pindah → satukan titik layanan, pindahkan koordinasi ke belakang layar.",
         "trik": "Pindahkan beban koordinasi dari pemohon ke instansi."
       },
-      "versiSederhana": "Satukan layanan di satu tempat; urusan antarkantor diselesaikan oleh instansi, bukan oleh pemohon."
+      "versiSederhana": "Satukan layanan di satu tempat; urusan antarkantor diselesaikan oleh instansi, bukan oleh pemohon.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-23"
+      }
     },
     {
       "id": "skb-analis-sdm-aparatur-ahli-pertama-20261223-d-30",
@@ -1253,7 +1398,12 @@
         "rumusCepat": "Pengaduan → analisis pola → perbaiki akar proses.",
         "trik": "Gunakan pengaduan sebagai data perbaikan sistem."
       },
-      "versiSederhana": "Kalau banyak berkas dikembalikan karena kurang syarat, perjelas informasi syaratnya dan periksa kelengkapan sejak awal."
+      "versiSederhana": "Kalau banyak berkas dikembalikan karena kurang syarat, perjelas informasi syaratnya dan periksa kelengkapan sejak awal.",
+      "periksa": {
+        "hasil": "cocok",
+        "jawabanAi": "B",
+        "tanggal": "2026-12-23"
+      }
     }
   ]
 }

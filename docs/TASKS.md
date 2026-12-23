@@ -166,7 +166,7 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-15: QA & rilis R1
 
-- Status: doing
+- Status: done
 - User story: semua R1
 - Kriteria penerimaan:
   - [x] Repo GitHub + Vercel + Neon `staging` + peran DB; env Preview diset di Vercel (staging jalan dan dicek admin, 19 Des)
@@ -242,7 +242,7 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-23: Jabatan & konten SKB
 
-- Status: review · User story: US-16
+- Status: done · User story: US-16
 - Kriteria penerimaan:
   - [x] `content/skb/<jabatan>/jabatan.json` untuk Guru, Pranata Komputer AP, Analis SDM Aparatur AP
   - [x] Perintah `/buat-soal-skb`; validasi + impor; tinjauan memakai antrean yang sama (filter jabatan)
@@ -250,7 +250,7 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-24: Latihan & simulasi SKB
 
-- Status: review · User story: US-17
+- Status: done · User story: US-17
 - Kriteria penerimaan:
   - [x] Pilih jabatan sasaran; latihan per jabatan
   - [x] Simulasi SKB 80/100 soal, 90 menit (opsi 120), skor benar 5; memakai komponen CAT yang sama
@@ -258,5 +258,9 @@ Target R1: ≥ 500 soal terverifikasi.
 
 ## T-25: QA & rilis R3
 
-- Status: todo
-- Kriteria penerimaan: review standar, UAT, deploy setelah persetujuan
+- Status: doing
+- Kriteria penerimaan:
+  - [x] Review standar (`docs/REVIEW-R3.md`: layak merge, tanpa temuan Kritis/Tinggi)
+  - [ ] UAT R3 (daftar periksa di `docs/RILIS.md`) oleh pemilik
+  - [x] Deploy setelah persetujuan (kode R3 di `main` lewat PR #28; tanpa migrasi; produksi sudah melayani `/skb`)
+- Catatan: tersisa di sisi pemilik: impor konten SKB ke produksi, setujui jabatan, tinjau ≥ 100 soal per jabatan, lalu UAT R3.
